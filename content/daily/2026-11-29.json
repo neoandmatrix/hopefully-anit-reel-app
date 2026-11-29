@@ -1,0 +1,556 @@
+{
+  "date": "2026-11-29",
+  "cards": [
+    {
+      "id": "news-2026-11-29-01",
+      "type": "news",
+      "category": "polity",
+      "headline": "Cabinet clears Bill to raise Lok Sabha seats by 50%",
+      "body": "The Union Cabinet approved a Constitution Amendment Bill increasing Lok Sabha seats by 50% proportionately across all States, with the ratio frozen for 25 years until the Census after 2051. The government called a special Parliament sitting from November 30, 2026. Rahul Gandhi called the proposed 850 seats the \"murder of Indian democracy\"; the DMK extended support, saying the amended Bill was not against Tamil Nadu.",
+      "why_it_matters": "Delimitation decides how many MPs each State gets, so it shapes how much political influence every region holds in Parliament.",
+      "key_fact": "50% increase in Lok Sabha seats, frozen till after 2051",
+      "source_url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-india-bloc-meeting-opposition-bjp-live-updates-november-28-2026/article71753535.ece",
+      "date": "2026-11-29",
+      "quiz": {
+        "q": "By how much does the government's Bill propose to increase Lok Sabha seats?",
+        "options": [
+          "25%",
+          "33%",
+          "50%",
+          "100%"
+        ],
+        "answer": 2,
+        "explain": "The Bill provides a proportionate 50% increase in seats across all States."
+      },
+      "tags": [
+        "delimitation",
+        "lok sabha",
+        "parliament"
+      ]
+    },
+    {
+      "id": "news-2026-11-29-02",
+      "type": "news",
+      "category": "polity",
+      "headline": "Stalin rejects Congress plea, DMK sticks with delimitation Bill",
+      "body": "DMK president M.K. Stalin rejected Rahul Gandhi's appeal to oppose the delimitation Bill, saying the party always puts Tamil Nadu's interests first and will not compromise. Congress leaders Sonia Gandhi, Mallikarjun Kharge and Rahul Gandhi planned to visit Chennai to urge a rethink. The DMK has already backed the Bill, with Kanimozhi and senior MPs conveying support to Home Minister Amit Shah.",
+      "why_it_matters": "Alliance politics over delimitation shows how parties weigh regional seat shares against Opposition unity.",
+      "key_fact": "DMK extends support to the Centre's delimitation Bill",
+      "source_url": "https://www.thehindu.com/news/national/tamil-nadu/delimitation-bill-stalin-rejects-rahuls-overture-as-india-bloc-delegation-heads-to-chennai/article71757127.ece",
+      "date": "2026-11-29",
+      "quiz": {
+        "q": "Which party extended support to the Centre's delimitation Bill?",
+        "options": [
+          "Congress",
+          "DMK",
+          "BJP's NDA allies only",
+          "Trinamool Congress"
+        ],
+        "answer": 1,
+        "explain": "The DMK conveyed its support to the Bill despite Congress's request to oppose it."
+      },
+      "tags": [
+        "dmk",
+        "delimitation",
+        "tamil nadu"
+      ]
+    },
+    {
+      "id": "news-2026-11-29-03",
+      "type": "news",
+      "category": "polity",
+      "headline": "Larger Parliament to expand Presidential electoral college",
+      "body": "The proposed Constitution (132nd Amendment) Bill and Delimitation (Second) Bill would raise the Lok Sabha from 543 to 850 seats and the ceiling for State Assemblies to 650. This expands the electoral college that elects the President while reducing the value of each MP's and MLA's vote. The balance between States is largely preserved, but a Rajya Sabha member's vote weight is likely to decline considerably.",
+      "why_it_matters": "The President is elected by MPs and MLAs, so changing their numbers changes how much each vote counts in that election.",
+      "key_fact": "Lok Sabha proposed to rise from 543 to 850 seats",
+      "source_url": "https://www.thehindu.com/news/national/new-bills-will-expand-presidential-electoral-college-dilute-value-of-mp-mla-votes/article71754699.ece",
+      "date": "2026-11-29",
+      "quiz": {
+        "q": "What does the expansion of Parliament directly affect besides seats?",
+        "options": [
+          "The Supreme Court's strength",
+          "The electoral college that elects the President",
+          "The number of Rajya Sabha seats only",
+          "The Election Commission's membership"
+        ],
+        "answer": 1,
+        "explain": "MPs and MLAs form the electoral college, so their numbers change the value of each vote."
+      },
+      "tags": [
+        "delimitation",
+        "presidential election",
+        "constitution"
+      ]
+    },
+    {
+      "id": "news-2026-11-29-04",
+      "type": "news",
+      "category": "polity",
+      "headline": "What the 50% Lok Sabha expansion means for States",
+      "body": "The Union Cabinet approved a 50% uniform increase in Lok Sabha seats for every State, keeping their relative shares unchanged until the first Census after 2051. The proposal uses the 2011 Census to redraw constituency boundaries. A 50% rise on 543 seats gives about 815 members, within the Bill's maximum of 850. Opposition parties questioned the timing of the special sitting from November 30 to December 3.",
+      "why_it_matters": "If every State gains seats in the same proportion, southern States keep their share even as northern States' larger populations widen the numerical gap.",
+      "key_fact": "50% rise on 543 seats gives about 815 members",
+      "source_url": "https://www.livemint.com/news/india/delimitation-explained-will-southern-states-lose-political-power-the-numbers-behind-the-50-lok-sabha-expansion-11795844320333.html",
+      "date": "2026-11-29",
+      "quiz": {
+        "q": "Which Census year is proposed as the basis for redrawing constituency boundaries?",
+        "options": [
+          "2001",
+          "2011",
+          "2021",
+          "2031"
+        ],
+        "answer": 1,
+        "explain": "The revised proposal uses the 2011 Census for redrawing boundaries while freezing inter-State shares until after 2051."
+      },
+      "tags": [
+        "delimitation",
+        "lok sabha",
+        "census"
+      ]
+    },
+    {
+      "id": "news-2026-11-29-05",
+      "type": "news",
+      "category": "polity",
+      "headline": "Calcutta High Court sets aside West Bengal LoP appointment",
+      "body": "The Calcutta High Court set aside the West Bengal Speaker's June 3, 2026 decision appointing Ritabrata Banerjee as Leader of the Opposition and Akhruzzaman as Opposition Chief Whip. Justice Krishna Rao directed the Speaker to reconsider both posts afresh within 10 days. The petition was filed by MLA Sobhandeb Chattopadhyay, a Mamata Banerjee loyalist, after a split in the Trinamool Congress over the nominations.",
+      "why_it_matters": "The Leader of the Opposition is a recognised post with a role in key appointments, so who holds it affects how the Assembly's opposition functions.",
+      "key_fact": "Calcutta High Court orders fresh appointment of West Bengal LoP in 10 days",
+      "source_url": "https://www.thehindu.com/news/cities/kolkata/calcutta-hc-directs-west-bengal-speaker-to-appoint-lop-chief-whip-afresh/article71750448.ece",
+      "date": "2026-11-29",
+      "quiz": {
+        "q": "Which court set aside the West Bengal Speaker's LoP appointment?",
+        "options": [
+          "Supreme Court",
+          "Calcutta High Court",
+          "Delhi High Court",
+          "Madras High Court"
+        ],
+        "answer": 1,
+        "explain": "Justice Krishna Rao of the Calcutta High Court directed the Speaker to reconsider the appointments afresh."
+      },
+      "tags": [
+        "west bengal",
+        "high court",
+        "opposition"
+      ]
+    },
+    {
+      "id": "news-2026-11-29-06",
+      "type": "news",
+      "category": "economy",
+      "headline": "Q2 GDP, RBI policy, GST data lined up in busy data week",
+      "body": "India's second-quarter GDP data is due on Monday, with a Mint poll of economists expecting growth to moderate to 7.6% from 7.8% in the previous quarter. The Monetary Policy Committee meets the same week and announces its decision on 4 December, with consensus pointing to a rate hike after October retail inflation rose to 6.1%. Fiscal deficit, November GST collections and October industrial output data are also due.",
+      "why_it_matters": "GDP, inflation and tax data together shape the RBI's interest rate decisions, which affect loan EMIs and borrowing costs for ordinary Indians.",
+      "key_fact": "RBI MPC policy decision due 4 December",
+      "source_url": "https://www.livemint.com/economy/indias-q2-gdp-rbi-monetary-policy-gst-collections-data-economy-inflation-11795792771535.html",
+      "date": "2026-11-29",
+      "quiz": {
+        "q": "When is the RBI Monetary Policy Committee scheduled to announce its policy decision, according to the article?",
+        "options": [
+          "4 December",
+          "20 November",
+          "1 February",
+          "28 February"
+        ],
+        "answer": 0,
+        "explain": "The article states the MPC is scheduled to announce its policy decision on 4 December."
+      },
+      "tags": [
+        "GDP",
+        "RBI",
+        "inflation",
+        "GST"
+      ]
+    },
+    {
+      "id": "news-2026-11-29-07",
+      "type": "news",
+      "category": "economy",
+      "headline": "Finance ministry sees growth holding up, flags near-term inflation risks",
+      "body": "The finance ministry's November economic review said India's activity kept strong momentum into the December quarter on consumption demand, broadening private investment and manufacturing policy support. It warned near-term inflation may stay under pressure from an unfavourable base effect and weather risks, and said the economy likely grew 7.35% in the September quarter, after 7.8% in the June quarter. Retail inflation hit 6.09% in October.",
+      "why_it_matters": "Inflation above the RBI's 6% tolerance band can trigger rate hikes, raising the cost of loans and home EMIs.",
+      "key_fact": "October retail inflation: 6.09%, above RBI's 6% band",
+      "source_url": "https://www.livemint.com/economy/india-economy-growth-momentum-december-quarter-near-term-inflation-risks-continue-finance-ministry-review-11795858066819.html",
+      "date": "2026-11-29",
+      "quiz": {
+        "q": "What was India's retail inflation rate in October, as cited in the article?",
+        "options": [
+          "6.09%",
+          "7.35%",
+          "4.00%",
+          "10.90%"
+        ],
+        "answer": 0,
+        "explain": "The article says retail inflation scaled a two-year peak of 6.09% in October, breaching the RBI's tolerance band."
+      },
+      "tags": [
+        "inflation",
+        "finance ministry",
+        "growth"
+      ]
+    },
+    {
+      "id": "news-2026-11-29-08",
+      "type": "news",
+      "category": "economy",
+      "headline": "NIPFP: Centre may cut capex to meet FY27 fiscal deficit target",
+      "body": "A policy paper by NIPFP, an autonomous institute under the finance ministry, says the Centre may need to curb capital expenditure in the final quarter of FY27 to hold the fiscal deficit at the budgeted 4.3% of GDP. The deficit was up 19% year-on-year in April-August, while gross tax revenue grew 6.5% and major subsidy spending rose 24.4%. Subsidy estimates may need upward revision after the West Asia war raised fuel and fertiliser costs.",
+      "why_it_matters": "Lower capex can slow infrastructure building and related jobs, while a wider deficit affects government borrowing and interest rates.",
+      "key_fact": "FY27 fiscal deficit target: 4.3% of GDP",
+      "source_url": "https://www.livemint.com/economy/centre-may-have-to-trim-capex-to-meet-fy27-fiscal-deficit-target-nipfp-11795780878762.html",
+      "date": "2026-11-29",
+      "quiz": {
+        "q": "What fiscal deficit target has the Centre set for FY27?",
+        "options": [
+          "4.3% of GDP",
+          "5.9% of GDP",
+          "4.9% of GDP",
+          "4.4% of GDP"
+        ],
+        "answer": 0,
+        "explain": "The article says the government aims to contain the fiscal deficit at the budgeted 4.3% of GDP in FY27."
+      },
+      "tags": [
+        "fiscal deficit",
+        "capex",
+        "NIPFP"
+      ]
+    },
+    {
+      "id": "news-2026-11-29-09",
+      "type": "news",
+      "category": "economy",
+      "headline": "Forex reserves fall to 16-week low on gold value crash",
+      "body": "India's foreign exchange reserves fell by $4.44 billion to $700.90 billion in the week ended 20 November 2026, a 16-week low, according to RBI data. Gold accounted for nearly 92% of the decline, with the value of gold reserves dropping $4.095 billion to $94.519 billion due to sliding global gold prices. Foreign currency assets fell $266 million to $583.186 billion. Reserves were still $12.794 billion above year-ago levels.",
+      "why_it_matters": "Forex reserves are a buffer that helps the RBI defend the rupee and cover import bills such as oil, so their level matters for currency stability.",
+      "key_fact": "Forex reserves: $700.90 billion, 16-week low",
+      "source_url": "https://www.livemint.com/economy/indias-forex-reserves-hit-16-week-low-gold-crash-accounts-for-92-of-weekly-decline-what-next-11795927659863.html",
+      "date": "2026-11-29",
+      "quiz": {
+        "q": "What mainly drove the $4.44 billion fall in India's forex reserves in the week ended 20 November?",
+        "options": [
+          "A fall in the value of gold reserves",
+          "A drop in Special Drawing Rights",
+          "A decline in the IMF reserve position",
+          "A fall in foreign currency assets"
+        ],
+        "answer": 0,
+        "explain": "The article says gold accounted for nearly 92% of the overall reduction."
+      },
+      "tags": [
+        "forex reserves",
+        "RBI",
+        "gold"
+      ]
+    },
+    {
+      "id": "news-2026-11-29-10",
+      "type": "news",
+      "category": "economy",
+      "headline": "Cabinet approves ₹2,632 crore to modernise India Post",
+      "body": "The Union cabinet has approved ₹2,632 crore to modernise India Post between FY27 and FY31, nearly doubling allocations under two existing schemes. The funds go to the Estates Management Scheme (₹1,491 crore) and Postal Operations Scheme (₹1,141 crore). With over 164,000 post offices and more than 470,000 employees, India Post aims to expand parcel handling and logistics to tap e-commerce demand and serve MSMEs and artisans.",
+      "why_it_matters": "India Post is often the only banking and delivery network in rural areas, so its upgrade affects access to financial and parcel services for millions.",
+      "key_fact": "₹2,632 crore approved to modernise India Post over FY27-FY31",
+      "source_url": "https://www.livemint.com/news/india-post-logistics-cabinet-approval-e-commerce-market-11795925977630.html",
+      "date": "2026-11-29",
+      "quiz": {
+        "q": "How many post offices does India Post operate, according to the article?",
+        "options": [
+          "Over 164,000",
+          "Over 470,000",
+          "About 2,550",
+          "About 67,000"
+        ],
+        "answer": 0,
+        "explain": "The article says India Post has over 164,000 post offices and more than 470,000 employees."
+      },
+      "tags": [
+        "India Post",
+        "cabinet",
+        "logistics"
+      ]
+    },
+    {
+      "id": "news-2026-11-29-11",
+      "type": "news",
+      "category": "economy",
+      "headline": "U.S. proposes new tariffs on India under Section 301",
+      "body": "The U.S. Trade Representative (USTR) released a report proposing new tariffs on 14 economies including India, citing structural excess manufacturing capacity. The proposed tariffs on India are up to 25%, stemming from a March 2026 investigation under Section 301. The report includes a concession if India and the U.S. sign a trade deal. Negotiations have dragged on for nearly two years.",
+      "why_it_matters": "Higher U.S. tariffs could raise costs for Indian exporters and affect prices of imported goods in India, while also pressuring both sides to conclude a trade deal.",
+      "key_fact": "USTR proposed tariffs up to 25% on India under Section 301",
+      "source_url": "https://www.thehindu.com/business/Economy/explained-will-new-us-tariffs-speed-up-india-us-trade-deal-talks/article71750279.ece",
+      "date": "2026-11-29",
+      "quiz": {
+        "q": "What is the maximum proposed tariff rate on India in the USTR report?",
+        "options": [
+          "10%",
+          "15%",
+          "25%",
+          "50%"
+        ],
+        "answer": 2,
+        "explain": "The article states that the latest proposed tariffs on India are up to 25%."
+      },
+      "tags": [
+        "US tariffs",
+        "India-US trade",
+        "Section 301",
+        "trade deal"
+      ]
+    },
+    {
+      "id": "news-2026-11-29-12",
+      "type": "news",
+      "category": "economy",
+      "headline": "Global fashion brands shift orders from Bangladesh to India",
+      "body": "Global fashion retailers including Zara and H&M diverted nearly a tenth of their monthly orders from Bangladesh to other Asian hubs in the first half of November. About $254 million worth of orders moved, mostly to India, due to labour unrest and rising costs. The unrest caused over $400 million in production losses, said BGMEA. Bangladesh's garment industry accounts for over 80% of its export earnings.",
+      "why_it_matters": "Increased apparel orders could boost India's textile exports and create jobs, while highlighting supply chain shifts in the global garment industry.",
+      "key_fact": "About $254 million in orders diverted from Bangladesh to India",
+      "source_url": "https://www.thehindu.com/business/global-fashion-brands-shift-orders-from-bangladesh-to-india-amid-unrest/article71752292.ece",
+      "date": "2026-11-29",
+      "quiz": {
+        "q": "Approximately how much worth of orders were diverted from Bangladesh between November 1 and 18?",
+        "options": [
+          "$254 million",
+          "$400 million",
+          "$80 million",
+          "$1 billion"
+        ],
+        "answer": 0,
+        "explain": "The article says about $254 million worth of orders were diverted, with most moving to India."
+      },
+      "tags": [
+        "textile industry",
+        "Bangladesh unrest",
+        "India exports",
+        "supply chain"
+      ]
+    },
+    {
+      "id": "news-2026-11-29-13",
+      "type": "news",
+      "category": "science",
+      "headline": "ISRO invites industry to build human spaceflight analog facility",
+      "body": "ISRO's Human Space Flight Centre in Bengaluru issued an Expression of Interest on November 26, 2026, inviting Indian industry to execute Mission ANTARIKSH, an Earth-based human spaceflight analog simulation facility. It will support crew training, mission rehearsal, and system validation, and include Gaganyaan and Bharatiya Antariksh Station simulator modules.",
+      "why_it_matters": "This facility will help India train astronauts and test systems for its Gaganyaan and future space station missions, advancing the country's human spaceflight programme.",
+      "key_fact": "Mission ANTARIKSH is India's human spaceflight analog simulation facility",
+      "source_url": "https://www.thehindu.com/sci-tech/science/isro-invites-indian-industry-to-develop-human-space-flight-analog-simulation-facility/article71751015.ece",
+      "date": "2026-11-29",
+      "quiz": {
+        "q": "What is the name of ISRO's Earth-based human spaceflight analog simulation facility?",
+        "options": [
+          "Gaganyaan",
+          "Mission ANTARIKSH",
+          "Bharatiya Antariksh Station",
+          "Mission Vyommitra"
+        ],
+        "answer": 1,
+        "explain": "The article states that Mission ANTARIKSH is the country's Earth-based Human Spaceflight Analog Simulation Facility."
+      },
+      "tags": [
+        "ISRO",
+        "human spaceflight",
+        "Gaganyaan",
+        "space exploration"
+      ]
+    },
+    {
+      "id": "news-2026-11-29-14",
+      "type": "news",
+      "category": "science",
+      "headline": "Taiwan votes to end 'nuclear-free homeland' policy",
+      "body": "A majority of voters in Taiwan's local elections on November 28, 2026, chose to abandon the 'nuclear-free homeland' policy that required phasing out nuclear energy. The referendum, initiated by the opposition Kuomintang (KMT), gives the government a political mandate to address nuclear power, although it does not guarantee plants will restart. Taiwan stopped its last operating nuclear plant in 2025.",
+      "why_it_matters": "The vote could lead Taiwan to restart nuclear power, affecting its energy supply and potentially its semiconductor and AI industries, with implications for global tech supply chains.",
+      "key_fact": "Referendum abolishes Taiwan's 'nuclear-free homeland' policy",
+      "source_url": "https://www.thehindu.com/news/international/taiwan-votes-to-end-nuclear-free-homeland-policy-reopen-door-to-nuclear-power-use/article71756990.ece",
+      "date": "2026-11-29",
+      "quiz": {
+        "q": "Which policy did Taiwan's referendum vote to scrap?",
+        "options": [
+          "Nuclear-free homeland",
+          "Renewable energy target",
+          "Fossil fuel phase-out",
+          "Carbon neutrality pledge"
+        ],
+        "answer": 0,
+        "explain": "The referendum asked voters if they wanted to scrap the 'nuclear-free homeland' policy."
+      },
+      "tags": [
+        "Taiwan",
+        "nuclear power",
+        "referendum",
+        "energy policy"
+      ]
+    },
+    {
+      "id": "news-2026-11-29-15",
+      "type": "news",
+      "category": "environment",
+      "headline": "Ozone hole among largest in decades but recovery on track",
+      "body": "The European Space Agency reported that the ozone hole over Antarctica this year is among the largest since monitoring began nearly five decades ago. On September 20, it covered 27.3 million sq. km, about 31% larger than the average for the last two decades. Scientists say the hole naturally varies and the world remains on course to shrink it under the Montreal Protocol.",
+      "why_it_matters": "The ozone layer shields life from harmful ultraviolet radiation; its recovery is crucial for human health and ecosystems, and this shows international environmental action can work.",
+      "key_fact": "Ozone hole reached 27.3 million sq. km on September 20, 2026",
+      "source_url": "https://www.thehindu.com/sci-tech/science/ozone-hole-largest-in-a-decade-yet-world-remains-on-track-to-shrinking-it/article71753776.ece",
+      "date": "2026-11-29",
+      "quiz": {
+        "q": "What was the size of the ozone hole on September 20, 2026, according to Copernicus data?",
+        "options": [
+          "25 million sq. km",
+          "27.3 million sq. km",
+          "31 million sq. km",
+          "20 million sq. km"
+        ],
+        "answer": 1,
+        "explain": "The article states the ozone hole covered 27.3 million sq. km on September 20."
+      },
+      "tags": [
+        "ozone hole",
+        "environment",
+        "Antarctica",
+        "ESA"
+      ]
+    },
+    {
+      "id": "news-2026-11-29-16",
+      "type": "news",
+      "category": "environment",
+      "headline": "Delhi AQI hits 522, Baljit Nagar records hazardous 797",
+      "body": "On November 29, Delhi's citywide AQI stood at 522, a hazardous level, with Baljit Nagar at 797. Several neighbourhoods, including Railway Colony and Punjabi Bagh, exceeded 700. The city's PM2.5 was 336 micrograms per cubic metre against a WHO guideline of 45. AQI.in estimated 24-hour exposure equalled smoking 12.6 cigarettes. Delhi had the highest AQI among Indian metros; Ahmedabad was lowest at 152.",
+      "why_it_matters": "Air quality in the hazardous range affects everyone's health, especially children and the elderly, and is a recurring winter crisis in north India.",
+      "key_fact": "Delhi citywide AQI 522 on November 29; Baljit Nagar 797",
+      "source_url": "https://www.livemint.com/news/india/delhi-air-pollution-today-more-than-10-times-who-guideline-aqi-at-baljit-nagar-records-797-on-november-29-11795923451867.html",
+      "date": "2026-11-29",
+      "quiz": {
+        "q": "What was Delhi's citywide AQI recorded on November 29 morning?",
+        "options": [
+          "522",
+          "797",
+          "336",
+          "250"
+        ],
+        "answer": 0,
+        "explain": "AQI.in recorded a citywide reading of 522, while Baljit Nagar touched 797."
+      },
+      "tags": [
+        "Delhi",
+        "air pollution",
+        "AQI",
+        "health"
+      ]
+    },
+    {
+      "id": "news-2026-11-29-17",
+      "type": "news",
+      "category": "environment",
+      "headline": "Punjab stubble burning smoke linked to Sri Lanka air quality",
+      "body": "Farmers in Punjab and Haryana burn leftover rice stalks in October and November to prepare fields for wheat, and the smoke affects areas beyond Delhi. In mid-November 2026, Sri Lanka's Central Environmental Authority reported raised levels of PM2.5 and PM10 across the Northern Province and in cities including Anuradhapura, Puttalam, Trincomalee, Kurunegala and Colombo, blaming much of it on winds from outside the island.",
+      "why_it_matters": "It shows that crop-residue burning is a regional problem whose health effects can cross national borders, not just a Delhi issue.",
+      "key_fact": "Sri Lanka's Central Environmental Authority reported raised PM2.5 and PM10",
+      "source_url": "https://www.thehindu.com/sci-tech/science/is-stubble-burning-in-punjab-affecting-sri-lankas-air-quality/article71750848.ece",
+      "date": "2026-11-29",
+      "quiz": {
+        "q": "Which body in Sri Lanka reported raised PM2.5 and PM10 levels in mid-November 2026?",
+        "options": [
+          "Central Environmental Authority",
+          "Food Safety and Standards Authority",
+          "Berkeley Earth",
+          "National Green Tribunal"
+        ],
+        "answer": 0,
+        "explain": "Sri Lanka's Central Environmental Authority attributed much of the dust to winds from outside the island."
+      },
+      "tags": [
+        "stubble burning",
+        "Punjab",
+        "Sri Lanka",
+        "air pollution"
+      ]
+    },
+    {
+      "id": "news-2026-11-29-18",
+      "type": "news",
+      "category": "science",
+      "headline": "Supreme Court orders red warning labels on unhealthy packaged foods",
+      "body": "The Supreme Court directed FSSAI to introduce a single-phase front-of-pack nutrition labelling regime, giving the regulator four months to finalise draft regulations. Products high in sugar, saturated fat or salt would carry prominent red warning labels on the front of packs. FSSAI had earlier considered a two-stage system; the Court said a single-phase approach means a product exceeding the limit for any one nutrient must carry a warning.",
+      "why_it_matters": "Clear front-of-pack warnings help ordinary shoppers make informed food choices and may help curb diet-related diseases.",
+      "key_fact": "FSSAI given four months for single-phase front-of-pack labelling",
+      "source_url": "https://www.thehindu.com/sci-tech/health/why-the-supreme-court-wants-red-warning-labels-on-unhealthy-packaged-foods-explained/article71753487.ece",
+      "date": "2026-11-29",
+      "quiz": {
+        "q": "Which regulator did the Supreme Court direct to introduce front-of-pack warning labels?",
+        "options": [
+          "FSSAI",
+          "SEBI",
+          "NITI Aayog",
+          "Bureau of Indian Standards"
+        ],
+        "answer": 0,
+        "explain": "The Court directed the Food Safety and Standards Authority of India to finalise the draft regulations within four months."
+      },
+      "tags": [
+        "Supreme Court",
+        "food labelling",
+        "FSSAI",
+        "public health"
+      ]
+    },
+    {
+      "id": "news-2026-11-29-19",
+      "type": "news",
+      "category": "sports",
+      "headline": "Jurel's 88 helps India avoid follow-on but New Zealand lead 243",
+      "body": "Dhruv Jurel's fluent 88, backed by Akash Deep and Gurnoor Brar, helped India avoid the follow-on on day three of the second Test in Christchurch. Resuming at 116 for six, India was bowled out for 246, limiting New Zealand's first-innings lead to 110. New Zealand reached 133 for three at stumps, with Rachin Ravindra unbeaten on 46, stretching the lead to 243.",
+      "why_it_matters": "The result of a series-deciding Test shapes both teams' standing in the World Test Championship, which Indian fans follow closely.",
+      "key_fact": "Jurel scored 88; New Zealand led by 243 at stumps",
+      "source_url": "https://www.thehindu.com/sport/cricket/india-vs-new-zealand-second-test-in-christchurch-day-2/article71753429.ece",
+      "date": "2026-11-29",
+      "quiz": {
+        "q": "How many runs did Dhruv Jurel score in India's first innings?",
+        "options": [
+          "88",
+          "46",
+          "29",
+          "110"
+        ],
+        "answer": 0,
+        "explain": "Jurel top-scored with 88 as India was bowled out for 246."
+      },
+      "tags": [
+        "cricket",
+        "IND vs NZ",
+        "Test match",
+        "Dhruv Jurel"
+      ]
+    },
+    {
+      "id": "news-2026-11-29-20",
+      "type": "news",
+      "category": "sports",
+      "headline": "India beats China 3-1 to win fourth Women's Asian Champions Trophy",
+      "body": "India came from a goal down to beat China 3-1 and retain the Women's Asian Champions Trophy hockey title. China led through Yujun Chen's 25th-minute goal, but India scored three in six third-quarter minutes, with Deepika scoring twice and Ishika once. It was India's fourth title, making it the competition's most decorated side, in a year that also brought a Nations Cup title, Asian Games gold and a rise to fourth in world rankings.",
+      "why_it_matters": "It highlights the growing strength of Indian women's hockey ahead of major international tournaments.",
+      "key_fact": "India won its fourth Women's Asian Champions Trophy title",
+      "source_url": "https://www.thehindu.com/sport/hockey/womens-asian-champions-trophy-india-made-to-work-but-completes-a-hat-trick-of-titles/article71755326.ece",
+      "date": "2026-11-29",
+      "quiz": {
+        "q": "What was the score as India beat China in the Women's Asian Champions Trophy final?",
+        "options": [
+          "3-1",
+          "1-0",
+          "3-0",
+          "2-1"
+        ],
+        "answer": 0,
+        "explain": "India came back from a goal down to win 3-1 and retain the title."
+      },
+      "tags": [
+        "hockey",
+        "India women",
+        "Asian Champions Trophy",
+        "Deepika"
+      ]
+    }
+  ]
+}
