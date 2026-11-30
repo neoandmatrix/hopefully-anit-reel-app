@@ -1,0 +1,558 @@
+{
+  "date": "2026-11-30",
+  "cards": [
+    {
+      "id": "news-2026-11-30-01",
+      "type": "news",
+      "category": "polity",
+      "headline": "Centre introduces delimitation and women's reservation bills in Lok Sabha",
+      "body": "The Central government introduced three bills in the Lok Sabha on November 30, 2026, amid Opposition protests. These include the Constitution (132nd Amendment) Bill, the Union Territories Laws (Amendment) Second Bill, and the Delimitation Bill. The bills seek a 50% increase in seats across all States and Union Territories, a ratio to continue for 25 years until the Census after 2051. Women's reservation will take effect with the seat increase.",
+      "why_it_matters": "The delimitation exercise will redraw constituencies and change the number of MPs each state elects, directly affecting representation in Parliament.",
+      "key_fact": "50% increase in seats for 25 years till Census after 2051",
+      "source_url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece",
+      "date": "2026-11-30",
+      "quiz": {
+        "q": "For how long will the 50% increase in seats continue under the proposed delimitation?",
+        "options": [
+          "10 years",
+          "15 years",
+          "25 years",
+          "50 years"
+        ],
+        "answer": 2,
+        "explain": "The article states the ratio will continue for 25 years till it changes according to the population in the Census after 2051."
+      },
+      "tags": [
+        "delimitation",
+        "parliament",
+        "women's reservation"
+      ]
+    },
+    {
+      "id": "news-2026-11-30-02",
+      "type": "news",
+      "category": "polity",
+      "headline": "New delimitation bills differ from April package with uniform 50% seat hike",
+      "body": "After its first attempt was defeated in April, the government is introducing three bills on November 30, 2026, to conduct delimitation, operationalise 33% women's reservation, and freeze the electoral map for 25 years. The key change is that the 132nd Amendment Bill increases Lok Sabha seats in each state by a uniform 50%, de-linking seat size from population, unlike the earlier bill.",
+      "why_it_matters": "This uniform increase ensures no state loses seats relative to others, addressing concerns that population-based delimitation would penalise states that controlled population growth.",
+      "key_fact": "Lok Sabha strength to increase from 550 to 850",
+      "source_url": "https://indianexpress.com/article/explained/explained-politics/bills-delimitation-women-reservation-provisions-10983630/",
+      "date": "2026-11-30",
+      "quiz": {
+        "q": "What is the maximum Lok Sabha strength proposed under the 132nd Amendment Bill?",
+        "options": [
+          "750",
+          "800",
+          "850",
+          "900"
+        ],
+        "answer": 2,
+        "explain": "The bill increases the maximum strength of the Lok Sabha from 550 to 850."
+      },
+      "tags": [
+        "delimitation",
+        "constitution amendment",
+        "women's reservation"
+      ]
+    },
+    {
+      "id": "news-2026-11-30-03",
+      "type": "news",
+      "category": "polity",
+      "headline": "Explainer: What delimitation means and why it is linked to women's reservation",
+      "body": "Delimitation is the periodic redrawing of electoral constituency boundaries and reallocation of parliamentary seats among states based on population. Article 81 of the Constitution provides for the 'one person, one vote, one value' principle. The government's new bill proposes a 50% increase in Lok Sabha seats, potentially taking the strength to 850, while freezing states' relative share until 2051.",
+      "why_it_matters": "Delimitation affects how many MPs each state has and the shape of constituencies, which impacts political representation for citizens across the country.",
+      "key_fact": "Article 81 mandates 'one person, one vote, one value' principle",
+      "source_url": "https://indianexpress.com/article/explained/explained-politics/delimitation-bill-2026-lok-sabha-seats-womens-reservation-10983754/",
+      "date": "2026-11-30",
+      "quiz": {
+        "q": "Which Article of the Constitution provides for the 'one person, one vote, one value' principle?",
+        "options": [
+          "Article 80",
+          "Article 81",
+          "Article 82",
+          "Article 83"
+        ],
+        "answer": 1,
+        "explain": "Article 81(2)(a) provides that the ratio between seats and population shall be the same for all states as far as practicable."
+      },
+      "tags": [
+        "delimitation",
+        "constitution",
+        "explainer"
+      ]
+    },
+    {
+      "id": "news-2026-11-30-04",
+      "type": "news",
+      "category": "polity",
+      "headline": "PM Modi says Nari Shakti Vandan amendment is need of the hour",
+      "body": "Prime Minister Narendra Modi reiterated the government's commitment to women's empowerment, stating that the struggle for greater participation of women has been ongoing for decades. In a video message posted on X, he said the Nari Shakti Vandan amendment is the need of the hour and that the government is determined to fulfil it for the future of the country.",
+      "why_it_matters": "The Nari Shakti Vandan Adhiniyam is the constitutional amendment that provides for 33% reservation for women in Parliament and state legislatures, a significant step for gender representation.",
+      "key_fact": "Nari Shakti Vandan amendment is the need of the hour",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343461",
+      "date": "2026-11-30",
+      "quiz": {
+        "q": "What does PM Modi describe as the need of the hour?",
+        "options": [
+          "Delimitation Bill",
+          "Nari Shakti Vandan amendment",
+          "Union Territories Laws amendment",
+          "Census 2051"
+        ],
+        "answer": 1,
+        "explain": "PM Modi stated that the Nari Shakti Vandan amendment is the need of the hour."
+      },
+      "tags": [
+        "women's reservation",
+        "PM Modi",
+        "empowerment"
+      ]
+    },
+    {
+      "id": "news-2026-11-30-05",
+      "type": "news",
+      "category": "economy",
+      "headline": "Q2 GDP data: Headline growth around 8% but details matter more",
+      "body": "Economists predict real GDP growth of around 8% for the July-September quarter, as MoSPI releases data. While the headline number dominates discussion, other metrics like nominal GDP growth, exports, and private investment are key to understanding the economy's health. Merchandise exports surged 45% year-on-year in October to a record $49.47 billion.",
+      "why_it_matters": "GDP growth affects jobs, incomes, and government finances; understanding its drivers helps assess whether growth is sustainable and inclusive.",
+      "key_fact": "October merchandise exports hit record $49.47 billion",
+      "source_url": "https://indianexpress.com/article/explained/explained-economics/what-to-monitor-in-july-september-gdp-data-10983521/",
+      "date": "2026-11-30",
+      "quiz": {
+        "q": "What was the value of India's merchandise exports in October?",
+        "options": [
+          "$39.47 billion",
+          "$44.47 billion",
+          "$49.47 billion",
+          "$54.47 billion"
+        ],
+        "answer": 2,
+        "explain": "The article states that merchandise exports surged 45% year-on-year in October to a record $49.47 billion."
+      },
+      "tags": [
+        "GDP",
+        "economy",
+        "exports"
+      ]
+    },
+    {
+      "id": "news-2026-11-30-06",
+      "type": "news",
+      "category": "economy",
+      "headline": "RBI expected to raise repo rate by 25 bps to 5.75%",
+      "body": "The RBI's Monetary Policy Committee is expected to raise the benchmark repo rate by 25 basis points to 5.75% at its December 4 meeting, its second consecutive hike, according to a Mint survey of 10 economists; four expect a 50 bps increase. Headline inflation stood at 6.1% in October, above the RBI's 2-6% tolerance band, with food inflation at 8.5%.",
+      "why_it_matters": "A higher repo rate makes home, auto and personal loans costlier, directly affecting EMIs for ordinary borrowers.",
+      "key_fact": "Repo rate may rise 25 bps to 5.75%",
+      "source_url": "https://www.livemint.com/economy/rbi-seen-raising-rates-by-25-bps-but-inflation-risks-keep-bigger-hike-on-table-11795943971852.html",
+      "date": "2026-11-30",
+      "quiz": {
+        "q": "By how much is the RBI expected to raise the repo rate, according to the economists surveyed?",
+        "options": [
+          "25 basis points",
+          "50 basis points",
+          "75 basis points",
+          "10 basis points"
+        ],
+        "answer": 0,
+        "explain": "Six of the 10 economists surveyed by Mint expect a 25 bps hike to 5.75%, while four expect 50 bps."
+      },
+      "tags": [
+        "RBI",
+        "repo rate",
+        "inflation",
+        "monetary policy"
+      ]
+    },
+    {
+      "id": "news-2026-11-30-07",
+      "type": "news",
+      "category": "economy",
+      "headline": "India-Canada trade pact talks at advanced stage, says Commerce Secretary",
+      "body": "Commerce Secretary Rajesh Agrawal said on November 30, 2026 that negotiations for a free trade agreement with Canada are at an advanced stage. India and Canada concluded the sixth round of talks on the proposed Comprehensive Economic Partnership Agreement (CEPA) on November 20. Bilateral trade fell 8.23% to $7.95 billion in 2025-26, with a $1.38 billion surplus in India's favour; both sides target $50 billion by 2030.",
+      "why_it_matters": "A trade pact could lower tariffs and ease market access for Indian exporters, affecting jobs and prices in traded goods.",
+      "key_fact": "India-Canada CEPA; $50 billion trade target by 2030",
+      "source_url": "https://www.thehindu.com/business/Economy/trade-pact-talks-with-canada-at-advanced-stage-commerce-secretary/article71760036.ece",
+      "date": "2026-11-30",
+      "quiz": {
+        "q": "What is the proposed India-Canada trade agreement called?",
+        "options": [
+          "Comprehensive Economic Partnership Agreement (CEPA)",
+          "Regional Comprehensive Economic Partnership (RCEP)",
+          "India-Canada Free Trade Treaty (ICFT)",
+          "Bilateral Investment Protection Agreement (BIPA)"
+        ],
+        "answer": 0,
+        "explain": "The sixth round of CEPA negotiations between India and Canada concluded on November 20."
+      },
+      "tags": [
+        "India-Canada",
+        "trade",
+        "CEPA",
+        "exports"
+      ]
+    },
+    {
+      "id": "news-2026-11-30-08",
+      "type": "news",
+      "category": "economy",
+      "headline": "Forex reserves fall $4.44 billion to $700.90 billion, 16-week low",
+      "body": "India's foreign exchange reserves fell by $4.44 billion to $700.90 billion in the week ended November 20, 2026, the lowest in 16 weeks, according to RBI data. Gold reserves dropped $4.095 billion to $94.519 billion, accounting for nearly 92% of the decline, following a crash in global gold prices. Foreign currency assets fell $266 million to $583.186 billion; reserves remain $12.794 billion higher than a year earlier.",
+      "why_it_matters": "Forex reserves act as a buffer against external shocks and support the rupee's stability, which affects import costs and inflation.",
+      "key_fact": "$700.90 billion forex reserves; gold 92% of decline",
+      "source_url": "https://www.livemint.com/economy/indias-forex-reserves-hit-16-week-low-gold-crash-accounts-for-92-of-weekly-decline-what-next-11795927659863.html",
+      "date": "2026-11-30",
+      "quiz": {
+        "q": "Which component caused nearly 92% of the weekly fall in India's forex reserves?",
+        "options": [
+          "Gold reserves",
+          "Foreign currency assets",
+          "Special Drawing Rights",
+          "Reserve position with the IMF"
+        ],
+        "answer": 0,
+        "explain": "Gold reserves fell by $4.095 billion after a crash in gold prices, accounting for most of the $4.44 billion decline."
+      },
+      "tags": [
+        "forex reserves",
+        "RBI",
+        "gold",
+        "rupee"
+      ]
+    },
+    {
+      "id": "news-2026-11-30-09",
+      "type": "news",
+      "category": "polity",
+      "headline": "Supreme Court declines interim stay on mandatory six-stanza Vande Mataram",
+      "body": "The Supreme Court on November 30, 2026 refused interim relief against a statutory amendment and government directive making it mandatory to sing all six stanzas of Vande Mataram at official events. A Bench of Justices Joymalya Bagchi and V. Mohana said it would await the government's reply and hold a detailed hearing. Petitioner counsel Mohan Gopal argued the directive humiliates a particular community and raises questions of fraternity and equality.",
+      "why_it_matters": "The case tests constitutional guarantees of equality and fraternity against state-mandated cultural practices at official events.",
+      "key_fact": "SC to hear challenge to mandatory six-stanza Vande Mataram",
+      "source_url": "https://www.thehindu.com/news/national/sc-refuses-to-stay-centres-notification-on-singing-all-six-stanzas-of-vande-mataram/article71759942.ece",
+      "date": "2026-11-30",
+      "quiz": {
+        "q": "What did the Supreme Court do about the challenge to the six-stanza Vande Mataram directive?",
+        "options": [
+          "Declined to grant interim relief, ordered a detailed hearing",
+          "Struck down the directive immediately",
+          "Stayed the government notification",
+          "Referred the case to a larger Bench"
+        ],
+        "answer": 0,
+        "explain": "The court refrained from interim relief and said it would hear the matter in detail after the government's reply."
+      },
+      "tags": [
+        "Supreme Court",
+        "Vande Mataram",
+        "constitutional law"
+      ]
+    },
+    {
+      "id": "news-2026-11-30-10",
+      "type": "news",
+      "category": "polity",
+      "headline": "SC questions FSSAI on how it will set 'high' sugar, salt, fat thresholds",
+      "body": "The Supreme Court on September 10, 2026 questioned the FSSAI on how it would determine whether packaged foods are 'high' in sugar, salt or fat under its proposed front-of-pack warning labels. The FSSAI proposed red hexagonal warnings on products high in two or more of fat, sugar or salt, using thresholds from ICMR-NIN's Dietary Guidelines for Indians, 2024. The court was hearing a PIL by non-profits 3S and Our Health.",
+      "why_it_matters": "Front-of-pack warning labels help consumers identify unhealthy packaged foods, a public health concern given rising diet-related disease.",
+      "key_fact": "FSSAI red warning label proposal; ICMR-NIN 2024 guidelines",
+      "source_url": "https://www.thehindu.com/news/national/front-of-pack-labels-on-packaged-food-supreme-court-says-it-is-concerned-about-health-of-people/article71450760.ece",
+      "date": "2026-11-30",
+      "quiz": {
+        "q": "Which body issued the Dietary Guidelines for Indians, 2024, which the FSSAI relies on for thresholds?",
+        "options": [
+          "ICMR-National Institute of Nutrition",
+          "FSSAI",
+          "NITI Aayog",
+          "Ministry of Health and Family Welfare"
+        ],
+        "answer": 0,
+        "explain": "The FSSAI said its thresholds would follow the ICMR-NIN Dietary Guidelines for Indians, 2024."
+      },
+      "tags": [
+        "FSSAI",
+        "Supreme Court",
+        "food labelling",
+        "public health"
+      ]
+    },
+    {
+      "id": "news-2026-11-30-11",
+      "type": "news",
+      "category": "polity",
+      "headline": "Centre begins OBC service allocation after Supreme Court creamy layer ruling",
+      "body": "The Union Government has started complying with a Supreme Court judgement of March 11, 2026, allocating services to OBC candidates of the 2025 Civil Services Examination who were earlier treated as 'creamy layer' because their parents worked in PSUs or government jobs. About 20 candidates of the 2025 batch benefit now; compliance for others selected since 2016 is in process, with a deadline of January 6.",
+      "why_it_matters": "The 'creamy layer' test decides whether an OBC candidate can claim reservation benefits, so how it is applied directly affects access to civil services jobs.",
+      "key_fact": "Creamy layer cannot be decided by parental income alone",
+      "source_url": "https://indianexpress.com/article/india/entre-complies-sc-order-obc-creamy-layer-civil-services-10983726/",
+      "date": "2026-11-30",
+      "quiz": {
+        "q": "What did the Supreme Court hold about 'creamy layer' status for OBCs?",
+        "options": [
+          "Income or salary alone cannot determine creamy layer status",
+          "Only parental income above Rs 8 lakh decides creamy layer",
+          "Creamy layer applies only to private sector employees",
+          "OBC certificates must be renewed every year"
+        ],
+        "answer": 0,
+        "explain": "The court reaffirmed that status and category of parents' posts must also be considered, not income alone."
+      },
+      "tags": [
+        "OBC",
+        "Supreme Court",
+        "civil services",
+        "reservation"
+      ]
+    },
+    {
+      "id": "news-2026-11-30-12",
+      "type": "news",
+      "category": "polity",
+      "headline": "Supreme Court seeks fresh UP status report in Lakhimpur Kheri case",
+      "body": "The Supreme Court on November 30, 2026 directed the Uttar Pradesh Government to file a fresh status report on the trial in the 2021 Lakhimpur Kheri violence case involving Ashish Mishra, son of former Union Minister Ajay Mishra. The Bench of Justices Joymalya Bagchi and V. Mohana asked for the status of both the main case and the counter case, and adjourned the hearing until after the winter vacation. The bail cancellation plea will be taken up later.",
+      "why_it_matters": "The case, in which four farmers were among eight killed in October 2021, is a test of how quickly high-profile violence trials proceed.",
+      "key_fact": "Eight people, including four farmers, killed in October 2021",
+      "source_url": "https://www.thehindu.com/news/national/uttar-pradesh/lakhimpur-kheri-violence-supreme-court-asks-up-government-to-file-fresh-status-report-on-progress-of-trial/article71760124.ece",
+      "date": "2026-11-30",
+      "quiz": {
+        "q": "How many people died in the October 2021 Lakhimpur Kheri violence?",
+        "options": [
+          "Four",
+          "Six",
+          "Eight",
+          "Twelve"
+        ],
+        "answer": 2,
+        "explain": "Eight people, including four farmers, were killed in Tikunia during the farmers' protest."
+      },
+      "tags": [
+        "Lakhimpur Kheri",
+        "Supreme Court",
+        "trial"
+      ]
+    },
+    {
+      "id": "news-2026-11-30-13",
+      "type": "news",
+      "category": "science",
+      "headline": "Astrobase raises ₹700 crore to build reusable rockets in India",
+      "body": "Bengaluru-based Astrobase Space Technologies has raised ₹700 crore in a Series A round led by Peak XV Partners, with participation from an ADIA subsidiary. Founded in 2024 by former ISRO scientist Devakumar Thammisetty and entrepreneur Neeraj Khandelwal, the company is developing a full-flow staged combustion LOX-methane engine and runs India's first private high-thrust cryogenic engine test facility in Andhra Pradesh. It targets a first orbital launch in early 2029.",
+      "why_it_matters": "Private space funding shows India's launch sector moving beyond ISRO, with an aim to make the country a top space-launch nation.",
+      "key_fact": "Astrobase raised ₹700 crore in Series A funding",
+      "source_url": "https://www.thehindu.com/news/cities/bangalore/bengaluru-based-space-company-astrobase-raises-700-crore-everest-advanced-medium-lift-reusable-rocket/article71759926.ece",
+      "date": "2026-11-30",
+      "quiz": {
+        "q": "How much did Astrobase Space Technologies raise in its Series A round?",
+        "options": [
+          "₹70 crore",
+          "₹300 crore",
+          "₹700 crore",
+          "₹1,000 crore"
+        ],
+        "answer": 2,
+        "explain": "The round was led by Peak XV Partners with participation from an ADIA subsidiary."
+      },
+      "tags": [
+        "space",
+        "startup",
+        "Astrobase",
+        "funding"
+      ]
+    },
+    {
+      "id": "news-2026-11-30-14",
+      "type": "news",
+      "category": "science",
+      "headline": "ISRO invites industry bids for human spaceflight analog facility",
+      "body": "ISRO's Human Space Flight Centre in Bengaluru issued an Expression of Interest on November 26, 2026, inviting Indian industry to fully execute Mission ANTARIKSH, the country's Earth-based human spaceflight analog simulation facility. The facility will support crew training, mission rehearsal and system validation, with Gaganyaan and Bharatiya Antariksh Station simulator modules, a Mission Control Centre and a Neutral Buoyancy Simulator, and will run six analog mission campaigns in two phases.",
+      "why_it_matters": "India plans an operational space station by 2035 and a crewed lunar mission by 2040, and ground simulators are essential for training astronauts safely.",
+      "key_fact": "Mission ANTARIKSH is India's human spaceflight analog facility",
+      "source_url": "https://www.thehindu.com/sci-tech/science/isro-invites-indian-industry-to-develop-human-space-flight-analog-simulation-facility/article71751015.ece",
+      "date": "2026-11-30",
+      "quiz": {
+        "q": "What is the name of India's Earth-based human spaceflight analog simulation facility?",
+        "options": [
+          "Gaganyaan",
+          "Mission ANTARIKSH",
+          "Bharatiya Antariksh Station",
+          "Shenzhou"
+        ],
+        "answer": 1,
+        "explain": "HSFC's EoI covers complete execution of Mission ANTARIKSH, the analog simulation facility."
+      },
+      "tags": [
+        "ISRO",
+        "Gaganyaan",
+        "space",
+        "HSFC"
+      ]
+    },
+    {
+      "id": "news-2026-11-30-15",
+      "type": "news",
+      "category": "science",
+      "headline": "Shenzhou-23 returns with first Pakistani astronaut on a Chinese mission",
+      "body": "China's Shenzhou-23 spacecraft returned safely on November 30, 2026, with Chinese astronauts Zhang Zhiyuan and Li Jiaying and Pakistani astronaut Muhammad Zeeshan Ali, landing at Dongfeng in Inner Mongolia. Ali, a Pakistan Air Force pilot and payload specialist, is the first foreign astronaut to fly on a Chinese space mission. China and Pakistan signed a deal in February 2025 for training Pakistani astronauts.",
+      "why_it_matters": "It marks China's first foreign astronaut flight, highlighting space as an arena of strategic partnership and competition.",
+      "key_fact": "Muhammad Zeeshan Ali is the first foreign astronaut on a Chinese mission",
+      "source_url": "https://www.thehindu.com/sci-tech/science/chinas-shenzhou-23-spacecraft-with-pakistani-astronaut-returns-safely-state-media/article71759342.ece",
+      "date": "2026-11-30",
+      "quiz": {
+        "q": "Who was the first foreign astronaut to fly on a Chinese space mission?",
+        "options": [
+          "Zhang Zhiyuan",
+          "Li Jiaying",
+          "Muhammad Zeeshan Ali",
+          "Devakumar Thammisetty"
+        ],
+        "answer": 2,
+        "explain": "Ali, a Pakistan Air Force pilot, returned aboard Shenzhou-23 from the Tiangong space station."
+      },
+      "tags": [
+        "China",
+        "space",
+        "Pakistan",
+        "Shenzhou"
+      ]
+    },
+    {
+      "id": "news-2026-11-30-16",
+      "type": "news",
+      "category": "science",
+      "headline": "Northeast India's first astro-tourism observatory opens in Arunachal Pradesh",
+      "body": "Starscapes, an astro-tourism company, and the Arunachal Pradesh Tourism Department inaugurated the Northeast's first astro-tourism observatory at Anini in Dibang Valley district on November 29. The facility, overlooking the Matu Waterfall, holds five to six visitors at a time and uses a 235 mm Celestron NexStar Evolution 9.25 telescope with a GoTo mount to show Saturn's rings, Jupiter's moons and star clusters.",
+      "why_it_matters": "It adds a niche tourism option for a remote Himalayan region, using its dark night skies to draw visitors and local income.",
+      "key_fact": "Northeast's first astro-tourism observatory at Anini, Dibang Valley",
+      "source_url": "https://www.thehindu.com/news/national/arunachal-pradesh/anini-observatory-northeast-first-astro-tourism-arunachal-pradesh/article71759539.ece",
+      "date": "2026-11-30",
+      "quiz": {
+        "q": "Where is the Northeast's first astro-tourism observatory located?",
+        "options": [
+          "Anini, Dibang Valley district",
+          "Tawang, Arunachal Pradesh",
+          "Shillong, Meghalaya",
+          "Dibrugarh, Assam"
+        ],
+        "answer": 0,
+        "explain": "The observatory was inaugurated at Anini in Dibang Valley district, about 373 km by road from Dibrugarh Airport."
+      },
+      "tags": [
+        "astro-tourism",
+        "Arunachal Pradesh",
+        "tourism",
+        "science"
+      ]
+    },
+    {
+      "id": "news-2026-11-30-17",
+      "type": "news",
+      "category": "environment",
+      "headline": "New cardinal fish species from Bay of Bengal named Siphamia bengalensis",
+      "body": "Researchers from the Zoological Survey of India identified a new species of cardinal fish, Siphamia bengalensis, from two specimens collected as trawl bycatch at Chennai's Kasimedu landing centre in June 2022. The fish, proposed as the Bengal cardinal fish, is silvery-grey with three black stripes, measured about 41-48 mm, and is known only from waters off Chennai at depths of 25-55 metres.",
+      "why_it_matters": "It shows that fishery bycatch, usually discarded, can reveal undocumented marine biodiversity along India's coast.",
+      "key_fact": "Siphamia bengalensis, a new cardinal fish named after the Bay of Bengal",
+      "source_url": "https://www.thehindu.com/sci-tech/energy-and-environment/new-fish-species-found-off-chennai-coast-named-after-bay-of-bengal/article71757274.ece",
+      "date": "2026-11-30",
+      "quiz": {
+        "q": "Which organisation identified the new fish species Siphamia bengalensis?",
+        "options": [
+          "Zoological Survey of India",
+          "Central Marine Fisheries Research Institute",
+          "National Institute of Oceanography",
+          "Wildlife Institute of India"
+        ],
+        "answer": 0,
+        "explain": "The discovery was published by Sweta Beura and Bineesh K.K. of the ZSI's Marine Biology Regional Centre in Chennai."
+      },
+      "tags": [
+        "marine biodiversity",
+        "ZSI",
+        "Chennai",
+        "new species"
+      ]
+    },
+    {
+      "id": "news-2026-11-30-18",
+      "type": "news",
+      "category": "environment",
+      "headline": "Antarctic ozone hole among largest on record this year, ESA says",
+      "body": "The European Space Agency said this year's ozone hole over Antarctica is among the largest since satellite monitoring began nearly five decades ago. Copernicus data showed it covered 27.3 million sq. km on September 20, about 31% above the two-decade average. NASA and NOAA ranked it the seventh largest on record. Scientists attribute year-to-year variation to natural factors and say the layer is still recovering.",
+      "why_it_matters": "The ozone layer shields life from harmful ultraviolet radiation, and the 1987 Montreal Protocol phase-out of CFCs underpins its long-term recovery.",
+      "key_fact": "Ozone hole 27.3 million sq. km on September 20",
+      "source_url": "https://www.thehindu.com/sci-tech/science/ozone-hole-largest-in-a-decade-yet-world-remains-on-track-to-shrinking-it/article71753776.ece",
+      "date": "2026-11-30",
+      "quiz": {
+        "q": "Which programme's data measured this year's ozone hole at 27.3 million sq. km?",
+        "options": [
+          "Copernicus",
+          "Montreal Protocol",
+          "British Antarctic Survey",
+          "European Space Agency's Gaia mission"
+        ],
+        "answer": 0,
+        "explain": "Copernicus, the EU's environmental monitoring programme, recorded the ozone hole at 27.3 million sq. km on September 20."
+      },
+      "tags": [
+        "ozone",
+        "climate",
+        "Antarctica",
+        "ESA"
+      ]
+    },
+    {
+      "id": "news-2026-11-30-19",
+      "type": "news",
+      "category": "environment",
+      "headline": "National Zoological Park records 44 bird species in 23rd Sunday Bird Walk",
+      "body": "The National Zoological Park in New Delhi held the 23rd edition of its Sunday Bird Walk on November 29, 2026, bringing together nature lovers, students, wildlife photographers and volunteers. Participants recorded 44 bird species and more than 350 birds, helping document the zoo's avian diversity. Director Dr. Sanjeet Kumar praised their participation and said such walks build bird identification skills and awareness of biodiversity conservation.",
+      "why_it_matters": "Citizen science walks generate useful biodiversity records while helping ordinary people learn about local birds and conservation.",
+      "key_fact": "44 bird species recorded at the 23rd Sunday Bird Walk",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343570",
+      "date": "2026-11-30",
+      "quiz": {
+        "q": "How many bird species were recorded during the 23rd Sunday Bird Walk at the National Zoological Park?",
+        "options": [
+          "44",
+          "23",
+          "350",
+          "81"
+        ],
+        "answer": 0,
+        "explain": "The walk recorded 44 bird species, with more than 350 individual birds."
+      },
+      "tags": [
+        "birdwatching",
+        "citizen science",
+        "Delhi",
+        "conservation"
+      ]
+    },
+    {
+      "id": "news-2026-11-30-20",
+      "type": "news",
+      "category": "international",
+      "headline": "Kim Jong Un to make first state visit to China at Xi's invitation",
+      "body": "North Korea and China announced on November 30, 2026, that Kim Jong Un will visit China at President Xi Jinping's invitation, without giving a date or agenda. Xinhua called it a state visit, the first of that level since Kim took power in late 2011; his previous six trips were mostly official visits. Experts expect focus on economic cooperation and trade.",
+      "why_it_matters": "Closer North Korea-China ties affect regional security and trade in East Asia, including how the US and its allies engage with both countries.",
+      "key_fact": "First state visit by Kim Jong Un to China",
+      "source_url": "https://www.thehindu.com/news/international/north-koreas-kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/article71759599.ece",
+      "date": "2026-11-30",
+      "quiz": {
+        "q": "How is Kim Jong Un's upcoming trip to China being described by Xinhua?",
+        "options": [
+          "A state visit",
+          "An official visit",
+          "A working visit",
+          "A goodwill tour"
+        ],
+        "answer": 0,
+        "explain": "Xinhua described the trip as a state visit, the first of that level since Kim took power in late 2011."
+      },
+      "tags": [
+        "China",
+        "North Korea",
+        "diplomacy",
+        "Xi Jinping"
+      ]
+    }
+  ]
+}
