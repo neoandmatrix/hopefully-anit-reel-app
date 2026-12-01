@@ -1,0 +1,529 @@
+{
+  "date": "2026-12-01",
+  "cards": [
+    {
+      "id": "news-2026-12-01-01",
+      "type": "news",
+      "category": "economy",
+      "headline": "GDP growth rises to 7.9% in July-September quarter",
+      "body": "India's GDP grew 7.9% in the July-September 2026 quarter, up from 7.8% in the previous quarter, despite higher global energy prices and an El Niño-hit monsoon. Manufacturing expanded 9.3%, and construction and utilities drove the acceleration, while services growth slowed for a second straight quarter. Agriculture grew 2.1%, down from 3.6%, and government spending fell 0.9%. First-half growth averaged 7.9%.",
+      "why_it_matters": "GDP growth is the broadest measure of the economy's health, affecting jobs, incomes and the government's ability to spend on welfare.",
+      "key_fact": "GDP grew 7.9% in Q2 (July-September) of FY 2026-27",
+      "source_url": "https://www.thehindu.com/business/Economy/indias-gdp-grows-79-in-july-september-2026-quarter-fy/article71760815.ece",
+      "date": "2026-12-01",
+      "quiz": {
+        "q": "What was India's GDP growth rate in the July-September 2026 quarter?",
+        "options": [
+          "7.8%",
+          "7.9%",
+          "9.3%",
+          "2.1%"
+        ],
+        "answer": 1,
+        "explain": "GDP growth quickened to 7.9% in Q2, slightly above the 7.8% recorded in the first quarter."
+      },
+      "tags": [
+        "GDP",
+        "economy",
+        "manufacturing"
+      ]
+    },
+    {
+      "id": "news-2026-12-01-02",
+      "type": "news",
+      "category": "polity",
+      "headline": "Lok Sabha passes Delimitation Bill 363-166",
+      "body": "The Lok Sabha approved legislation to increase the strength of Parliament and state legislatures by 50% and redraw constituency boundaries to reflect population changes, with 363 voting in favour and 166 against, meeting the two-thirds threshold. The bill is linked to implementing 33% reservation for women in legislatures. It still needs Rajya Sabha approval. An earlier attempt in April had failed for want of a two-thirds majority.",
+      "why_it_matters": "Delimitation will reshape how many seats each state has, and the linked women's quota could significantly change representation in Indian politics.",
+      "key_fact": "Delimitation Bill passed Lok Sabha 363-166",
+      "source_url": "https://www.livemint.com/news/india/delimitation-bill-passed-lok-sabha-11796131645193.html",
+      "date": "2026-12-01",
+      "quiz": {
+        "q": "By how much does the Delimitation Bill propose to increase the strength of Parliament and state legislatures?",
+        "options": [
+          "33%",
+          "25%",
+          "50%",
+          "Two-thirds"
+        ],
+        "answer": 2,
+        "explain": "The bill proposes increasing the strength of legislative bodies by 50% and redrawing constituency boundaries."
+      },
+      "tags": [
+        "Delimitation",
+        "Lok Sabha",
+        "women's reservation"
+      ]
+    },
+    {
+      "id": "news-2026-12-01-03",
+      "type": "news",
+      "category": "polity",
+      "headline": "Amit Shah speaks on 132nd Constitution Amendment Bill in Lok Sabha",
+      "body": "Home Minister Amit Shah participated in Lok Sabha discussion on the Constitution (132nd Amendment) Bill, 2026 and the Delimitation (Second) Bill, 2026. He said women will get at least 33% representation in legislatures, and cited amendments to Articles 54 and 55 so Jammu and Kashmir MLAs can vote in presidential elections with vote values fixed as in 1971. Article 81 changes could allow a House of up to 850 seats.",
+      "why_it_matters": "Constitutional amendments on delimitation and women's reservation will shape India's electoral map and representation for decades.",
+      "key_fact": "Constitution (132nd Amendment) Bill, 2026",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344321",
+      "date": "2026-12-01",
+      "quiz": {
+        "q": "Which two Bills were discussed in the Lok Sabha, according to Amit Shah?",
+        "options": [
+          "GST (Amendment) Bill and Finance Bill",
+          "Constitution (132nd Amendment) Bill and Delimitation (Second) Bill",
+          "Women's Reservation Bill and Census Bill",
+          "Article 370 Bill and Reorganisation Bill"
+        ],
+        "answer": 1,
+        "explain": "Shah took part in the discussion on the Constitution (132nd Amendment) Bill, 2026 and the Delimitation (Second) Bill, 2026."
+      },
+      "tags": [
+        "Constitution",
+        "Amit Shah",
+        "delimitation",
+        "women's reservation"
+      ]
+    },
+    {
+      "id": "news-2026-12-01-04",
+      "type": "news",
+      "category": "economy",
+      "headline": "GST collections rise 27% to ₹2.16 lakh crore in November",
+      "body": "Gross GST collections grew 27.2% year-on-year to about ₹2.16 lakh crore in November 2026, with import revenue up 40.7% and domestic collections up 22.2%, reflecting festive demand. Refunds jumped sharply, so net GST revenue rose only 16.8% to ₹1.78 lakh crore, and net domestic revenue growth slipped to 8.2%. Experts cautioned that the headline gross figure should not be read in isolation.",
+      "why_it_matters": "GST is a major source of government revenue, and its growth signals both economic activity and the fiscal space available for public spending.",
+      "key_fact": "Gross GST collections in November 2026: ₹2.16 lakh crore",
+      "source_url": "https://www.thehindu.com/business/Economy/gross-gst-mop-up-rises-27-to-over-216-lakh-crore-in-november/article71764021.ece",
+      "date": "2026-12-01",
+      "quiz": {
+        "q": "What were gross GST collections in November 2026?",
+        "options": [
+          "₹1.78 lakh crore",
+          "₹2.16 lakh crore",
+          "₹2.50 lakh crore",
+          "₹1.50 lakh crore"
+        ],
+        "answer": 1,
+        "explain": "Gross GST revenue rose 27.2% to about ₹2.16 lakh crore, while net collections after refunds stood at ₹1.78 lakh crore."
+      },
+      "tags": [
+        "GST",
+        "tax",
+        "economy"
+      ]
+    },
+    {
+      "id": "news-2026-12-01-05",
+      "type": "news",
+      "category": "economy",
+      "headline": "IIP growth hits series-high 13.2% in October on low base",
+      "body": "Industrial production growth accelerated to a series-high 13.2% in October 2026, largely due to a low base as the index had contracted 0.9% in October last year. Manufacturing grew 14.3%, capital goods 22.5%, and electricity 21%. However, mining contracted 0.6% for a fourth straight month. ICRA expects IIP growth to taper in November as the base turns adverse.",
+      "why_it_matters": "IIP is a key monthly indicator of industrial activity, but low-base effects mean headline numbers must be read with care.",
+      "key_fact": "IIP grew 13.2% in October 2026, a series high",
+      "source_url": "https://www.thehindu.com/business/Economy/iip-growth-surges-to-series-high-of-132-in-october-2026-on-low-base-effect/article71761184.ece",
+      "date": "2026-12-01",
+      "quiz": {
+        "q": "What was the IIP growth rate in October 2026?",
+        "options": [
+          "14.3%",
+          "22.5%",
+          "13.2%",
+          "0.9%"
+        ],
+        "answer": 2,
+        "explain": "The Index of Industrial Production rose 13.2% in October 2026, a series high, helped by a low base."
+      },
+      "tags": [
+        "IIP",
+        "industry",
+        "manufacturing"
+      ]
+    },
+    {
+      "id": "news-2026-12-01-06",
+      "type": "news",
+      "category": "polity",
+      "headline": "Vice President administers oath to 10 new Rajya Sabha MPs",
+      "body": "Vice President and Rajya Sabha Chairman C.P. Radhakrishnan administered the oath to 10 newly elected or re-elected members in the Rajya Sabha chamber. Nine took the oath in Hindi and one in Bangla. Eight of the members are from Uttar Pradesh, and one each from Uttarakhand and West Bengal. The oath allows them to take part in House sittings resuming from December 2, 2026.",
+      "why_it_matters": "Swearing-in is a constitutional requirement before a member can sit and vote in Parliament, so it marks the start of their legislative role.",
+      "key_fact": "10 new Rajya Sabha members took oath",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344422",
+      "date": "2026-12-01",
+      "quiz": {
+        "q": "How many newly elected or re-elected MPs took oath in the Rajya Sabha chamber?",
+        "options": [
+          "8",
+          "10",
+          "12",
+          "17"
+        ],
+        "answer": 1,
+        "explain": "The article names ten members who were administered the oath by the Vice President."
+      },
+      "tags": [
+        "Rajya Sabha",
+        "Parliament",
+        "Oath"
+      ]
+    },
+    {
+      "id": "news-2026-12-01-07",
+      "type": "news",
+      "category": "polity",
+      "headline": "Supreme Court tightens norms for state police chief appointments",
+      "body": "The Supreme Court ruled that officers who have completed 32 years of service (Level-16 pay matrix) will be considered first by the UPSC's Empanelment Committee for the DGP post. ADGP-rank or Level-15 officers will be considered only if no eligible Level-16 officers are available or suitable. States cannot send a combined list, and the norms must be added to UPSC guidelines within eight weeks.",
+      "why_it_matters": "The DGP heads a state's police force, so clear, merit-based selection rules reduce political interference in a key law-and-order post.",
+      "key_fact": "32 years of service or Level-16 pay matrix",
+      "source_url": "https://www.thehindu.com/news/national/supreme-court-firms-up-appointment-norms-for-dgps/article71765867.ece",
+      "date": "2026-12-01",
+      "quiz": {
+        "q": "As per the new norms, which officers must the UPSC Empanelment Committee consider first for DGP posts?",
+        "options": [
+          "Officers with 25 years of service",
+          "Officers in Level-15 pay matrix only",
+          "Officers who completed 32 years of service (Level-16)",
+          "Officers nominated by the state government"
+        ],
+        "answer": 2,
+        "explain": "The court said Level-16 officers with 32 years of service are considered in the first instance."
+      },
+      "tags": [
+        "Supreme Court",
+        "DGP",
+        "UPSC"
+      ]
+    },
+    {
+      "id": "news-2026-12-01-08",
+      "type": "news",
+      "category": "polity",
+      "headline": "Census 2027 field work begins in Goa, Punjab, UP and Uttarakhand",
+      "body": "After a 15-day self-enumeration window, door-to-door population enumeration under the second phase of Census 2027 began in Goa, Punjab, Uttar Pradesh and the non-snowbound areas of Uttarakhand. Field work runs till January 4, 2027, with a revisional round from January 5 to 9. The reference date is January 5, 2027. Enumerators will use a mobile app with 40 notified questions.",
+      "why_it_matters": "Census data guides development planning and the distribution of resources and representation, so accurate household information matters to every resident.",
+      "key_fact": "Census 2027 reference date: January 5, 2027",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344489",
+      "date": "2026-12-01",
+      "quiz": {
+        "q": "What is the reference date for the second phase of Census 2027 in the four states and areas mentioned?",
+        "options": [
+          "January 1, 2027",
+          "January 5, 2027",
+          "March 1, 2027",
+          "February 25, 2027"
+        ],
+        "answer": 1,
+        "explain": "The article states the reference date for these states and areas is January 5, 2027 at 00:00 hours."
+      },
+      "tags": [
+        "Census 2027",
+        "Governance",
+        "Statistics"
+      ]
+    },
+    {
+      "id": "news-2026-12-01-09",
+      "type": "news",
+      "category": "international",
+      "headline": "India and Netherlands sign 17 MoUs, upgrade ties to Strategic Partnership",
+      "body": "During Prime Minister Narendra Modi's visit on May 16 and 17, India and the Netherlands elevated bilateral ties to a Strategic Partnership and signed 17 agreements and MoUs. Areas covered include water, agriculture and health, renewable energy, critical minerals, and a semiconductor fabrication project between TATA Electronics and Dutch firm ASML. Dutch PM Rob Jetten said he raised sensitive topics with PM Modi.",
+      "why_it_matters": "The semiconductor and clean-energy deals can support India's technology and manufacturing ambitions and deepen ties with a key European partner.",
+      "key_fact": "17 MoUs signed; ties upgraded to Strategic Partnership",
+      "source_url": "https://www.thehindu.com/news/national/india-netherlands-elevating-ties-to-strategic-partnership-says-pm-modi/article70988590.ece",
+      "date": "2026-12-01",
+      "quiz": {
+        "q": "Which Dutch company is involved in the semiconductor fabrication project with TATA Electronics?",
+        "options": [
+          "Philips",
+          "Shell",
+          "ASML",
+          "Unilever"
+        ],
+        "answer": 2,
+        "explain": "The article names Dutch company ASML as the partner in the semiconductor fabrication project with TATA Electronics."
+      },
+      "tags": [
+        "India-Netherlands",
+        "Diplomacy",
+        "Semiconductors"
+      ]
+    },
+    {
+      "id": "news-2026-12-01-10",
+      "type": "news",
+      "category": "international",
+      "headline": "India, U.S. say bilateral trade agreement at advanced stage",
+      "body": "The Ministry of External Affairs said on December 1, 2026, that the India-U.S. Bilateral Trade Agreement is at an advanced stage, with both sides working towards a balanced and commercially meaningful deal. U.S. chief negotiator Brendan Lynch was in New Delhi for talks. The visit followed a U.S. proposal for 25% tariffs on Indian imports, capped at 17% if a trade deal is agreed.",
+      "why_it_matters": "A concluded trade pact would set the tariff terms for Indian exports to the U.S., affecting exporters and prices in key sectors.",
+      "key_fact": "Proposed U.S. tariffs on India: 25%, capped at 17% with a trade deal",
+      "source_url": "https://www.thehindu.com/news/national/india-us-trade-deal-at-an-advanced-stage-mea/article71764899.ece",
+      "date": "2026-12-01",
+      "quiz": {
+        "q": "Under the U.S. proposal mentioned, what would the proposed tariffs on Indian imports be capped at if a bilateral trade deal is agreed?",
+        "options": [
+          "17%",
+          "25%",
+          "10%",
+          "50%"
+        ],
+        "answer": 0,
+        "explain": "The U.S. Trade Representative proposed 25% tariffs on Indian imports, with a provision to cap them at 17% if the two countries agree to a bilateral trade deal."
+      },
+      "tags": [
+        "India-US trade",
+        "tariffs",
+        "MEA",
+        "exports"
+      ]
+    },
+    {
+      "id": "news-2026-12-01-11",
+      "type": "news",
+      "category": "international",
+      "headline": "UAE in advanced talks for $800 million BrahMos missile deal",
+      "body": "The UAE is in advanced talks with India to buy at least five BrahMos supersonic cruise missile systems, in a deal estimated at around $800 million, Reuters reported. If signed, it would be the largest export deal for BrahMos, jointly developed by India and Russia. India's defence exports crossed $4 billion last financial year, against $107 million a little more than a decade ago.",
+      "why_it_matters": "A large export order would strengthen India's push to become an arms exporter rather than mainly an importer.",
+      "key_fact": "Around $800 million deal for at least five BrahMos systems",
+      "source_url": "https://www.livemint.com/news/india/uae-turns-to-india-for-800-million-brahmos-missiles-deal-as-iran-war-raises-concerns-over-us-arms-supplies-11796130540694.html",
+      "date": "2026-12-01",
+      "quiz": {
+        "q": "Which missile system is the UAE reportedly in advanced talks to buy from India?",
+        "options": [
+          "BrahMos",
+          "Agni-V",
+          "Prithvi-II",
+          "Astra"
+        ],
+        "answer": 0,
+        "explain": "The reported negotiations cover at least five BrahMos supersonic cruise missile systems."
+      },
+      "tags": [
+        "BrahMos",
+        "defence exports",
+        "UAE",
+        "missiles"
+      ]
+    },
+    {
+      "id": "news-2026-12-01-12",
+      "type": "news",
+      "category": "environment",
+      "headline": "Farm fire incidents down over 90% from 2021, says PIB",
+      "body": "With the 2026 paddy harvest season over, PIB said 7,682 farm fire incidents were recorded across Punjab, Haryana, NCR areas of Uttar Pradesh and Rajasthan, and Delhi, a 90.2% fall from 78,549 in 2021. However, incidents rose 26.3% from 6,082 in 2025. Punjab alone recorded 7,206 incidents, up 40.9% from 2025 but down 89.9% from 2021.",
+      "why_it_matters": "Stubble burning is a major seasonal contributor to air pollution in Delhi-NCR, so the trend matters for winter air quality.",
+      "key_fact": "7,682 farm fires in 2026, 90.2% fewer than in 2021",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344537",
+      "date": "2026-12-01",
+      "quiz": {
+        "q": "How many farm fire incidents were recorded in the 2026 paddy season, according to PIB?",
+        "options": [
+          "7,682",
+          "78,549",
+          "6,082",
+          "5,114"
+        ],
+        "answer": 0,
+        "explain": "The 2026 season recorded 7,682 incidents, compared with 78,549 in 2021 and 6,082 in 2025."
+      },
+      "tags": [
+        "stubble burning",
+        "air pollution",
+        "Punjab",
+        "CAQM"
+      ]
+    },
+    {
+      "id": "news-2026-12-01-13",
+      "type": "news",
+      "category": "environment",
+      "headline": "IMD forecasts warmer winter as strong El Nino persists",
+      "body": "The India Meteorological Department forecast above-normal minimum temperatures across most of India for December 2026 to February 2027, with fewer cold-wave days, as a very strong El Nino prevails. The Oceanic Niño Index stood at 2.46°C for August-October. The IMD said El Nino conditions are likely to persist until May 2027, and much of the Indo-Gangetic plains may see normal to below-normal daytime temperatures.",
+      "why_it_matters": "Warmer winters can affect crops, water availability and health, and fewer cold waves change seasonal conditions for millions.",
+      "key_fact": "Oceanic Niño Index at 2.46°C for August-October",
+      "source_url": "https://www.thehindu.com/sci-tech/energy-and-environment/warmer-winter-in-the-offing-on-the-back-of-el-nino-imd/article71761515.ece",
+      "date": "2026-12-01",
+      "quiz": {
+        "q": "What was the Oceanic Niño Index value for August-October, as cited by the IMD?",
+        "options": [
+          "2.46°C",
+          "1.46°C",
+          "3.46°C",
+          "0.46°C"
+        ],
+        "answer": 0,
+        "explain": "The ONI, which measures the three-month average sea-surface temperature anomaly in the central equatorial Pacific, stood at 2.46°C."
+      },
+      "tags": [
+        "IMD",
+        "El Nino",
+        "winter",
+        "weather"
+      ]
+    },
+    {
+      "id": "news-2026-12-01-14",
+      "type": "news",
+      "category": "environment",
+      "headline": "Delhi records AQI of 399 on December 1 morning",
+      "body": "New Delhi recorded an Air Quality Index of 399 on the morning of December 1, with smoky haze and PM2.5 at 274 micrograms per cubic metre. PM10 stood at 384, about 8.5 times the WHO guideline of 45. Delhi had the highest AQI among eight Indian metros, ahead of Mumbai at 245 and Pune at 243, and ranked 24th among the world's most polluted cities that morning.",
+      "why_it_matters": "High AQI levels affect the health of Delhi residents, especially children, the elderly and people with respiratory conditions.",
+      "key_fact": "Delhi AQI of 399 on December 1; PM2.5 at 274",
+      "source_url": "https://www.livemint.com/news/india/delhi-air-pollution-today-aqi-hits-399-on-december-1-as-capital-wakes-up-to-smoky-haze-11796092972316.html",
+      "date": "2026-12-01",
+      "quiz": {
+        "q": "What PM2.5 level did Delhi record on the morning of December 1?",
+        "options": [
+          "274 micrograms per cubic metre",
+          "384 micrograms per cubic metre",
+          "45 micrograms per cubic metre",
+          "1,148 micrograms per cubic metre"
+        ],
+        "answer": 0,
+        "explain": "Delhi's PM2.5 level stood at 274 micrograms per cubic metre, while PM10 was higher at 384."
+      },
+      "tags": [
+        "Delhi",
+        "AQI",
+        "air pollution",
+        "PM2.5"
+      ]
+    },
+    {
+      "id": "news-2026-12-01-15",
+      "type": "news",
+      "category": "science",
+      "headline": "Northeast's first astro-tourism observatory opens in Arunachal Pradesh",
+      "body": "Starscapes, an astro-tourism company, has opened the Northeast's first astro-tourism observatory at Anini in Arunachal Pradesh's Dibang Valley district, in association with the state Tourism Department. Tourism Minister Pasang Dorjee Sona inaugurated it on November 29. The facility, overlooking the Matu Waterfall, holds five to six visitors at a time and uses a 235 mm Celestron telescope with an automatic GoTo mount to track planets and star clusters.",
+      "why_it_matters": "It shows how states are developing niche tourism around natural assets like dark night skies, which can bring visitors and income to remote regions.",
+      "key_fact": "Northeast's first astro-tourism observatory is at Anini, Dibang Valley",
+      "source_url": "https://www.thehindu.com/news/national/arunachal-pradesh/anini-observatory-northeast-first-astro-tourism-arunachal-pradesh/article71759539.ece",
+      "date": "2026-12-01",
+      "quiz": {
+        "q": "Where in Arunachal Pradesh has the Northeast's first astro-tourism observatory been set up?",
+        "options": [
+          "Tawang",
+          "Anini in Dibang Valley district",
+          "Ziro",
+          "Pasighat"
+        ],
+        "answer": 1,
+        "explain": "The observatory is located at Anini in Dibang Valley district, overlooking the Matu Waterfall."
+      },
+      "tags": [
+        "astro-tourism",
+        "Arunachal Pradesh",
+        "tourism",
+        "science"
+      ]
+    },
+    {
+      "id": "news-2026-12-01-16",
+      "type": "news",
+      "category": "science",
+      "headline": "Compounded medicine cuts rare disorder drug cost from ₹9 crore to ₹2.5 lakh",
+      "body": "Two children in Hyderabad received tiratricol, a compounded medicine for Allan-Herndon-Dudley syndrome (AHDS), a rare genetic disorder affecting brain and nervous system development, mostly in boys. The annual supply costs about ₹2.5 lakh against ₹4.68 crore to ₹9 crore for the commercial version. The effort was led by paediatrician Sivaranjani Santosh with Access to Medicines India and the Netherlands-based Pharmaceutical Accountability Foundation, which supplied the first batch free to seven children.",
+      "why_it_matters": "It highlights how partnerships and compounding can make unaffordable rare-disease medicines reachable, while pointing to the need for domestic production.",
+      "key_fact": "AHDS is caused by mutations in the SLC16A2 gene",
+      "source_url": "https://www.thehindu.com/news/cities/Hyderabad/two-hyderabad-children-receive-low-cost-drug-for-rare-disorder/article71761202.ece",
+      "date": "2026-12-01",
+      "quiz": {
+        "q": "Which gene's mutation causes Allan-Herndon-Dudley syndrome?",
+        "options": [
+          "SLC16A2",
+          "CFTR",
+          "BRCA1",
+          "HBB"
+        ],
+        "answer": 0,
+        "explain": "The article states AHDS is caused by mutations in the SLC16A2 gene, which disrupts thyroid hormone transport into the brain."
+      },
+      "tags": [
+        "rare disease",
+        "health",
+        "AHDS",
+        "drug pricing"
+      ]
+    },
+    {
+      "id": "news-2026-12-01-17",
+      "type": "news",
+      "category": "science",
+      "headline": "NIMHANS study finds safety gaps in two-thirds of mental health chatbots",
+      "body": "A NIMHANS, Bengaluru study found that of 48 mental health AI chatbot applications available to Indian users, 31 had at least one safety concern. More than half failed to reliably detect or respond to expressions of suicidal thoughts. Nine either did not provide crisis helpline numbers or listed invalid ones, and less than half offered valid, India-specific helpline numbers along with immediate safety measures.",
+      "why_it_matters": "With more people turning to AI apps for mental health support, unsafe or missing crisis helpline information can put vulnerable users at risk.",
+      "key_fact": "31 of 48 mental health chatbots had at least one safety concern",
+      "source_url": "https://www.thehindu.com/news/national/karnataka/nearly-two-thirds-of-mental-health-ai-chatbots-have-safety-gaps-nimhans-study/article71762131.ece",
+      "date": "2026-12-01",
+      "quiz": {
+        "q": "How many of the 48 chatbots evaluated in the NIMHANS study had at least one safety concern?",
+        "options": [
+          "12",
+          "31",
+          "24",
+          "48"
+        ],
+        "answer": 1,
+        "explain": "The study found that 31 of the 48 applications evaluated had at least one safety concern."
+      },
+      "tags": [
+        "mental health",
+        "AI",
+        "NIMHANS",
+        "safety"
+      ]
+    },
+    {
+      "id": "news-2026-12-01-18",
+      "type": "news",
+      "category": "science",
+      "headline": "India's 5G subscriptions to reach 1.2 billion by 2032: Ericsson report",
+      "body": "According to the Ericsson Mobility Report, India's active smartphone data consumption is projected to rise from 41 GB per month in 2026 to 77 GB by 2032, with 5G subscriptions set to hit 1.2 billion. Over 65 percent of 5G connections use Standalone architecture, and Fixed Wireless Access connections crossed 19 million in Q3 2026. Globally, mobile data traffic reached 229 exabytes in Q3 2026, with video driving nearly 80 percent.",
+      "why_it_matters": "Rising data use and 5G adoption affect network investment, service quality and the digital services ordinary Indians can access.",
+      "key_fact": "India's data use projected to rise from 41 GB to 77 GB monthly by 2032",
+      "source_url": "https://www.thehindu.com/sci-tech/technology/indias-5g-subscriptions-to-hit-12-billion-and-data-usage-to-reach-77-gb-by-2032/article71760636.ece",
+      "date": "2026-12-01",
+      "quiz": {
+        "q": "By how much is monthly smartphone data use per user projected to rise in India by 2032?",
+        "options": [
+          "From 41 GB to 77 GB",
+          "From 25 GB to 46 GB",
+          "From 19 GB to 50 GB",
+          "From 77 GB to 100 GB"
+        ],
+        "answer": 0,
+        "explain": "The Ericsson report projects active smartphone consumption in India rising from 41 GB per month in 2026 to 77 GB by 2032."
+      },
+      "tags": [
+        "5G",
+        "telecom",
+        "data usage",
+        "Ericsson"
+      ]
+    },
+    {
+      "id": "news-2026-12-01-19",
+      "type": "news",
+      "category": "science",
+      "headline": "Critical Tech Atlas 2026: India's research volume high, citation impact lags",
+      "body": "The Critical Tech Atlas 2026, prepared by the Office of the Principal Scientific Adviser, assessed India's research and inventive capacity in 31 sub-technologies across 12 domains from 2003 to 2024. India ranks among the top 10 by publications in 30 of 31 sub-technologies and top five in 17. It leads in indigenous LLM technologies and AI digital public infrastructure. However, citation impact lags volume, and Indian applicants own less than 1 percent of the world's patents.",
+      "why_it_matters": "It shows India produces much research but needs stronger quality and patenting to convert knowledge into economic and strategic gains.",
+      "key_fact": "Critical Tech Atlas 2026 covers 31 sub-technologies across 12 domains",
+      "source_url": "https://www.thehindu.com/todays-paper/tp-national/tp-karnataka/critical-tech-atlas-2026-indias-research-output-surges-but-citation-impact-lags/article71765154.ece",
+      "date": "2026-12-01",
+      "quiz": {
+        "q": "How many sub-technologies does the Critical Tech Atlas 2026 assess?",
+        "options": [
+          "12",
+          "17",
+          "31",
+          "30"
+        ],
+        "answer": 2,
+        "explain": "The atlas assesses national research and inventive capacity in 31 sub-technologies across 12 technology domains."
+      },
+      "tags": [
+        "research",
+        "patents",
+        "science",
+        "Critical Tech Atlas"
+      ]
+    }
+  ]
+}
