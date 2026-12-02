@@ -1,0 +1,559 @@
+{
+  "date": "2026-12-03",
+  "cards": [
+    {
+      "id": "news-2026-12-03-01",
+      "type": "news",
+      "category": "polity",
+      "headline": "Rajya Sabha debates delimitation, women's reservation Bills",
+      "body": "A day after the Lok Sabha passed the Constitution (132nd Amendment) Bill, 2026 and two related Bills, the Rajya Sabha began discussion on the package. Prime Minister Narendra Modi urged the Opposition to support the Bills. The Bills cover delimitation and women's reservation in Parliament and State Assemblies. The Congress, Samajwadi Party and Left parties opposed them, while NCP, AIADMK, BRS, BJD and YSRCP backed them.",
+      "why_it_matters": "These Bills would reshape how many seats each state has and guarantee 33% reservation for women in legislatures, affecting representation for decades.",
+      "key_fact": "Constitution (132nd Amendment) Bill, 2026",
+      "source_url": "https://www.thehindu.com/news/national/delimitation-bills-special-session-parliament-rajya-sabha-proceedings-december-2-2026/article71768079.ece",
+      "date": "2026-12-03",
+      "quiz": {
+        "q": "Which Bill anchored the legislative package debated in the Rajya Sabha?",
+        "options": [
+          "Constitution (132nd Amendment) Bill, 2026",
+          "Constitution (130th Amendment) Bill, 2024",
+          "Representation of the People (Amendment) Bill, 2025",
+          "Delimitation (First) Bill, 2025"
+        ],
+        "answer": 0,
+        "explain": "The Rajya Sabha took up the Constitution (132nd Amendment) Bill, 2026 along with two other Bills."
+      },
+      "tags": [
+        "delimitation",
+        "women's reservation",
+        "Parliament"
+      ]
+    },
+    {
+      "id": "news-2026-12-03-02",
+      "type": "news",
+      "category": "polity",
+      "headline": "Expelled JD(U) MLA Anant Singh welcomes delimitation Bills",
+      "body": "Anant Singh, the expelled JD(U) MLA from Mokama, arrived at the Bihar Assembly's winter session and welcomed the Lok Sabha's passage of the delimitation Bills, saying more women would become legislators. He was expelled from the JD(U) on October 24 along with his wife Neelam Devi for anti-party activities, but said he remains a member until the Speaker acts on the disqualification request.",
+      "why_it_matters": "It shows how delimitation, which redraws constituency boundaries, is being received by sitting legislators whose seats may change.",
+      "key_fact": "Five-term Mokama MLA expelled from JD(U)",
+      "source_url": "https://www.thehindu.com/news/national/bihar/its-good-expelled-jdu-mla-anant-singh-on-lok-sabha-clearing-delimitation-bills/article71769127.ece",
+      "date": "2026-12-03",
+      "quiz": {
+        "q": "Which Assembly constituency does Anant Singh represent?",
+        "options": [
+          "Mokama",
+          "Barh",
+          "Bakhtiyarpur",
+          "Patna Sahib"
+        ],
+        "answer": 0,
+        "explain": "Anant Singh is described as the five-term MLA from Mokama."
+      },
+      "tags": [
+        "Bihar",
+        "JD(U)",
+        "delimitation"
+      ]
+    },
+    {
+      "id": "news-2026-12-03-03",
+      "type": "news",
+      "category": "international",
+      "headline": "India, U.S. conclude three-day talks on first trade pact phase",
+      "body": "India and the U.S. wrapped up three days of negotiations on the first phase of a proposed bilateral trade agreement. The U.S. team was led by Brendan Lynch and India's by Darpan Jain of the Commerce Department. The talks follow a USTR report proposing up to 25% tariffs on Indian imports, capped at 17% if a trade deal is agreed. India rejected allegations of excess manufacturing capacity.",
+      "why_it_matters": "Tariff levels and a trade deal directly affect Indian exporters, prices and jobs in sectors that sell to the U.S., India's largest trading partner.",
+      "key_fact": "Bilateral trade target of $500 billion by 2030",
+      "source_url": "https://www.thehindu.com/news/national/india-us-wrap-up-three-day-talks-on-first-phase-of-trade-pact/article71770603.ece",
+      "date": "2026-12-03",
+      "quiz": {
+        "q": "What bilateral trade target have India and the U.S. set for 2030?",
+        "options": [
+          "$500 billion",
+          "$300 billion",
+          "$750 billion",
+          "$1 trillion"
+        ],
+        "answer": 0,
+        "explain": "A joint statement in February 2025 set a goal to more than double bilateral trade to $500 billion by 2030."
+      },
+      "tags": [
+        "trade",
+        "India-US",
+        "tariffs"
+      ]
+    },
+    {
+      "id": "news-2026-12-03-04",
+      "type": "news",
+      "category": "polity",
+      "headline": "PM Modi hails Lok Sabha passage of women's reservation Bills",
+      "body": "Prime Minister Narendra Modi welcomed the Lok Sabha's passage of three Bills on women's reservation, calling it a victory for 'Matrishakti'. The Constitution (132nd Amendment) Bill, 2026 passed with 363 votes in favour and 166 against, securing a two-thirds majority. It provides 33% reservation for women in legislatures and raises the Lok Sabha's maximum strength to 850 seats, to be implemented after boundaries are redrawn from 2029.",
+      "why_it_matters": "The 33% reservation would substantially increase women's presence in Parliament and State Assemblies, changing how Indian legislatures are composed.",
+      "key_fact": "33% reservation for women in legislatures",
+      "source_url": "https://www.livemint.com/news/india/pm-modi-hails-passage-of-womens-reservation-bills-in-lok-sabha-calls-it-victory-for-matrishakti-11796187830205.html",
+      "date": "2026-12-03",
+      "quiz": {
+        "q": "What share of seats does the women's reservation package provide in legislatures?",
+        "options": [
+          "33%",
+          "25%",
+          "40%",
+          "50%"
+        ],
+        "answer": 0,
+        "explain": "The package provides for 33% reservation for women in legislatures, linked to the redrawing of constituency boundaries."
+      },
+      "tags": [
+        "women's reservation",
+        "Lok Sabha",
+        "Matrishakti"
+      ]
+    },
+    {
+      "id": "news-2026-12-03-05",
+      "type": "news",
+      "category": "economy",
+      "headline": "RBI proposes doubling wilful defaulter threshold to ₹50 lakh",
+      "body": "The RBI has proposed raising the threshold for classifying and reporting wilful defaulters from ₹25 lakh to ₹50 lakh, effective April 2027. The current threshold has not changed since 1999. The draft also proposes replacing the two-stage identification and review committee process with a single-stage process. Public feedback is invited until 28 December. At end-FY25, India had 18,318 wilful defaulters owing ₹3.8 trillion.",
+      "why_it_matters": "The threshold decides which borrowers face restrictions on further credit, so it affects how banks treat small defaulters and how they pursue large ones.",
+      "key_fact": "Wilful defaulter threshold to rise from ₹25 lakh to ₹50 lakh",
+      "source_url": "https://www.livemint.com/news/rbi-proposes-doubling-wilful-defaulter-threshold-to-rs-50-lakh-11796225831186.html",
+      "date": "2026-12-03",
+      "quiz": {
+        "q": "What is the RBI's proposed new threshold for classifying a wilful defaulter?",
+        "options": [
+          "₹50 lakh",
+          "₹25 lakh",
+          "₹1 crore",
+          "₹10 lakh"
+        ],
+        "answer": 0,
+        "explain": "The RBI proposed raising the threshold from ₹25 lakh to ₹50 lakh, effective April 2027."
+      },
+      "tags": [
+        "RBI",
+        "wilful defaulter",
+        "banking"
+      ]
+    },
+    {
+      "id": "news-2026-12-03-06",
+      "type": "news",
+      "category": "economy",
+      "headline": "RBI weighs 25 vs 50 bps rate hike as inflation bites",
+      "body": "The Reserve Bank of India's Monetary Policy Committee is deciding whether to raise the benchmark interest rate by 25 or 50 basis points to combat high inflation. Retail inflation in October stood at 6.1%, well above the RBI's 4% comfort level. A 25-bps hike could take the rate to 5.75%, while a 50-bps hike would raise it to 6%. The committee may favour a smaller hike to avoid hurting private investment.",
+      "why_it_matters": "The RBI's repo rate directly influences loan EMIs and borrowing costs for households and businesses across India.",
+      "key_fact": "Retail inflation at 6.1% in October, above RBI's 4% target",
+      "source_url": "https://www.livemint.com/economy/rbi-mpc-repo-rate-hike-interest-rate-hike-inflation-india-gdp-growth-11796196893134.html",
+      "date": "2026-12-03",
+      "quiz": {
+        "q": "What is the RBI's comfort level for retail inflation?",
+        "options": [
+          "2%",
+          "4%",
+          "6%",
+          "8%"
+        ],
+        "answer": 1,
+        "explain": "The article states retail inflation at 6.1% was much higher than the RBI's comfort level of 4%."
+      },
+      "tags": [
+        "RBI",
+        "inflation",
+        "monetary policy",
+        "interest rates"
+      ]
+    },
+    {
+      "id": "news-2026-12-03-07",
+      "type": "news",
+      "category": "economy",
+      "headline": "Food inflation drives CPI as RBI MPC meets on rate hike",
+      "body": "The Monetary Policy Committee meets for its final 2026 session with inflation at 6.1% in October, above the 6% tolerance limit. Food and beverages make up 36.7% of the CPI basket, and food inflation, driven by El Niño-hit kharif crops, has surged. A sub-index of kitchen staples like onion, garlic, ginger, green chillies and oil rose 58% in October. Food's contribution to headline inflation grew from 28% in January to over 50% in October.",
+      "why_it_matters": "Food inflation affects every household budget, especially for staples, and shapes the RBI's interest rate decisions.",
+      "key_fact": "Food and beverages account for 36.7% of the CPI basket",
+      "source_url": "https://www.livemint.com/economy/india-inflation-rbi-mpc-rate-hike-food-fuel-prices-11796187139360.html",
+      "date": "2026-12-03",
+      "quiz": {
+        "q": "What share of the all-India CPI index does the food and beverages group account for?",
+        "options": [
+          "23.3%",
+          "36.7%",
+          "50%",
+          "13.5%"
+        ],
+        "answer": 1,
+        "explain": "The article states the food and beverages group accounts for 36.7% of the combined all-India CPI index."
+      },
+      "tags": [
+        "inflation",
+        "CPI",
+        "food prices",
+        "RBI"
+      ]
+    },
+    {
+      "id": "news-2026-12-03-08",
+      "type": "news",
+      "category": "international",
+      "headline": "Navy deploys 20 warships in Arabian Sea to protect trade",
+      "body": "The Indian Navy has deployed 20 warships in the western Arabian Sea under Operation Urja Suraksha to ensure safe transit of Indian merchant vessels amid the West Asia crisis. Chief of Naval Staff Admiral Krishna Swaminathan said the Navy facilitated the safe passage of 33 vessels through the Strait of Hormuz, carrying cargo and oil worth over ₹16,000 crore. Indian seafarers make up 11–12% of the global seafaring community.",
+      "why_it_matters": "Safe passage of oil and cargo through the Strait of Hormuz protects India's energy supply and trade interests.",
+      "key_fact": "Operation Urja Suraksha deploys 20 warships in the Arabian Sea",
+      "source_url": "https://www.thehindu.com/news/national/navy-deploys-20-warships-in-arabian-sea-to-safeguard-indian-trade-amid-west-asia-crisis/article71769753.ece",
+      "date": "2026-12-03",
+      "quiz": {
+        "q": "What is the name of the Indian Navy's operation to protect merchant vessels in the Arabian Sea?",
+        "options": [
+          "Operation Urja Suraksha",
+          "Operation Sankalp",
+          "Operation Trident",
+          "Operation Sea Guard"
+        ],
+        "answer": 0,
+        "explain": "The article states the Indian Navy deployed 20 warships under Operation Urja Suraksha to ensure safe transit of Indian merchant vessels."
+      },
+      "tags": [
+        "Indian Navy",
+        "Arabian Sea",
+        "trade security",
+        "West Asia"
+      ]
+    },
+    {
+      "id": "news-2026-12-03-09",
+      "type": "news",
+      "category": "international",
+      "headline": "India, Bangladesh begin boundary talks on riverine sectors",
+      "body": "India and Bangladesh started the Sixth Joint Boundary Conference in New Delhi to discuss demarcation of nearly 140 km of riverine border along the Ichhamati, Kalindi, Raimangal and Hariabhanga rivers in the Satkhira-24 Pargana sector. The talks include construction of special pole-type pillars and updating strip maps using high-resolution satellite imagery. The 2015 Land Boundary Agreement signed by PM Narendra Modi and Sheikh Hasina is still being implemented on the ground.",
+      "why_it_matters": "Clear border demarcation reduces disputes and improves security for people living along the India-Bangladesh border.",
+      "key_fact": "Sixth India-Bangladesh Joint Boundary Conference discusses 140 km riverine border",
+      "source_url": "https://www.thehindu.com/news/national/india-bangladesh-discuss-border-demarcation-in-riverine-sectors/article71770366.ece",
+      "date": "2026-12-03",
+      "quiz": {
+        "q": "Which year was the India-Bangladesh Land Boundary Agreement signed?",
+        "options": [
+          "2013",
+          "2014",
+          "2015",
+          "2016"
+        ],
+        "answer": 2,
+        "explain": "The article states India and Bangladesh signed the Land Boundary Agreement in 2015."
+      },
+      "tags": [
+        "India-Bangladesh",
+        "border",
+        "diplomacy",
+        "Land Boundary Agreement"
+      ]
+    },
+    {
+      "id": "news-2026-12-03-10",
+      "type": "news",
+      "category": "polity",
+      "headline": "Institutional friction shows Constitution at work, says CJI",
+      "body": "Chief Justice of India Surya Kant said friction between constitutional institutions should not be mistaken for a crisis, as it reflects the Constitution functioning as intended. Speaking at the 12th Dr. L.M. Singhvi Memorial Lecture in New Delhi, he said disagreements must be settled through reasons rather than rhetoric. He invoked Dr. B.R. Ambedkar's caution that constitutional morality must be cultivated, stressing democracy must exist beyond Delhi and state capitals.",
+      "why_it_matters": "The CJI's remarks explain how India's separation of powers is designed to resolve disagreements through law, not conflict.",
+      "key_fact": "CJI Surya Kant: friction between institutions is 'Constitution at work'",
+      "source_url": "https://www.thehindu.com/news/national/friction-between-institutions-not-a-crisis-it-shows-the-constitution-at-work-cji-surya-kant/article71770383.ece",
+      "date": "2026-12-03",
+      "quiz": {
+        "q": "Who cautioned the Constituent Assembly that constitutional morality must be 'cultivated'?",
+        "options": [
+          "Jawaharlal Nehru",
+          "Dr. B.R. Ambedkar",
+          "Dr. L.M. Singhvi",
+          "Surya Kant"
+        ],
+        "answer": 1,
+        "explain": "The article states the CJI invoked Dr. B.R. Ambedkar's caution to the Constituent Assembly that constitutional morality had to be cultivated."
+      },
+      "tags": [
+        "Judiciary",
+        "Constitution",
+        "CJI",
+        "democracy"
+      ]
+    },
+    {
+      "id": "news-2026-12-03-11",
+      "type": "news",
+      "category": "states",
+      "headline": "Karnataka Cabinet revives proposal for a State flag",
+      "body": "The Karnataka Cabinet decided to send a fresh proposal to the Centre seeking clearance for a State flag. It also cleared proposals to draft laws protecting Kannada identity and punishing insults to Kannada and Karnataka symbols, including the State anthem by Kuvempu and the State emblem Gandaberunda. The flag legislation would codify rules, similar to the national flag code. A 2017-18 proposal was earlier denied by the Centre.",
+      "why_it_matters": "A State flag is unusual in India, since only the national flag is officially recognised, so the request raises questions about federal symbols and state identity.",
+      "key_fact": "Gandaberunda is Karnataka's State emblem",
+      "source_url": "https://www.thehindu.com/news/national/karnataka/karnataka-to-frame-law-to-protect-kannada-identity-fresh-proposal-on-state-flag-to-be-sent-to-centre/article71770653.ece",
+      "date": "2026-12-03",
+      "quiz": {
+        "q": "Which symbol is described as Karnataka's State emblem in the article?",
+        "options": [
+          "Gandaberunda",
+          "Suvarna Vidhana Soudha",
+          "Naada Geethe",
+          "Mahajan Commission seal"
+        ],
+        "answer": 0,
+        "explain": "The article says the proposed flag code will protect the State emblem, Gandaberunda, along with other symbols."
+      },
+      "tags": [
+        "Karnataka",
+        "State flag",
+        "Kannada",
+        "Cabinet"
+      ]
+    },
+    {
+      "id": "news-2026-12-03-12",
+      "type": "news",
+      "category": "states",
+      "headline": "Karnataka Cabinet clears repeal of anti-conversion Act",
+      "body": "The Karnataka Cabinet approved repealing the Karnataka Protection of Right to Freedom of Religion Act, 2022, known as the anti-conversion Act, brought in by the previous BJP government. The repeal legislation will be tabled in the ongoing winter session. A demand to repeal the Karnataka Prevention of Slaughter and Preservation of Cattle Act, 2020 is still under consideration. The Congress had promised to roll back both laws in its 2023 election manifesto.",
+      "why_it_matters": "Anti-conversion laws affect personal freedom and inter-faith relations, so their repeal or retention is a major political and rights issue in states.",
+      "key_fact": "Karnataka Protection of Right to Freedom of Religion Act, 2022",
+      "source_url": "https://www.thehindu.com/news/national/karnataka/karnataka-cabinet-clears-repeal-of-anti-conversion-act/article71770625.ece",
+      "date": "2026-12-03",
+      "quiz": {
+        "q": "Which law is the Karnataka Cabinet moving to repeal?",
+        "options": [
+          "Karnataka Protection of Right to Freedom of Religion Act, 2022",
+          "Karnataka Prevention of Slaughter and Preservation of Cattle Act, 2020",
+          "Karnataka Town and Country Planning Act, 1961",
+          "Apprentice Act, 1961"
+        ],
+        "answer": 0,
+        "explain": "The Cabinet cleared legislation to repeal the 2022 anti-conversion Act; the cattle law is still under consideration."
+      },
+      "tags": [
+        "Karnataka",
+        "anti-conversion law",
+        "Cabinet",
+        "Congress"
+      ]
+    },
+    {
+      "id": "news-2026-12-03-13",
+      "type": "news",
+      "category": "states",
+      "headline": "Karnataka Cabinet approves BRAINZ and AI University Act",
+      "body": "The Karnataka Cabinet approved the Bengaluru Robotics and Artificial Intelligence Innovation Zone (BRAINZ) at a cost of ₹997.50 crore on nine acres in Aerospace Park, Devanahalli, to be built over 48 months on a public-private partnership model. It also approved the Karnataka Artificial Intelligence University Act, covering undergraduate to doctoral AI courses. Two semiconductor projects were cleared, including INFlfab at IISc, India's first integrated semiconductor research facility.",
+      "why_it_matters": "These investments aim to build AI and semiconductor capacity in India, which matters for jobs, research and reducing dependence on imported technology.",
+      "key_fact": "BRAINZ: Bengaluru Robotics and AI Innovation Zone",
+      "source_url": "https://www.thehindu.com/news/national/karnataka/cabinet-approves-karnataka-ai-university-act-brainz/article71770513.ece",
+      "date": "2026-12-03",
+      "quiz": {
+        "q": "What does BRAINZ stand for in the article?",
+        "options": [
+          "Bengaluru Robotics and Artificial Intelligence Innovation Zone",
+          "Bengaluru Research and Innovation Network Zone",
+          "Bharat Robotics and AI National Zone",
+          "Bengaluru Regional AI Nanotech Zone"
+        ],
+        "answer": 0,
+        "explain": "The article defines BRAINZ as the Bengaluru Robotics and Artificial Intelligence Innovation Zone at Devanahalli."
+      },
+      "tags": [
+        "Karnataka",
+        "AI",
+        "semiconductors",
+        "BRAINZ"
+      ]
+    },
+    {
+      "id": "news-2026-12-03-14",
+      "type": "news",
+      "category": "states",
+      "headline": "Bill tabled to let EROs prepare and revise voters' lists",
+      "body": "The Karnataka government moved the Karnataka Gram Swaraj and Panchayat Raj (Third Amendment) Bill, 2026, to empower Electoral Registration Officers to prepare and revise voters' lists for each constituency. It comes ahead of taluk and zilla panchayat elections. After the Election Commission's Special Intensive Revision, the State electorate stands at close to 4.56 crore, after deletion of nearly one crore votes. Other Bills, including one on apprentices, were also introduced.",
+      "why_it_matters": "Accurate voters' lists are essential for free and fair local elections, and the recent large-scale deletions make the process especially significant.",
+      "key_fact": "Karnataka electorate near 4.56 crore after revision",
+      "source_url": "https://www.thehindu.com/news/national/karnataka/karnataka-bill-to-empower-eros-to-prepare-and-renew-voters-list-tabled/article71769739.ece",
+      "date": "2026-12-03",
+      "quiz": {
+        "q": "What is Karnataka's electorate size after the recent revision, per the article?",
+        "options": [
+          "Close to 4.56 crore",
+          "Close to 5.56 crore",
+          "Close to 3.56 crore",
+          "Close to 6.56 crore"
+        ],
+        "answer": 0,
+        "explain": "The article says the electorate stands at close to 4.56 crore after nearly one crore votes were deleted."
+      },
+      "tags": [
+        "Karnataka",
+        "voters list",
+        "panchayat elections",
+        "ERO"
+      ]
+    },
+    {
+      "id": "news-2026-12-03-15",
+      "type": "news",
+      "category": "economy",
+      "headline": "Andhra Pradesh land for critical mineral park nears completion",
+      "body": "The Centre's ₹500-crore plan for four critical mineral processing parks in Andhra Pradesh, Gujarat, Odisha and Maharashtra is progressing. Andhra Pradesh's land acquisition is at an advanced stage, and a Union Mines Ministry official said results from Odisha may come within a month. The parks, under the National Critical Mineral Mission, will provide common infrastructure and support downstream industries, aiming to build an integrated domestic value chain.",
+      "why_it_matters": "Critical minerals are vital for batteries, electronics and clean energy, so domestic processing capacity reduces India's reliance on imports, mainly from China.",
+      "key_fact": "National Critical Mineral Mission, ₹500 crore for four parks",
+      "source_url": "https://www.thehindu.com/business/Industry/500-crore-critical-mineral-parks-andhra-pradesh-land-acquisition-nears-completion-odisha-next/article71770302.ece",
+      "date": "2026-12-03",
+      "quiz": {
+        "q": "Under which mission are the four critical mineral parks being set up?",
+        "options": [
+          "National Critical Mineral Mission",
+          "National Mineral Exploration Trust",
+          "Make in India Minerals Mission",
+          "National Mining Development Mission"
+        ],
+        "answer": 0,
+        "explain": "The article says the four parks are proposed under the National Critical Mineral Mission, which has earmarked ₹500 crore."
+      },
+      "tags": [
+        "critical minerals",
+        "National Critical Mineral Mission",
+        "Andhra Pradesh",
+        "mining"
+      ]
+    },
+    {
+      "id": "news-2026-12-03-16",
+      "type": "news",
+      "category": "economy",
+      "headline": "India's coal production rises 4.2% to 96.6 MT in November",
+      "body": "Government data released on Wednesday showed India's coal production increased 4.2% year-on-year to 96.59 million tonnes in November, while offtake rose 9.3% to 94.1 million tonnes. Dispatches to the power sector grew 9.5% to 75.57 million tonnes. Coal India Ltd reported a 5% rise in production to 71.2 MT and expects momentum to build in December-March, its peak season.",
+      "why_it_matters": "Coal remains the mainstay of India's electricity generation, so output and dispatch trends directly affect power supply and energy security.",
+      "key_fact": "96.59 million tonnes of coal produced in November",
+      "source_url": "https://www.thehindu.com/business/Economy/indias-coal-production-rises-42-to-966-mt-in-november-offtake-jumps-93/article71769853.ece",
+      "date": "2026-12-03",
+      "quiz": {
+        "q": "India's coal production in November stood at approximately what figure?",
+        "options": [
+          "96.6 million tonnes",
+          "75.6 million tonnes",
+          "94.1 million tonnes",
+          "71.2 million tonnes"
+        ],
+        "answer": 0,
+        "explain": "The article states production rose 4.2% to 96.59 million tonnes; 94.1 MT was offtake and 71.2 MT was Coal India's output."
+      },
+      "tags": [
+        "coal",
+        "energy",
+        "production",
+        "power"
+      ]
+    },
+    {
+      "id": "news-2026-12-03-17",
+      "type": "news",
+      "category": "science",
+      "headline": "Jagannath Nayak appointed Chairperson of DRDO",
+      "body": "Scientist Jagannath Nayak was appointed Chairperson of the Defence Research and Development Organisation on Tuesday, December 1, 2026. Nayak currently serves as Director General (Missiles and Strategic Systems) in Hyderabad. The Appointments Committee of the Cabinet approved the move. The post had been vacant since Samir V. Kamat's extended tenure ended in May, with Defence Secretary Rajesh Kumar Singh holding additional charge.",
+      "why_it_matters": "DRDO heads India's military research and development, so its leadership shapes defence technology programmes of national importance.",
+      "key_fact": "Jagannath Nayak is the new DRDO Chairperson",
+      "source_url": "https://www.thehindu.com/news/national/scientist-jagannath-nayak-appointed-new-drdo-chief/article71766718.ece",
+      "date": "2026-12-03",
+      "quiz": {
+        "q": "Who has been appointed Chairperson of DRDO?",
+        "options": [
+          "Jagannath Nayak",
+          "Samir V. Kamat",
+          "Rajesh Kumar Singh",
+          "Pasang Dorjee Sona"
+        ],
+        "answer": 0,
+        "explain": "The article names scientist Jagannath Nayak as the new DRDO chief; Kamat was his predecessor."
+      },
+      "tags": [
+        "DRDO",
+        "defence",
+        "appointment"
+      ]
+    },
+    {
+      "id": "news-2026-12-03-18",
+      "type": "news",
+      "category": "science",
+      "headline": "Northeast's first astro-tourism observatory opens in Arunachal Pradesh",
+      "body": "Starscapes, an astro-tourism company, in association with Arunachal Pradesh's Tourism Department, inaugurated the Northeast's first astro-tourism observatory in Anini, Dibang Valley district, on November 29. Its main instrument is a 235 mm Schmidt-Cassegrain telescope that can reveal Saturn's rings and Jupiter's moons. It accommodates five to six visitors at a time and also offers a solar show.",
+      "why_it_matters": "The facility promotes niche tourism in a remote region and offers public access to dark-sky astronomy.",
+      "key_fact": "First astro-tourism observatory in Northeast India, at Anini",
+      "source_url": "https://www.thehindu.com/news/national/arunachal-pradesh/anini-observatory-northeast-first-astro-tourism-arunachal-pradesh/article71759539.ece",
+      "date": "2026-12-03",
+      "quiz": {
+        "q": "Where is Northeast India's first astro-tourism observatory located?",
+        "options": [
+          "Anini, Arunachal Pradesh",
+          "Dibrugarh, Assam",
+          "Hyderabad, Telangana",
+          "Kandla, Gujarat"
+        ],
+        "answer": 0,
+        "explain": "The observatory was inaugurated in Anini in Dibang Valley district, Arunachal Pradesh."
+      },
+      "tags": [
+        "astro-tourism",
+        "Arunachal Pradesh",
+        "tourism",
+        "science"
+      ]
+    },
+    {
+      "id": "news-2026-12-03-19",
+      "type": "news",
+      "category": "science",
+      "headline": "China tested space weapon in orbit in October: report",
+      "body": "China tested a space weapon in low-Earth orbit in late October, according to four people familiar with the matter. One said it was part of a kinetic weapon system capable of attacking another satellite. China launched the weapon several months earlier. The test did not create a debris field, two people said. A Pentagon official confirmed awareness of the event.",
+      "why_it_matters": "Satellites support communications, navigation and surveillance, so weapons in space raise concerns about the security of critical infrastructure.",
+      "key_fact": "China's late-October test of a space weapon in low-Earth orbit",
+      "source_url": "https://www.thehindu.com/sci-tech/science/china-tested-new-space-weapon-in-orbit-in-october-report/article71766747.ece",
+      "date": "2026-12-03",
+      "quiz": {
+        "q": "According to the report, what did China test in orbit in October?",
+        "options": [
+          "A kinetic space weapon",
+          "A new weather satellite",
+          "A crewed space station module",
+          "A reusable rocket"
+        ],
+        "answer": 0,
+        "explain": "One person familiar with the matter said the capability was part of a kinetic weapon system able to attack another satellite."
+      },
+      "tags": [
+        "space",
+        "China",
+        "defence",
+        "satellites"
+      ]
+    },
+    {
+      "id": "news-2026-12-03-20",
+      "type": "news",
+      "category": "science",
+      "headline": "India AI Mission and National Cancer Grid launch CATCH 2.0",
+      "body": "India AI Mission, under the Ministry of Electronics and Information Technology, and the National Cancer Grid launched CATCH 2.0, the second edition of the Cancer AI and Technology Challenge, on December 1, 2026, at Tata Memorial Hospital, Mumbai. It invites proposals for AI solutions across cancer care, clinical validation and deployment. The first edition, launched in August 2025, received 299 applications; 10 solutions were selected with grants up to Rs 50 lakh each.",
+      "why_it_matters": "AI tools could help address unequal access to cancer specialists and support doctors in detection and treatment.",
+      "key_fact": "CATCH 2.0 is a joint India AI Mission–National Cancer Grid grant programme",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344862",
+      "date": "2026-12-03",
+      "quiz": {
+        "q": "CATCH 2.0 is an initiative to develop AI solutions in which field?",
+        "options": [
+          "Cancer care",
+          "Coal mining",
+          "Astro-tourism",
+          "Space defence"
+        ],
+        "answer": 0,
+        "explain": "The programme is a joint grant call by India AI Mission and the National Cancer Grid for AI solutions across cancer care."
+      },
+      "tags": [
+        "AI",
+        "cancer care",
+        "India AI Mission",
+        "health"
+      ]
+    }
+  ]
+}
