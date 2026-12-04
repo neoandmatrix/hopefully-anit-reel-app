@@ -1,0 +1,530 @@
+{
+  "date": "2026-12-04",
+  "cards": [
+    {
+      "id": "news-2026-12-04-01",
+      "type": "news",
+      "category": "polity",
+      "headline": "Rajya Sabha passes delimitation bills 177-65",
+      "body": "The Rajya Sabha passed the Constitution (132nd Amendment) Bill, the Delimitation (Second) Bill and the Union Territories Laws (Amendment) Second Bill with 177 votes in favour and 65 against. The package raises the Lok Sabha's maximum strength to 850 members, with a uniform 50% increase in seats per state, and lifts the cap on state assemblies from 500 to 650 under Article 170.",
+      "why_it_matters": "Delimitation redraws constituency boundaries and changes how many MPs each state sends, so it directly affects every state's voice in Parliament.",
+      "key_fact": "Lok Sabha maximum strength proposed at 850 members",
+      "source_url": "https://www.livemint.com/news/india/rajya-sabha-passes-delimitation-bill-with-177-votes-in-favour-and-65-against-11796289779494.html",
+      "date": "2026-12-04",
+      "quiz": {
+        "q": "Under the passed package, what is the proposed maximum strength of the Lok Sabha?",
+        "options": [
+          "550 members",
+          "750 members",
+          "850 members",
+          "1,000 members"
+        ],
+        "answer": 2,
+        "explain": "The legislative package proposes increasing the Lok Sabha's maximum strength to 850 members, with up to 815 from states and 35 from Union Territories."
+      },
+      "tags": [
+        "Delimitation",
+        "Rajya Sabha",
+        "Parliament",
+        "Lok Sabha"
+      ]
+    },
+    {
+      "id": "news-2026-12-04-02",
+      "type": "news",
+      "category": "polity",
+      "headline": "PM Modi hails passage of three historic bills",
+      "body": "Prime Minister Narendra Modi said Parliament's passage of the Constitution (132nd Amendment) Bill, 2026, the Delimitation (Second) Bill, 2026 and the Union Territories Laws (Amendment) Second Bill, 2026 marked a day that will always be remembered. In a post on X, he said the measures give women greater representation in legislative bodies, which will enrich decision-making and strengthen democracy.",
+      "why_it_matters": "The Prime Minister's public endorsement signals that women's reservation and delimitation are being framed as key achievements of the current government.",
+      "key_fact": "Three bills passed: 132nd Amendment, Delimitation, UT Laws",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345265",
+      "date": "2026-12-04",
+      "quiz": {
+        "q": "How many bills did the Prime Minister highlight as passed by Parliament?",
+        "options": [
+          "Two",
+          "Three",
+          "Four",
+          "Five"
+        ],
+        "answer": 1,
+        "explain": "The Prime Minister listed three bills: the 132nd Constitutional Amendment Bill, the Delimitation (Second) Bill and the Union Territories Laws (Amendment) Second Bill."
+      },
+      "tags": [
+        "Parliament",
+        "Women's reservation",
+        "Narendra Modi"
+      ]
+    },
+    {
+      "id": "news-2026-12-04-03",
+      "type": "news",
+      "category": "polity",
+      "headline": "Lok Sabha productivity in session's second part reached 180%",
+      "body": "Lok Sabha Speaker Om Birla said the 18th Lok Sabha's eighth session, which began on 20 July 2026, had 22 sittings totalling 39 hours and 45 minutes. Fourteen government bills were introduced and 15 passed. After about 20 hours and 38 minutes of debate, the House passed the 132nd Amendment, Delimitation and Union Territories Laws bills, giving the second part roughly 180% productivity.",
+      "why_it_matters": "Productivity figures show how much legislative business Parliament actually transacts, which matters for how quickly laws affecting citizens get passed.",
+      "key_fact": "Eighth session of 18th Lok Sabha had 22 sittings",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345323",
+      "date": "2026-12-04",
+      "quiz": {
+        "q": "What was the productivity of the second part of the Lok Sabha's eighth session, according to the Speaker?",
+        "options": [
+          "100%",
+          "150%",
+          "180%",
+          "200%"
+        ],
+        "answer": 2,
+        "explain": "Speaker Om Birla said the second part of the session recorded around 180% productivity."
+      },
+      "tags": [
+        "Lok Sabha",
+        "Parliament",
+        "Productivity",
+        "Om Birla"
+      ]
+    },
+    {
+      "id": "news-2026-12-04-04",
+      "type": "news",
+      "category": "polity",
+      "headline": "PM Modi calls delimitation bill passage a new era",
+      "body": "Prime Minister Narendra Modi described the passage of the delimitation Bills, linked to operationalising women's reservation, as unprecedented and the dawn of a new era in Indian politics. Speaking at a BJP felicitation ceremony, he said greater women's participation in policymaking will speed up the Viksit Bharat vision, and criticised the Congress, Samajwadi Party and AAP for opposing the legislation.",
+      "why_it_matters": "The remarks frame women's reservation as a central political issue, and the PM's planned temple visits signal the government's continuing emphasis on its cultural agenda.",
+      "key_fact": "Nari Shakti Vandan Adhiniyam introduced by NDA in 2023",
+      "source_url": "https://www.thehindu.com/news/national/pm-narendra-modi-on-womens-quota-implementation-delimitation-bills-on-december-3-2026/article71773527.ece",
+      "date": "2026-12-04",
+      "quiz": {
+        "q": "When did the NDA government introduce the Nari Shakti Vandan Adhiniyam, according to the Prime Minister?",
+        "options": [
+          "2021",
+          "2023",
+          "2024",
+          "2026"
+        ],
+        "answer": 1,
+        "explain": "Mr Modi said the NDA government had introduced the Nari Shakti Vandan Adhiniyam in 2023, with implementation needing a constitutional amendment and further measures."
+      },
+      "tags": [
+        "Women's reservation",
+        "Delimitation",
+        "Narendra Modi",
+        "BJP"
+      ]
+    },
+    {
+      "id": "news-2026-12-04-05",
+      "type": "news",
+      "category": "economy",
+      "headline": "India enters high human development category for first time: UNDP",
+      "body": "India has moved into the 'high' human development category for the first time, ranking 127 of 193 countries in the UNDP's 2026 Human Development Report. India's HDI rose from 0.632 in 2015 to 0.700 in 2025, an increase of about 11%. Life expectancy rose from 69.3 to 72.5 years. The report credits schemes such as Ayushman Bharat and the National Health Mission.",
+      "why_it_matters": "The HDI combines health, education and income, so India's exit from the 'medium' category after about two decades reflects broad gains in living standards and public services.",
+      "key_fact": "India's HDI rose from 0.436 in 1990 to 0.700 in 2025",
+      "source_url": "https://www.thehindu.com/news/national/india-becomes-high-human-development-nation-for-first-time-after-two-decades-in-medium-category-undp/article71769100.ece",
+      "date": "2026-12-04",
+      "quiz": {
+        "q": "What was India's Human Development Index value in 2025, according to the UNDP report?",
+        "options": [
+          "0.436",
+          "0.632",
+          "0.700",
+          "0.750"
+        ],
+        "answer": 2,
+        "explain": "The Uttar Pradesh report states India's HDI rose from 0.436 in 1990 to 0.700 in 2025."
+      },
+      "tags": [
+        "UNDP",
+        "HDI",
+        "human development",
+        "India"
+      ]
+    },
+    {
+      "id": "news-2026-12-04-06",
+      "type": "news",
+      "category": "economy",
+      "headline": "India's services PMI hits five-month high of 56 in November",
+      "body": "The HSBC India Services PMI, compiled by S&P Global, rose to 56 in November from 55.8 in October, the fastest expansion since June. New orders grew at their quickest pace since June and export demand recovered, helped by clients in the UAE, UK, US, Germany and Singapore. Hiring stalled after 10 months of job creation, while input cost inflation stayed marginal. The composite PMI stood at 56.6.",
+      "why_it_matters": "A PMI above 50 signals expansion, so the reading suggests India's large services economy kept growing solidly, though flat hiring points to cautious employers.",
+      "key_fact": "Services PMI rose to 56 in November from 55.8",
+      "source_url": "https://www.livemint.com/economy/indias-service-sector-growth-accelerates-to-five-month-high-in-november-pmi-survey-shows-11796276623591.html",
+      "date": "2026-12-04",
+      "quiz": {
+        "q": "What did India's services PMI reading stand at in November?",
+        "options": [
+          "55.8",
+          "56.0",
+          "56.6",
+          "44"
+        ],
+        "answer": 1,
+        "explain": "The seasonally adjusted HSBC India Services PMI rose to 56 in November from 55.8 in October."
+      },
+      "tags": [
+        "services sector",
+        "PMI",
+        "economy"
+      ]
+    },
+    {
+      "id": "news-2026-12-04-07",
+      "type": "news",
+      "category": "international",
+      "headline": "India, U.S. hold talks on bilateral trade agreement",
+      "body": "A U.S. Trade Representative delegation led by chief negotiator Brendan Lynch visited India from November 30 to December 2 for talks on the India-U.S. Bilateral Trade Agreement. The commerce ministry described the discussions as positive and forward-looking. Talks built on a February 7 joint statement in which both sides agreed a framework for an interim agreement on reciprocal and mutually beneficial trade.",
+      "why_it_matters": "Bilateral trade deals can affect tariffs, market access and prices for Indian exporters and consumers, so the progress of BTA negotiations matters for businesses and jobs.",
+      "key_fact": "U.S. team led by chief negotiator Brendan Lynch",
+      "source_url": "https://www.thehindu.com/news/national/india-us-hold-positive-forward-looking-discussions-on-trade-pact/article71772264.ece",
+      "date": "2026-12-04",
+      "quiz": {
+        "q": "Who led the U.S. delegation for the India-U.S. trade agreement talks?",
+        "options": [
+          "Brendan Lynch",
+          "Randhir Jaiswal",
+          "Humayun Kobir",
+          "S. Jaishankar"
+        ],
+        "answer": 0,
+        "explain": "The USTR delegation was headed by chief negotiator Brendan Lynch."
+      },
+      "tags": [
+        "trade",
+        "India-US",
+        "BTA"
+      ]
+    },
+    {
+      "id": "news-2026-12-04-08",
+      "type": "news",
+      "category": "international",
+      "headline": "Bangladesh seeks talks with India on Ganga Water Treaty",
+      "body": "Ahead of the 30-year Ganga water treaty's expiry on December 12, Bangladesh urged India to begin formal negotiations. Signed in 1996, the treaty governs Ganges water sharing at the Farakka Barrage during the January-May lean season. Bangladesh says it sent three letters seeking talks without a reply; India says water issues are discussed through the Joint Rivers Commission, set up in 1972.",
+      "why_it_matters": "Ganges water sharing affects irrigation, navigation and fisheries in Bangladesh, making a renewed treaty important for regional relations and water security.",
+      "key_fact": "1996 Ganga Water Treaty expires December 12",
+      "source_url": "https://www.thehindu.com/news/international/bangladesh-urges-india-to-begin-talks-on-ganga-water-treaty/article71774783.ece",
+      "date": "2026-12-04",
+      "quiz": {
+        "q": "In which year was the India-Bangladesh Ganga water-sharing treaty signed?",
+        "options": [
+          "1972",
+          "1996",
+          "1975",
+          "2020"
+        ],
+        "answer": 1,
+        "explain": "The 30-year treaty governing Ganges water sharing at Farakka was signed in 1996."
+      },
+      "tags": [
+        "Bangladesh",
+        "Ganga treaty",
+        "water sharing"
+      ]
+    },
+    {
+      "id": "news-2026-12-04-09",
+      "type": "news",
+      "category": "international",
+      "headline": "World headed for long period of unstable equilibrium: Jaishankar",
+      "body": "External Affairs Minister S. Jaishankar said the world is headed for a long period of 'unstable equilibrium', with technology as a dynamic factor. At the Global Technology Summit 2026 'Pravaah' in New Delhi, he cited Houthi fighters in Yemen using AI and lessons from conflicts in Ukraine and West Asia. He said countries need not be equal in technology but must be innovative and nimble.",
+      "why_it_matters": "The remarks signal how India frames a fast-changing global order where technological capability increasingly shapes diplomacy and security.",
+      "key_fact": "Global Technology Summit 2026 theme 'Pravaah'",
+      "source_url": "https://www.thehindu.com/news/national/world-heading-for-long-period-of-unstable-equilibrium-jaishankar/article71774321.ece",
+      "date": "2026-12-04",
+      "quiz": {
+        "q": "What phrase did S. Jaishankar use to describe the state of the world?",
+        "options": [
+          "Stable multipolarity",
+          "Unstable equilibrium",
+          "Technological parity",
+          "Shared prosperity"
+        ],
+        "answer": 1,
+        "explain": "Jaishankar predicted a long period of 'unstable equilibrium', driven by technology as a dynamic factor."
+      },
+      "tags": [
+        "Jaishankar",
+        "technology",
+        "foreign policy"
+      ]
+    },
+    {
+      "id": "news-2026-12-04-10",
+      "type": "news",
+      "category": "science",
+      "headline": "BIRAC commits ₹485.20 crore to first RDI fund beneficiaries",
+      "body": "BIRAC, a public sector enterprise under the Department of Biotechnology, signed five final agreements on December 1, 2026, committing ₹485.20 crore to India's biotechnology ecosystem. This marked the formal announcement of the first cohort of technology institutions, startups and industry applicants selected under the BIRAC-RDI Fund, part of the ₹1 lakh crore Research, Development and Innovation (RDI) initiative. The fund gives long-term loans without collateral, equity and hybrid finance.",
+      "why_it_matters": "The RDI fund is a major government push to turn deep-tech and science-based research into market-ready products and startups in India.",
+      "key_fact": "BIRAC-RDI Fund support: ₹5 crore to ₹200 crore, up to 50% of project cost",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345336",
+      "date": "2026-12-04",
+      "quiz": {
+        "q": "Under the BIRAC-RDI Fund, what is the range of financial support a single eligible technology institution can receive?",
+        "options": [
+          "₹5 crore to ₹200 crore",
+          "₹1 crore to ₹50 crore",
+          "₹10 crore to ₹500 crore",
+          "₹50 lakh to ₹10 crore"
+        ],
+        "answer": 0,
+        "explain": "The article states that eligible technology institutions can get ₹5 crore to ₹200 crore, capped at 50% of the total project cost."
+      },
+      "tags": [
+        "biotechnology",
+        "BIRAC",
+        "RDI fund",
+        "startups"
+      ]
+    },
+    {
+      "id": "news-2026-12-04-11",
+      "type": "news",
+      "category": "science",
+      "headline": "Supernova SN 2022xus shows traits of two types, study finds",
+      "body": "Researchers from ARIES, Nainital — an autonomous institute under the Department of Science and Technology — studied supernova SN 2022xus, about 122 million light years away, with international collaborators. The team found the explosion carried features of both Type IIP and Type IIL supernovae. Type IIP explosions hold a steady brightness for months, while Type IIL ones fade gradually, a difference linked mainly to hydrogen in the star's outer layers.",
+      "why_it_matters": "The finding helps refine how astronomers classify supernovae, which are key to measuring cosmic distances and understanding how stars die.",
+      "key_fact": "SN 2022xus: about 122 million light years away",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345286",
+      "date": "2026-12-04",
+      "quiz": {
+        "q": "Which supernova did the ARIES-led team study that showed features of two supernova types?",
+        "options": [
+          "SN 2022xus",
+          "SN 1987A",
+          "SN 2011fe",
+          "SN 1994W"
+        ],
+        "answer": 0,
+        "explain": "The article names SN 2022xus as the supernova showing both Type IIP and Type IIL characteristics."
+      },
+      "tags": [
+        "supernova",
+        "astronomy",
+        "ARIES",
+        "space"
+      ]
+    },
+    {
+      "id": "news-2026-12-04-12",
+      "type": "news",
+      "category": "science",
+      "headline": "Wearable paper sensor to simplify cystic fibrosis testing",
+      "body": "Scientists at INST Mohali, an autonomous institute under the Department of Science and Technology, have developed a wearable paper sensor that can generate, absorb and detect chloride in sweat in one system. Cystic fibrosis, caused by mutations in the CFTR gene, raises chloride levels in sweat. The device pairs a reusable iontophoresis unit with a disposable paper patch; the research appeared in Advanced Materials Technologies.",
+      "why_it_matters": "A low-cost, single-step sweat test could make cystic fibrosis screening easier in areas that lack specialised equipment and trained staff.",
+      "key_fact": "Cystic fibrosis is caused by mutations in the CFTR gene",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345296",
+      "date": "2026-12-04",
+      "quiz": {
+        "q": "Mutations in which gene cause cystic fibrosis, the condition the new sensor screens for?",
+        "options": [
+          "CFTR",
+          "BRCA1",
+          "HBB",
+          "TP53"
+        ],
+        "answer": 0,
+        "explain": "The article states that cystic fibrosis results from mutations in the CFTR gene, which builds a chloride ion channel."
+      },
+      "tags": [
+        "health",
+        "sensor",
+        "cystic fibrosis",
+        "INST Mohali"
+      ]
+    },
+    {
+      "id": "news-2026-12-04-13",
+      "type": "news",
+      "category": "environment",
+      "headline": "Strongest El Niño since 1950 to persist into 2027: WMO",
+      "body": "The World Meteorological Organisation said on December 3, 2026, that the strongest El Niño since modern records began in 1950 is expected to persist well into 2027. It put a near-100% chance of El Niño conditions continuing through March 2027. El Niño involves warming sea surface temperatures in the central and eastern Pacific that disrupt rainfall and temperature patterns; its effects linger after it weakens, the WMO said.",
+      "why_it_matters": "El Niño can bring extreme heat, floods and droughts, and the WMO warns it could push an additional 49 million people into acute food insecurity by end-2027.",
+      "key_fact": "El Niño linked to warming of central and eastern Pacific Ocean",
+      "source_url": "https://www.thehindu.com/sci-tech/energy-and-environment/supersized-el-nino-to-persist-into-2027-prolonging-extreme-weather-risk-wmo/article71774650.ece",
+      "date": "2026-12-04",
+      "quiz": {
+        "q": "El Niño is associated with warming sea surface temperatures in which part of the Pacific Ocean?",
+        "options": [
+          "Central and eastern Pacific",
+          "Western and northern Pacific",
+          "Southern Indian Ocean",
+          "North Atlantic Ocean"
+        ],
+        "answer": 0,
+        "explain": "The article describes El Niño as warming sea surface temperatures in the central and eastern Pacific Ocean."
+      },
+      "tags": [
+        "El Niño",
+        "WMO",
+        "climate",
+        "extreme weather"
+      ]
+    },
+    {
+      "id": "news-2026-12-04-14",
+      "type": "news",
+      "category": "environment",
+      "headline": "Delhi records no 'severe' AQI day in November: Minister",
+      "body": "Delhi Environment Minister Manjinder Singh Sirsa said on December 2, 2026, that November ended with an average AQI of 299 and not a single 'severe' AQI day, thanking residents for following pollution-control measures. He said September's average AQI of 102 was the cleanest in a decade and October's 166 was a decadal best. The city's monitoring network expanded from 39 to 59 stations.",
+      "why_it_matters": "Air quality directly affects the health of Delhi's residents, so sustained improvements and transparent monitoring are important for public wellbeing.",
+      "key_fact": "Delhi CAAQMS network expanded from 39 to 59 stations",
+      "source_url": "https://www.thehindu.com/news/cities/Delhi/no-severe-aqi-day-in-november-environment-minister-thanks-people-of-delhi-for-cooperation/article71769381.ece",
+      "date": "2026-12-04",
+      "quiz": {
+        "q": "By how much did Delhi expand its Continuous Ambient Air Quality Monitoring Stations network in 2026?",
+        "options": [
+          "From 39 to 59 stations",
+          "From 20 to 40 stations",
+          "From 50 to 70 stations",
+          "From 30 to 45 stations"
+        ],
+        "answer": 0,
+        "explain": "The Minister said 20 stations were added, taking the network from 39 to 59."
+      },
+      "tags": [
+        "Delhi",
+        "air quality",
+        "AQI",
+        "pollution"
+      ]
+    },
+    {
+      "id": "news-2026-12-04-15",
+      "type": "news",
+      "category": "environment",
+      "headline": "Rehabilitated Olive Ridley turtle released into sea in Tamil Nadu",
+      "body": "A juvenile male Olive Ridley turtle, rescued in March with severe dehydration and only two-and-a-half flippers, was released into the sea after nearly nine months of rehabilitation by the Besant Memorial Animal Dispensary and the Tamil Nadu Forest Department. It weighed 8 kg at rescue and 13 kg at release. Despite rough seas, it swam with good balance.",
+      "why_it_matters": "Olive Ridley turtles are a protected species in India, and successful rehabilitation shows how rescue efforts can help wildlife return to the sea.",
+      "key_fact": "Olive Ridley turtle released after nine months of rehabilitation",
+      "source_url": "https://www.thehindu.com/news/cities/chennai/juvenile-olive-ridley-turtle-released-into-sea-after-eight-months-of-rehabilitation/article71773204.ece",
+      "date": "2026-12-04",
+      "quiz": {
+        "q": "Which species of turtle was released after rehabilitation?",
+        "options": [
+          "Leatherback turtle",
+          "Green sea turtle",
+          "Olive Ridley turtle",
+          "Hawksbill turtle"
+        ],
+        "answer": 2,
+        "explain": "The article states it was a juvenile male Olive Ridley turtle."
+      },
+      "tags": [
+        "wildlife",
+        "Olive Ridley",
+        "rehabilitation",
+        "Tamil Nadu"
+      ]
+    },
+    {
+      "id": "news-2026-12-04-16",
+      "type": "news",
+      "category": "polity",
+      "headline": "INS Dega in Visakhapatnam to host Rafale Marine fighter jets",
+      "body": "INS Dega in Visakhapatnam will be the home base for the Indian Navy's Rafale Marine jets, which will operate from INS Vikrant on the Eastern Seaboard. Vice Admiral Sanjay Bhalla said India had signed an inter-governmental agreement with France in April 2025 for 26 Rafale Marine jets. INS Vikrant will also get a dedicated base in Visakhapatnam, pending approvals.",
+      "why_it_matters": "This boosts India's maritime air power on the eastern coast and strengthens Visakhapatnam's strategic role.",
+      "key_fact": "26 Rafale Marine jets procured from France",
+      "source_url": "https://www.thehindu.com/news/national/ins-dega-in-visakhapatnam-to-be-home-for-rafale-marine-fighter-jets/article71773081.ece",
+      "date": "2026-12-04",
+      "quiz": {
+        "q": "How many Rafale Marine jets did India agree to procure from France?",
+        "options": [
+          "22",
+          "26",
+          "4",
+          "36"
+        ],
+        "answer": 1,
+        "explain": "The agreement covers 26 jets: 22 single-seat fighters and 4 twin-seat trainers."
+      },
+      "tags": [
+        "Indian Navy",
+        "Rafale",
+        "Visakhapatnam",
+        "defence"
+      ]
+    },
+    {
+      "id": "news-2026-12-04-17",
+      "type": "news",
+      "category": "polity",
+      "headline": "ECI mandates field verification for voter enrolment near polls",
+      "body": "The Election Commission of India has ordered mandatory field verification and personal hearings for Form 6 and Form 8 applications filed close to elections, starting five months before the end of a House's term. Bulk filing is limited to six family members; first-time voters aged 18-21 are exempt. The move follows concerns over sudden surges in applications.",
+      "why_it_matters": "These checks aim to prevent fraudulent voter enrolments and address allegations of irregularities in electoral rolls.",
+      "key_fact": "Mandatory field verification for voter applications near elections",
+      "source_url": "https://www.thehindu.com/news/national/eci-makes-field-verification-mandatory-for-voters-seeking-to-enrol-or-change-address-ahead-of-polls/article71773836.ece",
+      "date": "2026-12-04",
+      "quiz": {
+        "q": "Which forms are subject to mandatory field verification under the new ECI directive?",
+        "options": [
+          "Form 6 and Form 8",
+          "Form 6 and Form 7",
+          "Form 8 and Form 9",
+          "Form 6 and Form 9"
+        ],
+        "answer": 0,
+        "explain": "The ECI directive applies to Form 6 (registration) and Form 8 (shifting)."
+      },
+      "tags": [
+        "Election Commission",
+        "voter enrolment",
+        "electoral rolls"
+      ]
+    },
+    {
+      "id": "news-2026-12-04-18",
+      "type": "news",
+      "category": "economy",
+      "headline": "High-level committee on banking for Viksit Bharat holds consultations in Mumbai",
+      "body": "A high-level committee on banking constituted by the Government of India held two-day consultations in Mumbai on December 2-3, 2026, with RBI representatives, bank MDs and CEOs, and other financial sector stakeholders. Discussions covered ease of banking, credit growth, private investment, digital innovation, capacity building, and financial inclusion. The committee will hold further consultations before recommending banking reforms for Viksit Bharat 2047.",
+      "why_it_matters": "Banking sector reforms affect access to credit, savings and digital payments for ordinary Indians.",
+      "key_fact": "High-level banking committee consultations held in Mumbai",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345346",
+      "date": "2026-12-04",
+      "quiz": {
+        "q": "What is the committee advising on?",
+        "options": [
+          "Banking reforms for Viksit Bharat 2047",
+          "Agricultural loan waivers",
+          "Digital payment regulation",
+          "Insurance sector reforms"
+        ],
+        "answer": 0,
+        "explain": "The committee will recommend banking-related measures for Viksit Bharat 2047."
+      },
+      "tags": [
+        "banking",
+        "committee",
+        "Viksit Bharat",
+        "finance"
+      ]
+    },
+    {
+      "id": "news-2026-12-04-19",
+      "type": "news",
+      "category": "economy",
+      "headline": "First application received to set up mineral exchange in India",
+      "body": "The government has received its first application to set up a mineral exchange, with 4-5 more entities expected before the December 17 deadline, extended from November 2. Trading will initially be voluntary, but could become mandatory for sellers based on participation. The exchange aims to make mineral pricing transparent and could serve as a benchmark for average selling prices.",
+      "why_it_matters": "A mineral exchange could bring fairer prices and transparency to India's mining sector, affecting mining-dependent regions.",
+      "key_fact": "December 17 deadline for mineral exchange applications",
+      "source_url": "https://www.thehindu.com/business/Economy/mineral-exchange-draws-first-applicant-centre-expects-more-before-december-17-deadline/article71773850.ece",
+      "date": "2026-12-04",
+      "quiz": {
+        "q": "What is the extended deadline for applying to set up a mineral exchange?",
+        "options": [
+          "November 2",
+          "December 17",
+          "December 3",
+          "October 1"
+        ],
+        "answer": 1,
+        "explain": "The application deadline was extended from November 2 to December 17."
+      },
+      "tags": [
+        "minerals",
+        "mining",
+        "economy"
+      ]
+    }
+  ]
+}
