@@ -1,0 +1,561 @@
+{
+  "date": "2026-12-05",
+  "cards": [
+    {
+      "id": "news-2026-12-05-01",
+      "type": "news",
+      "category": "economy",
+      "headline": "RBI raises repo rate by 50 bps to 6%",
+      "body": "The RBI's Monetary Policy Committee raised the benchmark repo rate by 50 basis points to 6% on December 4, 2026, its highest in four years. The panel has now hiked rates by a cumulative 75 basis points in 2026, citing rising inflation and geopolitical uncertainty. The repo rate is the rate at which the central bank lends to commercial banks.",
+      "why_it_matters": "A higher repo rate usually makes home, auto and personal loans costlier, raising EMIs, while offering better returns on fixed deposits and savings.",
+      "key_fact": "Repo rate raised to 6%",
+      "source_url": "https://www.thehindu.com/business/Economy/rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-your-loans-emis-and-savings-explained/article71780200.ece",
+      "date": "2026-12-05",
+      "quiz": {
+        "q": "What is the repo rate?",
+        "options": [
+          "The rate at which the RBI lends money to commercial banks",
+          "The rate at which banks lend to their customers",
+          "The interest rate on government savings schemes",
+          "The rate at which the RBI borrows from banks"
+        ],
+        "answer": 0,
+        "explain": "The article defines the repo rate as the rate at which the central bank lends money to commercial banks."
+      },
+      "tags": [
+        "RBI",
+        "repo rate",
+        "inflation",
+        "loans"
+      ]
+    },
+    {
+      "id": "news-2026-12-05-02",
+      "type": "news",
+      "category": "economy",
+      "headline": "RBI lifts FY27 GDP growth forecast to 7.5%",
+      "body": "The RBI raised its GDP growth projection for the current fiscal to 7.5% from 7.1%, citing high-frequency data showing continued economic resilience. Governor Sanjay Malhotra said domestic demand, especially private consumption and fixed investment, remained the main driver after real GDP grew 7.9% in Q2 of 2026-27. He flagged weak kharif output and El Nino as risks to rural demand.",
+      "why_it_matters": "A higher growth forecast signals a resilient economy, but low kharif output and El Nino conditions could still affect farm incomes and food prices.",
+      "key_fact": "FY27 GDP growth forecast raised to 7.5%",
+      "source_url": "https://www.thehindu.com/business/Economy/rbi-raises-fy27-gdp-growth-forecast-to-75-from-71-on-economic-resilience/article71776151.ece",
+      "date": "2026-12-05",
+      "quiz": {
+        "q": "What is the RBI's revised GDP growth forecast for FY27?",
+        "options": [
+          "6.5%",
+          "7.1%",
+          "7.5%",
+          "7.9%"
+        ],
+        "answer": 2,
+        "explain": "The RBI raised its FY27 growth projection to 7.5% from the earlier estimate of 7.1%."
+      },
+      "tags": [
+        "RBI",
+        "GDP",
+        "economy"
+      ]
+    },
+    {
+      "id": "news-2026-12-05-03",
+      "type": "news",
+      "category": "economy",
+      "headline": "RBI delivers sharp 50-bps repo rate hike to 6%",
+      "body": "Citing resilient growth and spreading inflation, the RBI's MPC raised the repo rate by 50 basis points to 6.00%, its biggest hike since September 2022. The vote was 5-1, with Nagesh Kumar favouring 25 bps. Retail inflation hit 6.1% in October, breaching the RBI's upper tolerance limit for the first time in two years, while GDP grew 7.9% in the September quarter.",
+      "why_it_matters": "Inflation breaching the 6% tolerance limit prompted the RBI to act, and this borrowing cost affects loan EMIs and deposit returns for ordinary Indians.",
+      "key_fact": "Retail inflation rose to 6.1% in October",
+      "source_url": "https://www.livemint.com/news/rbi-mpc-rate-hike-50-bps-monetary-policy-economic-growth-11796386762091.html",
+      "date": "2026-12-05",
+      "quiz": {
+        "q": "What was India's retail inflation in October, as per the article?",
+        "options": [
+          "5.5%",
+          "6.1%",
+          "6.0%",
+          "7.9%"
+        ],
+        "answer": 1,
+        "explain": "Retail inflation accelerated to 6.1% in October from 5.5% in September, breaching the RBI's upper tolerance limit."
+      },
+      "tags": [
+        "RBI",
+        "inflation",
+        "monetary policy"
+      ]
+    },
+    {
+      "id": "news-2026-12-05-04",
+      "type": "news",
+      "category": "polity",
+      "headline": "Supreme Court Bench to hear pleas against 2023 CEC law",
+      "body": "A five-judge Constitution Bench will hear on December 8, 2026 pleas challenging the 2023 law that excludes the Chief Justice of India from the panel selecting the Chief Election Commissioner and Election Commissioners. In September, a two-judge Bench gave split opinions on referring the matter to a larger Bench. The Centre had argued the questions were of seminal constitutional importance.",
+      "why_it_matters": "The case tests how independent India's election commissioners are, which matters for the fairness of elections that decide every voter's representation.",
+      "key_fact": "CEC and Other Election Commissioners Act, 2023",
+      "source_url": "https://www.thehindu.com/news/national/five-judge-supreme-court-bench-to-hear-on-december-8-pleas-challenging-2023-law-on-cec-ec-appointments/article71780119.ece",
+      "date": "2026-12-05",
+      "quiz": {
+        "q": "The 2023 law under challenge excludes whom from the selection panel for election commissioners?",
+        "options": [
+          "The Prime Minister",
+          "The Leader of the Opposition",
+          "The Chief Justice of India",
+          "The President"
+        ],
+        "answer": 2,
+        "explain": "The pleas challenge the 2023 Act, which excludes the Chief Justice of India from the selection panel."
+      },
+      "tags": [
+        "Supreme Court",
+        "Election Commission",
+        "2023 Act"
+      ]
+    },
+    {
+      "id": "news-2026-12-05-05",
+      "type": "news",
+      "category": "polity",
+      "headline": "Parliament Winter Session set for December 21 to 30",
+      "body": "President Droupadi Murmu approved summoning both Houses for a brief Winter Session from December 21 to 30, 2026, Parliamentary Affairs Minister Kiren Rijiju said. He said the Christmas holiday would be taken into consideration. The government is expected to seek approval for the first batch of supplementary demands for grants for 2026-27. Opposition leaders questioned the short duration.",
+      "why_it_matters": "Parliament's session length determines how much time MPs get to scrutinise government spending and debate issues of national importance.",
+      "key_fact": "Winter Session from December 21 to 30, 2026",
+      "source_url": "https://www.thehindu.com/news/national/parliament-winter-session-from-december-21-to-30-christmas-holiday-to-be-taken-care-of-rijiju/article71780084.ece",
+      "date": "2026-12-05",
+      "quiz": {
+        "q": "Who approved the summoning of Parliament for the Winter Session?",
+        "options": [
+          "The Prime Minister",
+          "The President",
+          "The Speaker of the Lok Sabha",
+          "The Vice-President"
+        ],
+        "answer": 1,
+        "explain": "Rijiju said the President approved the summoning of both Houses for the Winter Session 2026."
+      },
+      "tags": [
+        "Parliament",
+        "Winter Session",
+        "Rijiju"
+      ]
+    },
+    {
+      "id": "news-2026-12-05-06",
+      "type": "news",
+      "category": "polity",
+      "headline": "Bihar to ratify women's reservation and delimitation bills on Dec 7",
+      "body": "Bihar Chief Minister Samrat Choudhary announced that a special session of the State Legislature on December 7, 2026, will ratify the 132nd Constitution Amendment Bill and related delimitation bills. Parliament has passed three bills providing 33% reservation for women in the Lok Sabha and State Assemblies after delimitation, with implementation aimed at the 2029 general elections. The bills also increase the Lok Sabha's maximum strength to 850 and raise the State Assembly seat cap to 650. They need ratification by at least half the States.",
+      "why_it_matters": "Women's reservation in legislatures could significantly change political representation, and the ratification process determines when it takes effect.",
+      "key_fact": "132nd Constitution Amendment Bill provides 33% women's reservation",
+      "source_url": "https://www.thehindu.com/news/national/bihar/bihar-to-ratify-delimitation-womens-quota-bills-at-special-session-on-december-7-cm/article71780154.ece",
+      "date": "2026-12-05",
+      "quiz": {
+        "q": "What percentage of reservation for women in the Lok Sabha and State Assemblies is proposed in the 132nd Constitution Amendment Bill?",
+        "options": [
+          "25%",
+          "33%",
+          "50%",
+          "15%"
+        ],
+        "answer": 1,
+        "explain": "The bill provides for 33% reservation for women in the Lok Sabha and State Assemblies after delimitation."
+      },
+      "tags": [
+        "women's reservation",
+        "Bihar",
+        "Constitution",
+        "delimitation"
+      ]
+    },
+    {
+      "id": "news-2026-12-05-07",
+      "type": "news",
+      "category": "science",
+      "headline": "ISRO's NVS-03 satellite operational, restores NavIC services",
+      "body": "The NVS-03 navigation satellite, launched on October 30, 2026, by GSLV-F18 from Sriharikota, has become operational after completing in-orbit tests. ISRO confirmed its health is normal and atomic clocks are working. With this, the Position, Navigation and Timing services of NavIC have been restored with four operational satellites. The 2,250-kg satellite is part of the next-generation navigation system replacing the IRNSS series. NavIC provides accurate PNT services to India and about 1,500 km beyond its landmass.",
+      "why_it_matters": "NavIC is India's independent navigation system used for strategic and civilian purposes; restoring it reduces dependence on foreign systems like GPS.",
+      "key_fact": "NVS-03 satellite restores NavIC with four operational satellites",
+      "source_url": "https://www.thehindu.com/sci-tech/science/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece",
+      "date": "2026-12-05",
+      "quiz": {
+        "q": "Which satellite was operationalised to restore NavIC's Position, Navigation and Timing services?",
+        "options": [
+          "NVS-01",
+          "NVS-02",
+          "NVS-03",
+          "IRNSS-1F"
+        ],
+        "answer": 2,
+        "explain": "The NVS-03 satellite was operationalised on December 3, restoring NavIC's PNT services with four satellites."
+      },
+      "tags": [
+        "ISRO",
+        "NavIC",
+        "NVS-03",
+        "navigation"
+      ]
+    },
+    {
+      "id": "news-2026-12-05-08",
+      "type": "news",
+      "category": "environment",
+      "headline": "Project Cheetah marks four years with 66 cheetahs and 69% cub survival",
+      "body": "Union Environment Minister Bhupendra Yadav inaugurated a national workshop on International Cheetah Day 2026, marking four years of Project Cheetah. He said the project now has 66 cheetahs and is moving towards stability. India's cub survival rate of 69% is the best among cheetah reintroduction projects globally. Yadav called for landscape-level conservation, community participation, and better coordination between forest departments. The project, launched in September 2022, involves international cooperation with Namibia, Botswana, and South Africa.",
+      "why_it_matters": "Project Cheetah is a major conservation effort that reintroduces cheetahs to India and tests wildlife restoration at scale.",
+      "key_fact": "Project Cheetah: 69% cub survival rate, 66 cheetahs",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345867",
+      "date": "2026-12-05",
+      "quiz": {
+        "q": "What is India's cheetah cub survival rate under Project Cheetah, described as the best globally?",
+        "options": [
+          "50%",
+          "69%",
+          "75%",
+          "82%"
+        ],
+        "answer": 1,
+        "explain": "The Environment Minister stated that India's cub survival rate of 69% is the best among cheetah reintroduction projects worldwide."
+      },
+      "tags": [
+        "Project Cheetah",
+        "conservation",
+        "wildlife",
+        "environment"
+      ]
+    },
+    {
+      "id": "news-2026-12-05-09",
+      "type": "news",
+      "category": "science",
+      "headline": "Indian rock yields oldest directly dated traces of microbial life",
+      "body": "Researchers have found compelling evidence from multiple chemical clues that microbial life existed in what is now eastern India at least 3.5 billion years ago. The discovery comes from a carbon-bearing rock in the Singhbhum Craton, an ancient crustal block spanning Jharkhand and Odisha with rocks over 4 billion years old. Unlike typical fossil or organic chemical findings, this study relies on converging chemical signatures. Published in PNAS, the authors say it is the oldest directly dated rock with a confirmed biosignature.",
+      "why_it_matters": "This finding pushes back the record of life on Earth and highlights India's ancient geological heritage.",
+      "key_fact": "Microbial life in Singhbhum Craton at least 3.5 billion years old",
+      "source_url": "https://www.thehindu.com/sci-tech/science/bhitardari-chert-oldest-directly-dated-traces-microbial-life-study/article71360173.ece",
+      "date": "2026-12-05",
+      "quiz": {
+        "q": "Where was the rock found that yielded the oldest directly dated traces of microbial life?",
+        "options": [
+          "Aravalli Range",
+          "Singhbhum Craton",
+          "Deccan Traps",
+          "Himalayas"
+        ],
+        "answer": 1,
+        "explain": "The carbon-bearing rock from the Singhbhum Craton in eastern India contained chemical evidence of microbial life at least 3.5 billion years old."
+      },
+      "tags": [
+        "microbial life",
+        "Singhbhum Craton",
+        "geology",
+        "research"
+      ]
+    },
+    {
+      "id": "news-2026-12-05-10",
+      "type": "news",
+      "category": "science",
+      "headline": "CCMB scientists identify CidIVA protein as new TB drug target",
+      "body": "Scientists at CSIR-CCMB Hyderabad have identified a previously unknown protein, CidIVA, that helps the tuberculosis bacterium maintain its protective outer coating. The study, published in PLOS Pathogens, found that removing the gene for CidIVA damaged the bacterial envelope, though bacteria still grew in lab cultures. Mice infected with bacteria lacking CidIVA had about 10 times fewer TB bacteria in their lungs and less severe lung damage. The team says CidIVA acts as a scaffold and could be a new drug target, though early-stage experiments are not a treatment.",
+      "why_it_matters": "Tuberculosis remains a major public health challenge in India; new drug targets are crucial for combating resistant strains.",
+      "key_fact": "CidIVA protein helps TB bacterium maintain protective outer coating",
+      "source_url": "https://www.thehindu.com/news/cities/Hyderabad/ccmb-scientists-identify-new-protein-target-to-fight-tb/article71768612.ece",
+      "date": "2026-12-05",
+      "quiz": {
+        "q": "Which protein identified by CCMB scientists helps the TB bacterium maintain its protective outer coating?",
+        "options": [
+          "MmpL3",
+          "CidIVA",
+          "ESAT-6",
+          "Antigen 85"
+        ],
+        "answer": 1,
+        "explain": "CidIVA acts as a scaffold for the TB bacterium's outer envelope and is the newly identified potential drug target."
+      },
+      "tags": [
+        "tuberculosis",
+        "CCMB",
+        "protein",
+        "drug target"
+      ]
+    },
+    {
+      "id": "news-2026-12-05-11",
+      "type": "news",
+      "category": "environment",
+      "headline": "UN says current El Nino strongest on record, to peak December-January",
+      "body": "The World Meteorological Organization said the current El Nino, the strongest since modern datasets began in 1950, will peak in December-January and persist well into 2027. It put the likelihood of El Nino conditions at near 100% through March. Sea surface temperatures in the central and eastern equatorial Pacific are forecast to average up to 3.8C above normal, compounding man-made climate change.",
+      "why_it_matters": "El Nino years tend to bring hotter temperatures and shifted rainfall, affecting Indian monsoons, crops and heat stress for ordinary people.",
+      "key_fact": "Strongest El Nino since modern datasets began in 1950",
+      "source_url": "https://www.thehindu.com/sci-tech/energy-and-environment/strongest-el-nino-ever-recorded-set-to-peak-december-january-un/article71772210.ece",
+      "date": "2026-12-05",
+      "quiz": {
+        "q": "According to the WMO, the current El Nino is the strongest since when?",
+        "options": [
+          "Since modern datasets began in 1950",
+          "Since records began in 1880",
+          "Since the 1997-98 El Nino",
+          "Since satellite records began in 1979"
+        ],
+        "answer": 0,
+        "explain": "WMO chief Celeste Saulo said it is the strongest El Nino since the start of modern datasets in 1950."
+      },
+      "tags": [
+        "El Nino",
+        "climate",
+        "WMO",
+        "weather"
+      ]
+    },
+    {
+      "id": "news-2026-12-05-12",
+      "type": "news",
+      "category": "environment",
+      "headline": "Delhi AQI hits 478, among world's most polluted cities",
+      "body": "Delhi recorded an Air Quality Index of 478 early on December 5, classified hazardous on the AQI.in US scale. PM2.5 stood at 309 micrograms per cubic metre and PM10 at 433. Delhi had the highest AQI among Indian metros; Kolkata followed at 283. Kanpur topped the global ranking at 704, and all 17 cities in the top list were in India.",
+      "why_it_matters": "Severe air pollution directly affects the health of millions of residents, especially children and the elderly, and disrupts daily life in northern India.",
+      "key_fact": "AQI above 300 is hazardous on the US scale",
+      "source_url": "https://www.livemint.com/news/india/delhi-aqi-today-air-quality-turns-hazardous-at-478-india-s-capital-among-the-most-polluted-cities-in-the-world-11796438631803.html",
+      "date": "2026-12-05",
+      "quiz": {
+        "q": "On the AQI.in US scale cited in the report, a reading above which number is classified hazardous?",
+        "options": [
+          "300",
+          "200",
+          "400",
+          "500"
+        ],
+        "answer": 0,
+        "explain": "The article states readings from 201 to 300 are severe, and anything above 300 is hazardous."
+      },
+      "tags": [
+        "Delhi",
+        "air pollution",
+        "AQI",
+        "health"
+      ]
+    },
+    {
+      "id": "news-2026-12-05-13",
+      "type": "news",
+      "category": "economy",
+      "headline": "AgriStack builds digital public infrastructure for Indian agriculture",
+      "body": "AgriStack, part of the Digital Agriculture Mission approved on September 2, 2024, integrates farmer identity, land records and crop data. It has three foundational registries: the Farmer Registry, geo-referenced village maps and the registry of sown crops. By November 30, 2026, the government created 11.64 crore farmer IDs, five months ahead of the deadline, and digital crop surveys covered over 36.93 crore plots in 676 districts.",
+      "why_it_matters": "A verified farmer ID can make it easier for farmers to access Kisan Credit Card loans, crop insurance, disaster relief and MSP-based procurement.",
+      "key_fact": "11.64 crore farmer IDs created under AgriStack",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345905",
+      "date": "2026-12-05",
+      "quiz": {
+        "q": "How many farmer IDs had been created under AgriStack by November 30, 2026?",
+        "options": [
+          "11.64 crore",
+          "36.93 crore",
+          "1.16 crore",
+          "676 crore"
+        ],
+        "answer": 0,
+        "explain": "The government achieved the target of 11.64 crore farmer IDs five months before the deadline."
+      },
+      "tags": [
+        "AgriStack",
+        "agriculture",
+        "digital public infrastructure",
+        "farmers"
+      ]
+    },
+    {
+      "id": "news-2026-12-05-14",
+      "type": "news",
+      "category": "polity",
+      "headline": "Panchayat Unnati Index 3.0 launched for 2025-26",
+      "body": "The Ministry of Panchayati Raj launched the Panchayat Unnati Index (PAI) 3.0 for financial year 2025-26 at a two-day national workshop in New Delhi. A revised multilingual PAI 3.0 portal, standard operating procedure, metadata booklet and a guide on checking scores were released. Over 370 officials from states, union territories and training institutes attended. PAI helps gram panchayats assess progress across nine local sustainable development goals.",
+      "why_it_matters": "The index pushes gram panchayats towards evidence-based planning, which can improve how local development funds are used.",
+      "key_fact": "PAI measures panchayat progress on nine local SDGs",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345908",
+      "date": "2026-12-05",
+      "quiz": {
+        "q": "How many local sustainable development goals does the Panchayat Unnati Index assess?",
+        "options": [
+          "Nine",
+          "Five",
+          "Twelve",
+          "Seventeen"
+        ],
+        "answer": 0,
+        "explain": "The article says PAI gives gram panchayats a framework to assess their status under nine local SDGs."
+      },
+      "tags": [
+        "panchayats",
+        "rural development",
+        "governance",
+        "index"
+      ]
+    },
+    {
+      "id": "news-2026-12-05-15",
+      "type": "news",
+      "category": "polity",
+      "headline": "Amit Shah calls for integrated pan-India CCTV network at DGP conference",
+      "body": "Union Home Minister Amit Shah inaugurated the 61st annual Directors General of Police conference at Tirupati on December 4, 2026, calling for integration of a pan-India CCTV network, stronger beat policing and better railway security. The conference, organised by the Intelligence Bureau, has the theme 'Atmanirbhar Bharat: Strength, Security and Justice'. Prime Minister Narendra Modi was to attend on December 5 and 6. A new dress code replaced business suits with Nehru jackets.",
+      "why_it_matters": "Decisions at the DGPs conference shape national policing priorities such as crime prevention, anti-narcotics efforts and border security.",
+      "key_fact": "61st annual DGPs conference held at Tirupati",
+      "source_url": "https://www.thehindu.com/news/national/integrate-pan-india-cctv-network-amit-shah-tells-top-police-officers/article71778463.ece",
+      "date": "2026-12-05",
+      "quiz": {
+        "q": "Which organisation organises the annual DGPs conference?",
+        "options": [
+          "Intelligence Bureau",
+          "National Investigation Agency",
+          "Central Bureau of Investigation",
+          "National Security Guard"
+        ],
+        "answer": 0,
+        "explain": "The article states the conference is organised by the Intelligence Bureau."
+      },
+      "tags": [
+        "Amit Shah",
+        "policing",
+        "national security",
+        "Tirupati"
+      ]
+    },
+    {
+      "id": "news-2026-12-05-16",
+      "type": "news",
+      "category": "polity",
+      "headline": "Senior Citizens Welfare Portal integrated with SAMAVESH digital gateway",
+      "body": "The Ministry of Social Justice and Empowerment has integrated the Senior Citizens Welfare Portal with SAMAVESH, a single digital gateway for the department's welfare schemes. Developed by the Department of Social Justice and Empowerment, it lets seniors, families and caregivers access information on care, shelter and healthcare. The portal also covers the Atal Vayo Abhyuday Yojana and its Integrated Programme for Senior Citizens.",
+      "why_it_matters": "It gives elderly Indians and their caregivers one place to find government welfare schemes instead of visiting multiple departmental portals.",
+      "key_fact": "SAMAVESH: Single Access Mechanism for All Verticals of Empowerment and Social Harmony",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345847",
+      "date": "2026-12-05",
+      "quiz": {
+        "q": "What does SAMAVESH stand for in the context of this integration?",
+        "options": [
+          "Single Access Mechanism for All Verticals of Empowerment and Social Harmony",
+          "Senior Assistance and Medical Aid for Vulnerable Elderly Support Housing",
+          "Social Aid Mechanism for All Vulnerable Elderly and Senior Health",
+          "Scheme for Assistance to the Elderly and Vulnerable for Social Harmony"
+        ],
+        "answer": 0,
+        "explain": "The article expands SAMAVESH as the Single Access Mechanism for All Verticals of Empowerment and Social Harmony."
+      },
+      "tags": [
+        "senior citizens",
+        "SAMAVESH",
+        "digital governance",
+        "welfare"
+      ]
+    },
+    {
+      "id": "news-2026-12-05-17",
+      "type": "news",
+      "category": "science",
+      "headline": "BARC-developed crop varieties reach 79 after 7 new notifications",
+      "body": "The government has notified seven new crop varieties developed by the Bhabha Atomic Research Centre, taking BARC's total to 79. The varieties cover five crops — moong, sesame, wheat, sorghum and rice — developed with state agricultural universities and ICAR using radiation-induced mutation breeding. Two moong varieties from Dr. Panjabrao Deshmukh Krishi Vidyapeeth, Akola, resist yellow mosaic virus.",
+      "why_it_matters": "Nuclear science is being used to breed hardier, more nutritious crop varieties, supporting India's food and nutrition security goals.",
+      "key_fact": "79 crop varieties developed by BARC",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345909",
+      "date": "2026-12-05",
+      "quiz": {
+        "q": "With the seven new notifications, how many crop varieties has BARC developed in total?",
+        "options": [
+          "7",
+          "72",
+          "79",
+          "100"
+        ],
+        "answer": 2,
+        "explain": "The article states the seven new varieties take BARC's total to 79."
+      },
+      "tags": [
+        "BARC",
+        "agriculture",
+        "crop varieties",
+        "nuclear technology"
+      ]
+    },
+    {
+      "id": "news-2026-12-05-18",
+      "type": "news",
+      "category": "science",
+      "headline": "ISRO officials say materials and manufacturing key to future missions",
+      "body": "At NAMS 2026 in Thiruvananthapuram, ISRO officials said the materials and manufacturing sector is critical to future missions including Gaganyaan, the Next-Generation Launch Vehicle and the Bharat Antariksh Station. LPSC director Jayan N. said cryogenic engine production must rise from six or seven a year to 100 or more. HSFC director Biju S.R. said manufacturing will decide India's developed-nation goal by 2047.",
+      "why_it_matters": "India's space ambitions depend on domestic industry scaling up manufacturing, which affects jobs, costs and the country's place in the global space market.",
+      "key_fact": "ISRO aims to scale cryogenic engine output to 100 or more per year",
+      "source_url": "https://www.thehindu.com/sci-tech/science/advancements-in-materials-and-manufacturing-sector-key-to-upcoming-isro-missions-indias-growth-experts/article71776301.ece",
+      "date": "2026-12-05",
+      "quiz": {
+        "q": "According to LPSC director Jayan N., cryogenic engine production needs to scale up to how many per year?",
+        "options": [
+          "About 20",
+          "About 50",
+          "100 or more",
+          "Six or seven"
+        ],
+        "answer": 2,
+        "explain": "He said production must escalate from six or seven engines a year to 100 or more."
+      },
+      "tags": [
+        "ISRO",
+        "space",
+        "manufacturing",
+        "Gaganyaan"
+      ]
+    },
+    {
+      "id": "news-2026-12-05-19",
+      "type": "news",
+      "category": "science",
+      "headline": "Amaravati Quantum Valley marks year of milestones with IBM anchor",
+      "body": "Amaravati Quantum Valley in Andhra Pradesh recorded several milestones in 2026, from Chief Minister N. Chandrababu Naidu laying the foundation stone for a 50-acre campus on February 7 to partnerships anchored by IBM, TCS and L&T. Other steps included a Quantum and AI Innovation Centre targeting about 380 colleges and India's first indigenous open-access Quantum Reference Facility, inaugurated on World Quantum Day.",
+      "why_it_matters": "The initiative is part of India's push to build homegrown quantum computing capability, with potential long-term impact on research, security and industry.",
+      "key_fact": "50-acre integrated Amaravati Quantum Valley campus",
+      "source_url": "https://www.thehindu.com/news/national/andhra-pradesh/amaravati-quantum-valleys-year-from-a-foundation-stone-to-ibms-quantum-hardware/article71772426.ece",
+      "date": "2026-12-05",
+      "quiz": {
+        "q": "How large is the integrated Amaravati Quantum Valley campus whose foundation stone was laid?",
+        "options": [
+          "5 acres",
+          "20 acres",
+          "50 acres",
+          "100 acres"
+        ],
+        "answer": 2,
+        "explain": "The article says the foundation stone was laid for a 50-acre integrated AQV campus."
+      },
+      "tags": [
+        "quantum technology",
+        "Andhra Pradesh",
+        "IBM",
+        "innovation"
+      ]
+    },
+    {
+      "id": "news-2026-12-05-20",
+      "type": "news",
+      "category": "sports",
+      "headline": "Gagan Narang to head IOA, first Olympic medalist in post",
+      "body": "Shooter Gagan Narang will take over as Indian Olympic Association president on December 5 after rivals Virender Sachdeva and Rajeev Mehta withdrew, leaving him unopposed. He succeeds P.T. Usha, the IOA's first woman president, who is not seeking a second term. Narang becomes the first Olympic medalist to head the 99-year-old body.",
+      "why_it_matters": "The IOA chief will oversee the 2030 Commonwealth Games in Ahmedabad and India's bid to host the 2036 Olympics.",
+      "key_fact": "First Olympic medalist to head the IOA",
+      "source_url": "https://www.thehindu.com/sport/gagan-narangs-unopposed-rise-to-indian-olympic-association-chief-and-the-exit-of-pt-usha-explained/article71776344.ece",
+      "date": "2026-12-05",
+      "quiz": {
+        "q": "What first does Gagan Narang achieve by becoming IOA president?",
+        "options": [
+          "First shooter to head any Indian sports body",
+          "First Olympic medalist to head the IOA",
+          "First IOA president elected by public vote",
+          "First IOA president to serve more than four years"
+        ],
+        "answer": 1,
+        "explain": "The article says Narang became the first Olympic medalist to head the sporting body in its 99-year history."
+      },
+      "tags": [
+        "IOA",
+        "Gagan Narang",
+        "P.T. Usha",
+        "sports administration"
+      ]
+    }
+  ]
+}
