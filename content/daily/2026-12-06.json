@@ -1,0 +1,534 @@
+{
+  "date": "2026-12-06",
+  "cards": [
+    {
+      "id": "news-2026-12-06-01",
+      "type": "news",
+      "category": "economy",
+      "headline": "RBI raises repo rate by 50 bps to 6%, highest in four years",
+      "body": "The RBI's Monetary Policy Committee raised the benchmark repo rate by 50 basis points to 6% on December 4, 2026, its highest level in four years. The panel has now raised rates by a cumulative 75 bps in 2026 amid rising inflation and geopolitical uncertainty, reversing part of the 125-bps easing cycle of 2025 that had brought rates to 5.25%.",
+      "why_it_matters": "A higher repo rate typically makes home, auto and personal loans costlier for borrowers, while raising returns on fixed deposits and savings-linked instruments.",
+      "key_fact": "Repo rate raised to 6% by RBI's MPC",
+      "source_url": "https://www.thehindu.com/business/Economy/rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-your-loans-emis-and-savings-explained/article71780200.ece",
+      "date": "2026-12-06",
+      "quiz": {
+        "q": "What is the repo rate?",
+        "options": [
+          "The rate at which the RBI lends money to commercial banks",
+          "The rate at which banks lend to the RBI",
+          "The interest rate offered on post office savings",
+          "The rate at which the government borrows from foreign lenders"
+        ],
+        "answer": 0,
+        "explain": "The repo rate is the rate at which the central bank lends funds to commercial banks, and it is the MPC's main tool for controlling inflation."
+      },
+      "tags": [
+        "RBI",
+        "repo rate",
+        "inflation",
+        "loans"
+      ]
+    },
+    {
+      "id": "news-2026-12-06-02",
+      "type": "news",
+      "category": "polity",
+      "headline": "Parliament Winter Session to run December 21-30 with Christmas break",
+      "body": "President Droupadi Murmu has approved the summoning of both Houses for a Winter Session from December 21 to December 30, 2026, Parliamentary Affairs Minister Kiren Rijiju said. The 10-day session is provisionally scheduled for seven sittings, with an extended weekend from December 25 to 27 for Christmas. A key priority is the first batch of supplementary demands for grants for 2026-27.",
+      "why_it_matters": "Parliamentary sessions are when laws are passed and the government's spending is approved and scrutinised, so session length affects how much accountability citizens get.",
+      "key_fact": "Winter Session: December 21 to 30, 2026",
+      "source_url": "https://www.thehindu.com/news/national/parliament-winter-session-from-december-21-to-30-christmas-holiday-to-be-taken-care-of-rijiju/article71780084.ece",
+      "date": "2026-12-06",
+      "quiz": {
+        "q": "Who approved the summoning of Parliament for the 2026 Winter Session?",
+        "options": [
+          "The Prime Minister",
+          "The President of India",
+          "The Speaker of the Lok Sabha",
+          "The Chief Justice of India"
+        ],
+        "answer": 1,
+        "explain": "The President approves the summoning of both Houses on the recommendation of the government."
+      },
+      "tags": [
+        "Parliament",
+        "Winter Session",
+        "Kiren Rijiju"
+      ]
+    },
+    {
+      "id": "news-2026-12-06-03",
+      "type": "news",
+      "category": "polity",
+      "headline": "Venugopal asks Speaker not to pass FCRA Amendment Bill in Winter Session",
+      "body": "Congress leader K.C. Venugopal wrote to Lok Sabha Speaker Om Birla urging that the FCRA (Amendment) Bill, 2026, not be brought for passage in the Winter Session starting December 21. The Bill was referred to a Joint Parliamentary Committee headed by BJP MP Sanjay Jaiswal, and Venugopal said the panel had not finished consulting stakeholders. He also sought December 24 as a non-sitting day.",
+      "why_it_matters": "The FCRA governs how NGOs and non-profits receive foreign funds, so amendments can affect the working of civil society organisations across India.",
+      "key_fact": "FCRA (Amendment) Bill, 2026, is before a JPC",
+      "source_url": "https://www.thehindu.com/news/national/dont-consider-fcra-amendment-bill-during-winter-session-allow-jpc-to-finish-its-work-venugopal/article71781346.ece",
+      "date": "2026-12-06",
+      "quiz": {
+        "q": "Who heads the Joint Parliamentary Committee examining the FCRA Amendment Bill?",
+        "options": [
+          "K.C. Venugopal",
+          "Om Birla",
+          "Sanjay Jaiswal",
+          "Kiren Rijiju"
+        ],
+        "answer": 2,
+        "explain": "The JPC on the Bill is headed by BJP MP Sanjay Jaiswal."
+      },
+      "tags": [
+        "FCRA",
+        "Parliament",
+        "Venugopal",
+        "JPC"
+      ]
+    },
+    {
+      "id": "news-2026-12-06-04",
+      "type": "news",
+      "category": "polity",
+      "headline": "Tamil Nadu may get 70 SC, four ST reserved seats after delimitation",
+      "body": "If Tamil Nadu's Assembly strength rises by 50% to a projected 351 seats, illustrative estimates suggest SC-reserved seats would increase from 44 to 70 and ST-reserved seats from two to four, using 2011 Census figures. The Constitution (132nd Amendment) Bill, 2026, passed by both Houses, still needs ratification by at least half the State legislatures before it goes to the President.",
+      "why_it_matters": "Delimitation redraws constituency boundaries and reserved seats, directly shaping how communities are represented in legislatures.",
+      "key_fact": "Constitution (132nd Amendment) Bill, 2026, on delimitation",
+      "source_url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-may-have-70-scheduled-caste-four-st-assembly-seats-if-delimitation-is-done-with-2011-census-data/article71780665.ece",
+      "date": "2026-12-06",
+      "quiz": {
+        "q": "What must happen before the Constitution (132nd Amendment) Bill, 2026, is presented to the President for assent?",
+        "options": [
+          "A national referendum",
+          "Ratification by at least half of the State legislatures",
+          "Approval by the Supreme Court",
+          "A fresh general election"
+        ],
+        "answer": 1,
+        "explain": "Constitutional amendment bills of this kind require ratification by at least half of the State legislatures before presidential assent."
+      },
+      "tags": [
+        "Delimitation",
+        "Tamil Nadu",
+        "SC/ST seats",
+        "Constitution"
+      ]
+    },
+    {
+      "id": "news-2026-12-06-05",
+      "type": "news",
+      "category": "environment",
+      "headline": "Supreme Court refuses fresh Vantara wildlife import probe",
+      "body": "The Supreme Court declined to reopen allegations about wild animal imports by Anant Ambani-led Vantara, saying issues already examined by a court-appointed SIT and settled by the court cannot be re-inquired. It referred a legal question on Section 49J(2) of the Wild Life (Protection) Act, 1972 to a larger bench: whether a foreign export permit exempts Indian authorities from independent scrutiny of imports.",
+      "why_it_matters": "The ruling defines how far Indian wildlife authorities must independently vet imports of endangered animals, even when a foreign country has issued an export permit.",
+      "key_fact": "Section 49J(2), Wild Life (Protection) Act, 1972",
+      "source_url": "https://www.livemint.com/news/india/supreme-court-declines-fresh-probe-into-vantara-refers-wildlife-import-law-to-larger-bench-what-is-the-case-11796492405949.html",
+      "date": "2026-12-06",
+      "quiz": {
+        "q": "Which law's Section 49J(2) was referred to a larger bench by the Supreme Court?",
+        "options": [
+          "Wild Life (Protection) Act, 1972",
+          "Environment Protection Act, 1986",
+          "Forest Conservation Act, 1980",
+          "Biological Diversity Act, 2002"
+        ],
+        "answer": 0,
+        "explain": "The Court referred the interpretation of Section 49J(2) of the Wild Life (Protection) Act, 1972 to a larger bench."
+      },
+      "tags": [
+        "Supreme Court",
+        "wildlife",
+        "Vantara",
+        "law"
+      ]
+    },
+    {
+      "id": "news-2026-12-06-06",
+      "type": "news",
+      "category": "science",
+      "headline": "23 more undergraduate quantum teaching labs launched under National Quantum Mission",
+      "body": "Union Minister Dr Jitendra Singh launched 23 additional undergraduate quantum teaching laboratories under the National Quantum Mission, taking the total to 46 across 17 states and two union territories. He said India achieved 1,000 km of quantum-safe communication in about three years, and that the labs will give students practical learning while faculty development programmes prepare teachers.",
+      "why_it_matters": "The labs aim to build an indigenous quantum-skilled workforce, since quantum technology is largely absent from standard engineering curricula in India.",
+      "key_fact": "46 undergraduate quantum labs under National Quantum Mission",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346038",
+      "date": "2026-12-06",
+      "quiz": {
+        "q": "How many undergraduate quantum teaching laboratories are there in total after the new launch?",
+        "options": [
+          "46",
+          "23",
+          "17",
+          "1000"
+        ],
+        "answer": 0,
+        "explain": "23 new labs were added to the existing 23, taking the total to 46."
+      },
+      "tags": [
+        "quantum",
+        "education",
+        "science",
+        "National Quantum Mission"
+      ]
+    },
+    {
+      "id": "news-2026-12-06-07",
+      "type": "news",
+      "category": "international",
+      "headline": "PM Modi to visit Canada as both sides push CEPA trade pact",
+      "body": "Prime Minister Narendra Modi will visit Toronto and Ottawa on December 11-12, his first bilateral visit to Canada since 2015, as India and Canada push to conclude a Comprehensive Economic Partnership Agreement. Negotiators are working across 16 policy areas, with three services chapters already done. Bilateral goods and services trade reached $21.3 billion in 2025.",
+      "why_it_matters": "A CEPA could lower trade barriers and improve market access for Indian businesses and professionals, while helping Canada diversify exports away from the US.",
+      "key_fact": "CEPA: Comprehensive Economic Partnership Agreement",
+      "source_url": "https://www.livemint.com/news/world/pm-modi-to-visit-ottawa-toronto-next-week-why-india-and-canada-want-to-seal-cepa-and-what-the-trade-pact-could-mean-11796484515272.html",
+      "date": "2026-12-06",
+      "quiz": {
+        "q": "What does CEPA, the proposed India-Canada pact, stand for?",
+        "options": [
+          "Comprehensive Economic Partnership Agreement",
+          "Central Economic Policy Accord",
+          "Combined Export Promotion Agreement",
+          "Comprehensive Environmental Protection Accord"
+        ],
+        "answer": 0,
+        "explain": "CEPA stands for Comprehensive Economic Partnership Agreement, a wider pact than a conventional free-trade agreement."
+      },
+      "tags": [
+        "India-Canada",
+        "trade",
+        "CEPA",
+        "diplomacy"
+      ]
+    },
+    {
+      "id": "news-2026-12-06-08",
+      "type": "news",
+      "category": "international",
+      "headline": "India rejects Pakistan claim of 'Indian proxy' role in Balochistan attack",
+      "body": "Indian government sources dismissed as propaganda allegations by Balochistan Chief Minister Sarfraz Bugti that an \"Indian proxy\" carried out the attack at the Reko Diq mining project. Bugti blamed the Balochistan Liberation Army, which Pakistan calls \"Fitna al Hindustan\". India said the attack stems from Pakistan's internal insurgency and has consistently denied backing separatist militants in Balochistan.",
+      "why_it_matters": "India-Pakistan relations remain tense, with each terror incident in Balochistan drawing accusations that New Delhi routinely rejects.",
+      "key_fact": "Reko Diq mining project, Balochistan",
+      "source_url": "https://www.thehindu.com/news/international/india-slams-pakistan-over-indian-proxy-link-to-balochistan-attack/article71781927.ece",
+      "date": "2026-12-06",
+      "quiz": {
+        "q": "At which project in Balochistan did the attack that Pakistan blamed on an 'Indian proxy' take place?",
+        "options": [
+          "Reko Diq mining project",
+          "Gwadar Port",
+          "Saindak copper mine",
+          "Hubco power plant"
+        ],
+        "answer": 0,
+        "explain": "The attack occurred at the Reko Diq mining project, according to the Balochistan Chief Minister's statement."
+      },
+      "tags": [
+        "India-Pakistan",
+        "Balochistan",
+        "terrorism"
+      ]
+    },
+    {
+      "id": "news-2026-12-06-09",
+      "type": "news",
+      "category": "international",
+      "headline": "Indian tanker hit by projectile off UAE; all 33 crew safe",
+      "body": "An Indian-flagged crude oil tanker, MT Desh Viraat, carrying 33 Indian seafarers was hit by an unidentified projectile at Fujairah Anchorage in the UAE. Ports, Shipping and Waterways Minister Sarbananda Sonowal said all crew are safe with no injuries. The Navy has deployed 20 warships in the Western Arabian Sea under Operation Urja Suraksha as Gulf maritime security concerns rise.",
+      "why_it_matters": "India depends heavily on Gulf shipping for oil and trade, so attacks on commercial vessels directly affect seafarer safety and the country's maritime economy.",
+      "key_fact": "Operation Urja Suraksha, Indian Navy escort operation",
+      "source_url": "https://www.thehindu.com/news/international/two-tankers-catch-fire-off-uae-after-attacks-maritime-agencies/article71780485.ece",
+      "date": "2026-12-06",
+      "quiz": {
+        "q": "Under which operation has the Indian Navy deployed 20 warships in the Western Arabian Sea?",
+        "options": [
+          "Operation Urja Suraksha",
+          "Operation Sankalp",
+          "Operation Sagar Setu",
+          "Operation Varuna"
+        ],
+        "answer": 0,
+        "explain": "The Navy deployed 20 warships under Operation Urja Suraksha to protect merchant vessels."
+      },
+      "tags": [
+        "Indian Navy",
+        "shipping",
+        "Gulf",
+        "seafarers"
+      ]
+    },
+    {
+      "id": "news-2026-12-06-10",
+      "type": "news",
+      "category": "environment",
+      "headline": "Delhi AQI hits 478, classified hazardous on AQI.in scale",
+      "body": "Delhi recorded an AQI of 478 early on December 5, classified as hazardous on AQI.in's US scale, where readings above 300 are hazardous. PM2.5 stood at 309 micrograms per cubic metre and PM10 at 433. Delhi had the highest AQI among Indian metros, far above Kolkata's 283 and Mumbai's 168. Kanpur topped the global ranking at 704.",
+      "why_it_matters": "High PM2.5 levels are a direct health risk for Delhi residents, and the AQI is the daily measure used to decide outdoor activity, school closures and pollution advisories.",
+      "key_fact": "AQI above 300 is hazardous on AQI.in's US scale",
+      "source_url": "https://www.livemint.com/news/india/delhi-aqi-today-air-quality-turns-hazardous-at-478-india-s-capital-among-the-most-polluted-cities-in-the-world-11796438631803.html",
+      "date": "2026-12-06",
+      "quiz": {
+        "q": "On AQI.in's US scale, readings above what level fall in the hazardous category?",
+        "options": [
+          "100",
+          "200",
+          "300",
+          "500"
+        ],
+        "answer": 2,
+        "explain": "The article states readings from 201 to 300 are severe, and above 300 are hazardous."
+      },
+      "tags": [
+        "Delhi",
+        "air pollution",
+        "AQI",
+        "PM2.5"
+      ]
+    },
+    {
+      "id": "news-2026-12-06-11",
+      "type": "news",
+      "category": "environment",
+      "headline": "Delhi records 'very poor' air quality at 330 AQI",
+      "body": "Delhi's air quality was in the 'very poor' category on Sunday morning with an AQI of 330 at 9:00 a.m., per the Sameer app. Of 54 monitoring stations, 45 recorded 'very poor' air and three were 'severe'. Delhi Technological University recorded the highest AQI at 428. The minimum temperature was 13 degrees Celsius, 3.5 notches above the season's average.",
+      "why_it_matters": "The CPCB's AQI categories are the standard reference Indians use to interpret pollution levels and the health precautions they imply.",
+      "key_fact": "CPCB: AQI 301-400 is 'very poor', 401-500 is 'severe'",
+      "source_url": "https://www.thehindu.com/news/cities/Delhi/delhi-records-very-poor-air-quality-with-330-aqi/article71783104.ece",
+      "date": "2026-12-06",
+      "quiz": {
+        "q": "According to the CPCB, an AQI between 301 and 400 is classified as what?",
+        "options": [
+          "Poor",
+          "Very poor",
+          "Severe",
+          "Moderate"
+        ],
+        "answer": 1,
+        "explain": "The article's CPCB scale places 301-400 in the 'very poor' category and 401-500 in 'severe'."
+      },
+      "tags": [
+        "Delhi",
+        "AQI",
+        "CPCB",
+        "air quality"
+      ]
+    },
+    {
+      "id": "news-2026-12-06-12",
+      "type": "news",
+      "category": "international",
+      "headline": "China fires water cannon at Philippine vessel in South China Sea",
+      "body": "China's coast guard said it fired water cannon at a Philippine vessel that approached the Chinese research ship Tan Suo Er Hao in the disputed South China Sea. Manila condemned the move as dangerous and coercive, saying the Chinese research ship operated illegally in its maritime zone for nine days. No crew were hurt, and the US ambassador also condemned China's actions.",
+      "why_it_matters": "The South China Sea is a vital trade waterway, and recurring China-Philippines clashes raise tensions affecting shipping and regional security.",
+      "key_fact": "Chinese research ship Tan Suo Er Hao",
+      "source_url": "https://www.thehindu.com/news/international/china-fires-water-cannon-at-philippine-vessel-in-south-china-sea/article71783055.ece",
+      "date": "2026-12-06",
+      "quiz": {
+        "q": "Which Chinese research ship did the Philippine vessel approach, according to China's coast guard?",
+        "options": [
+          "Teresa Magbanua",
+          "Tan Suo Er Hao",
+          "Shiyan-33",
+          "Vantor"
+        ],
+        "answer": 1,
+        "explain": "China's coast guard said the Philippine vessel approached the research ship Tan Suo Er Hao."
+      },
+      "tags": [
+        "South China Sea",
+        "China",
+        "Philippines",
+        "maritime dispute"
+      ]
+    },
+    {
+      "id": "news-2026-12-06-13",
+      "type": "news",
+      "category": "science",
+      "headline": "China used space-based weapon to intercept a missile: US admiral",
+      "body": "China used a space-based weapon to intercept a missile launched from the surface in an October test, according to US Pacific Command head Adm. Samuel J. Paparo Jr. The test reportedly involved the Shiyan-33 satellite firing a space-based interceptor in low-Earth orbit. US officials warned the capability could also threaten satellites and urged faster investment in protecting space assets.",
+      "why_it_matters": "Space-based interceptors could threaten satellites that underpin communications, navigation and intelligence, shaping the global military balance.",
+      "key_fact": "Shiyan-33 satellite fired the space-based interceptor",
+      "source_url": "https://www.livemint.com/news/world/chinas-new-space-weapon-can-intercept-missiles-how-does-it-work-and-why-is-the-us-concerned-11796524019632.html",
+      "date": "2026-12-06",
+      "quiz": {
+        "q": "Which Chinese satellite reportedly fired the space-based interceptor in the test?",
+        "options": [
+          "Tan Suo Er Hao",
+          "Shiyan-33",
+          "Teresa Magbanua",
+          "Vantor"
+        ],
+        "answer": 1,
+        "explain": "The article says the test reportedly involved the Shiyan-33 satellite firing the interceptor."
+      },
+      "tags": [
+        "China",
+        "space weapons",
+        "US",
+        "missile defence"
+      ]
+    },
+    {
+      "id": "news-2026-12-06-14",
+      "type": "news",
+      "category": "science",
+      "headline": "NSA urges faster shift to post-quantum cryptography",
+      "body": "On December 2, the US National Security Agency asked owners, operators and vendors of national security systems to immediately accelerate their move to post-quantum cryptography, meaning encryption designed to resist future quantum computers. The advisory followed academic papers by Anthropic questioning the math securing quantum cryptography. Quantum computers use superposition rather than binary logic, making problems like factoring large numbers tractable.",
+      "why_it_matters": "Encryption protects banking, communications and government data, so a future quantum computer able to break it would affect digital security for everyone.",
+      "key_fact": "Post-quantum cryptography resists future quantum computers",
+      "source_url": "https://www.thehindu.com/sci-tech/why-has-the-us-national-security-agency-advised-adoption-of-post-quantum-cryptography/article71780061.ece",
+      "date": "2026-12-06",
+      "quiz": {
+        "q": "What is post-quantum cryptography designed to do?",
+        "options": [
+          "Speed up quantum computers",
+          "Resist future quantum computers",
+          "Replace AI models",
+          "Store satellite imagery"
+        ],
+        "answer": 1,
+        "explain": "The article defines it as encryption designed to resist future quantum computers."
+      },
+      "tags": [
+        "cybersecurity",
+        "quantum computing",
+        "NSA",
+        "encryption"
+      ]
+    },
+    {
+      "id": "news-2026-12-06-15",
+      "type": "news",
+      "category": "science",
+      "headline": "Google, Mozilla to drop P-256 encryption after NSA warning",
+      "body": "Google and Mozilla said they are moving away from digital certificates based on elliptic-curve cryptography, specifically a curve called P-256, after the US National Security Agency warned that unspecified AI-driven discoveries pose a significant threat to encryption. From March 15, Chrome will show a full-page warning to users visiting sites with P-256 certificates. Mozilla gave no timeline but said it is working with certificate authorities on alternatives.",
+      "why_it_matters": "Much of the internet's secure browsing relies on elliptic-curve cryptography, so a shift to post-quantum encryption could eventually affect how ordinary users' data is protected online.",
+      "key_fact": "P-256 elliptic-curve cryptography",
+      "source_url": "https://www.thehindu.com/sci-tech/technology/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning/article71779903.ece",
+      "date": "2026-12-06",
+      "quiz": {
+        "q": "Which cryptographic standard are Google and Mozilla moving away from?",
+        "options": [
+          "RSA-2048",
+          "P-256 elliptic-curve cryptography",
+          "AES-256",
+          "SHA-1 hashing"
+        ],
+        "answer": 1,
+        "explain": "Both browser makers cited certificates using the elliptic curve P-256 as the standard they are ditching."
+      },
+      "tags": [
+        "encryption",
+        "cybersecurity",
+        "Google",
+        "Mozilla"
+      ]
+    },
+    {
+      "id": "news-2026-12-06-16",
+      "type": "news",
+      "category": "economy",
+      "headline": "Bitcoin falls 10% below $50,000 on encryption and AI fears",
+      "body": "Bitcoin dropped another 10% on Friday to $48,234 in New York, after falling 12% the previous day, on fears that AI and quantum computing threaten the encryption underpinning cryptocurrencies. The token has plunged since a record high above $126,000 in October 2025. Sentiment was further hit by a Wall Street Journal report that OpenAI is missing its fourth-quarter sales targets, and by scrutiny of Nvidia's CEO.",
+      "why_it_matters": "Sharp crypto swings affect millions of retail investors, and the debate over quantum threats to encryption shapes how digital assets and secure payments may be protected in future.",
+      "key_fact": "Bitcoin fell to $48,234 on Friday",
+      "source_url": "https://www.thehindu.com/sci-tech/technology/bitcoin-slumps-10-to-fall-below-50000-as-tech-doubts-deepen/article71779912.ece",
+      "date": "2026-12-06",
+      "quiz": {
+        "q": "At what level did Bitcoin trade on Friday evening in New York, according to the article?",
+        "options": [
+          "$126,000",
+          "$90,000",
+          "$48,234",
+          "$75,000"
+        ],
+        "answer": 2,
+        "explain": "The article states Bitcoin hit $48,234 on Friday evening after a further 10% fall."
+      },
+      "tags": [
+        "Bitcoin",
+        "cryptocurrency",
+        "markets"
+      ]
+    },
+    {
+      "id": "news-2026-12-06-17",
+      "type": "news",
+      "category": "economy",
+      "headline": "Steel output and demand rise in April-November 2026",
+      "body": "The steel ministry reported gains across public sector steel firms for April-November 2026. SAIL's Rourkela plant recorded its best-ever CRNO silicon steel output at 55,545 tonnes, up 30.6%. NMDC produced 6.01 million tonnes of iron ore in November 2026, 20% higher year-on-year, with cumulative output at 38.33 MT. RINL's Nagarnar plant set a daily record of 10,177 tonnes of crude steel on 27 November. India remained a net importer of finished steel by volume in the period.",
+      "why_it_matters": "Steel is a core industrial input, so output and import trends signal the health of construction, manufacturing and infrastructure activity in the economy.",
+      "key_fact": "NMDC produced 6.01 MT iron ore in November 2026",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346027",
+      "date": "2026-12-06",
+      "quiz": {
+        "q": "How much iron ore did NMDC produce in November 2026?",
+        "options": [
+          "6.01 million tonnes",
+          "10,177 tonnes",
+          "38.33 million tonnes",
+          "55,545 tonnes"
+        ],
+        "answer": 0,
+        "explain": "The article states NMDC produced 6.01 million tonnes of iron ore in November 2026, 20% more than a year earlier."
+      },
+      "tags": [
+        "steel",
+        "NMDC",
+        "SAIL",
+        "manufacturing"
+      ]
+    },
+    {
+      "id": "news-2026-12-06-18",
+      "type": "news",
+      "category": "economy",
+      "headline": "CBIC overhauls customs warehousing rules from January 2027",
+      "body": "The Central Board of Indirect Taxes and Customs issued five notifications on 5 December replacing the 2016 rules for public, private and special customs warehouses. The Customs Warehouse Licensing Regulations, 2026 and related regulations take effect on 1 January 2027. They introduce a common electronic portal for applications, digital inventory records, one-time locks with unique identification numbers and electronic cargo tracking for inter-warehouse movements. Public warehouse applicants must submit a ₹2 crore solvency certificate; licences must be issued within 30 days.",
+      "why_it_matters": "Simpler, digitised warehousing rules can reduce clearance delays and costs for importers, which ultimately affects prices of imported goods for consumers.",
+      "key_fact": "New customs warehousing rules effective 1 January 2027",
+      "source_url": "https://www.livemint.com/news/india/centre-overhauls-customs-warehousing-rules-tightens-licensing-and-tracking-11796486165776.html",
+      "date": "2026-12-06",
+      "quiz": {
+        "q": "When do the new customs warehousing rules take effect?",
+        "options": [
+          "1 January 2027",
+          "5 December 2026",
+          "1 April 2027",
+          "15 July 2026"
+        ],
+        "answer": 0,
+        "explain": "The article says the overhauled rules will take effect on 1 January 2027."
+      },
+      "tags": [
+        "customs",
+        "CBIC",
+        "trade",
+        "warehousing"
+      ]
+    },
+    {
+      "id": "news-2026-12-06-19",
+      "type": "news",
+      "category": "economy",
+      "headline": "Sitharaman hopeful of early resolution of Scotch whisky duty row",
+      "body": "Finance minister Nirmala Sitharaman said she expects an early resolution of a dispute over bulk Scotch whisky imports under the India-UK free trade agreement, which took effect on 15 July. Customs officials have held containers of bulk Scotch, arguing the concessional duty applies only to bottled Scotch. Under the FTA, duty on eligible Scotch is to fall from 150% to 75%, then to 40% over 10 years. About 80% of UK Scotch shipped to India arrives in bulk for blending.",
+      "why_it_matters": "The duty dispute affects Scotch prices in India and tests how smoothly the India-UK FTA, a major trade deal, is implemented in practice.",
+      "key_fact": "Scotch duty to drop from 150% to 75% under India-UK FTA",
+      "source_url": "https://www.livemint.com/news/india/fm-sitharaman-expects-early-resolution-of-scotch-whisky-duty-dispute-with-the-uk-11796484073926.html",
+      "date": "2026-12-06",
+      "quiz": {
+        "q": "Under the India-UK FTA, the duty on eligible Scotch whisky is halved from 150% to what?",
+        "options": [
+          "40%",
+          "75%",
+          "100%",
+          "50%"
+        ],
+        "answer": 1,
+        "explain": "The article says the duty is halved from 150% to 75% before falling to 40% over 10 years."
+      },
+      "tags": [
+        "India-UK FTA",
+        "Scotch whisky",
+        "Sitharaman",
+        "trade"
+      ]
+    }
+  ]
+}
