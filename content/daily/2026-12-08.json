@@ -1,0 +1,564 @@
+{
+  "date": "2026-12-08",
+  "cards": [
+    {
+      "id": "news-2026-12-08-01",
+      "type": "news",
+      "category": "international",
+      "headline": "PM Modi to visit Czech Republic, Canada, US, Belgium in December 2026",
+      "body": "Prime Minister Narendra Modi will travel to the Czech Republic, Canada, the United States and Belgium from December 10 to 17, 2026. The trip includes the first-ever visit by an Indian PM to the Czech Republic, the first bilateral visit to Canada since 2015, the G20 summit in Miami and talks with EU leaders in Belgium.",
+      "why_it_matters": "The multi-nation tour signals India's push to deepen trade, defence and strategic ties with key Western partners and the European Union.",
+      "key_fact": "First Indian PM visit to Czech Republic; Canada trip after 2015",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346911",
+      "date": "2026-12-08",
+      "quiz": {
+        "q": "Which country will PM Modi visit for the first time as Indian Prime Minister in December 2026?",
+        "options": [
+          "Canada",
+          "Czech Republic",
+          "Belgium",
+          "United States"
+        ],
+        "answer": 1,
+        "explain": "The article states that this will be the first visit by any Indian Prime Minister to the Czech Republic."
+      },
+      "tags": [
+        "Modi",
+        "diplomacy",
+        "G20",
+        "foreign visit"
+      ]
+    },
+    {
+      "id": "news-2026-12-08-02",
+      "type": "news",
+      "category": "international",
+      "headline": "India and Canada to finalise CEPA trade deal during Modi-Carney talks",
+      "body": "India and Canada are set to announce the conclusion of negotiations on the Comprehensive Economic Partnership Agreement (CEPA) during PM Modi's visit to Ottawa on December 12, 2026. The deal aims to boost annual bilateral trade to USD 70 billion by 2030. Talks will also cover LNG, critical minerals and defence ties.",
+      "why_it_matters": "A trade pact with Canada could lower tariffs, expand market access for Indian exporters and mark a reset in ties after a diplomatic downturn.",
+      "key_fact": "CEPA aims for USD 70 billion bilateral trade by 2030",
+      "source_url": "https://www.thehindu.com/business/Economy/india-canada-set-to-finalise-ambitious-trade-deal-during-modi-carney-talks-this-week/article71786419.ece",
+      "date": "2026-12-08",
+      "quiz": {
+        "q": "What is the target for annual India-Canada bilateral trade by 2030 under the proposed CEPA?",
+        "options": [
+          "USD 50 billion",
+          "USD 70 billion",
+          "USD 100 billion",
+          "USD 20 billion"
+        ],
+        "answer": 1,
+        "explain": "The article states that the CEPA is expected to help take annual bilateral trade to USD 70 billion by 2030."
+      },
+      "tags": [
+        "India-Canada",
+        "CEPA",
+        "trade",
+        "Modi"
+      ]
+    },
+    {
+      "id": "news-2026-12-08-03",
+      "type": "news",
+      "category": "science",
+      "headline": "Centre activates national response after Nipah cases in Telangana",
+      "body": "Union Health Minister J.P. Nadda reviewed the Nipah virus situation in Telangana on December 7, 2026, after initial cases were confirmed on December 2. The Centre deployed a National Joint Outbreak Response Team (NJORT), stationed an ICMR mobile Biosafety Level-3 lab near Hyderabad and activated the Public Health Emergency Operations Centre.",
+      "why_it_matters": "Nipah is a high-fatality zoonotic virus, so rapid central-state coordination and testing capacity are crucial to contain outbreaks.",
+      "key_fact": "NJORT deployed; ICMR BSL-3 mobile lab near Hyderabad",
+      "source_url": "https://www.thehindu.com/news/national/telangana/centre-mobilises-national-response-as-nipah-cases-reported-in-telangana/article71787002.ece",
+      "date": "2026-12-08",
+      "quiz": {
+        "q": "Which central team was deployed to assist Telangana in investigating the Nipah outbreak?",
+        "options": [
+          "National Disaster Response Force",
+          "National Joint Outbreak Response Team",
+          "Rapid Action Force",
+          "National Health Mission Team"
+        ],
+        "answer": 1,
+        "explain": "The article states that a multidisciplinary National Joint Outbreak Response Team (NJORT) was deployed to assist the State."
+      },
+      "tags": [
+        "Nipah",
+        "Telangana",
+        "health",
+        "outbreak"
+      ]
+    },
+    {
+      "id": "news-2026-12-08-04",
+      "type": "news",
+      "category": "science",
+      "headline": "Two Nipah deaths confirmed in Telangana's Jagtial; 428 contacts monitored",
+      "body": "Telangana's Jagtial district has reported two confirmed Nipah deaths and two more fatalities awaiting test results. Health authorities have identified 428 contacts, set up isolation centres and advised people to avoid palm toddy, bat-bitten fruits and contact with sick animals. High-risk contacts will be monitored for 21 days.",
+      "why_it_matters": "Contact tracing and public advisories are the primary tools to stop person-to-person spread of Nipah, which has a high mortality rate.",
+      "key_fact": "428 contacts under watch; high-risk contacts monitored for 21 days",
+      "source_url": "https://www.thehindu.com/news/national/telangana/two-nipah-related-deaths-in-telanganas-jagtial-results-of-two-more-deceased-awaited-428-contacts-under-watch/article71790471.ece",
+      "date": "2026-12-08",
+      "quiz": {
+        "q": "For how many days will high-risk Nipah contacts be monitored in Jagtial?",
+        "options": [
+          "7 days",
+          "14 days",
+          "21 days",
+          "28 days"
+        ],
+        "answer": 2,
+        "explain": "The article states that high-risk contacts will be monitored for 21 days with health checks twice daily."
+      },
+      "tags": [
+        "Nipah",
+        "Jagtial",
+        "Telangana",
+        "public health"
+      ]
+    },
+    {
+      "id": "news-2026-12-08-05",
+      "type": "news",
+      "category": "polity",
+      "headline": "Supreme Court to hear CEC appointment challenge on January 19",
+      "body": "The Supreme Court heard a petition challenging the appointments of CEC Gyanesh Kumar and Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi. The Court has fixed January 19 for the next hearing. Petitioners argue that Section 7 of the 2023 appointment law, which includes a Union Cabinet Minister in the selection committee, tilts the balance toward the executive.",
+      "why_it_matters": "The case tests the independence of the Election Commission, which is central to free and fair elections in India.",
+      "key_fact": "Section 7 of CEC and Other ECs Appointment Act, 2023 challenged",
+      "source_url": "https://www.thehindu.com/news/national/sc-hearing-on-cec-appointment-live-updates-centre-eci-gyanesh-kumar-petition-december-8-2026/article71790436.ece",
+      "date": "2026-12-08",
+      "quiz": {
+        "q": "Which provision of the 2023 CEC appointment law is primarily challenged before the Supreme Court?",
+        "options": [
+          "Section 4",
+          "Section 7",
+          "Section 10",
+          "Section 12"
+        ],
+        "answer": 1,
+        "explain": "The petitioners contend that Section 7 of the Chief Election Commissioner and Other Election Commissioners Act, 2023, is the main bone of contention."
+      },
+      "tags": [
+        "Supreme Court",
+        "Election Commission",
+        "CEC appointment",
+        "judiciary"
+      ]
+    },
+    {
+      "id": "news-2026-12-08-06",
+      "type": "news",
+      "category": "economy",
+      "headline": "RBI flags systemic risk from shared tech and AI in banks",
+      "body": "Reserve Bank of India deputy governor Swaminathan J. warned that banks' growing reliance on common technology providers, shared digital infrastructure and similar AI models could create systemic risks. Speaking at a summit in Singapore, he said a single point of failure could disrupt many institutions across sectors and jurisdictions at once. He also raised concerns about agentic AI, which acts on customers' behalf, and about consent, authentication and accountability.",
+      "why_it_matters": "Most Indians bank digitally, so a failure at one shared technology vendor could affect many banks and customers at the same time.",
+      "key_fact": "Agentic AI: systems that initiate actions, not just advise",
+      "source_url": "https://www.livemint.com/news/rbi-systemic-risks-from-banks-dependence-on-tech-ai-deputy-governor-swaminathan-11796641167598.html",
+      "date": "2026-12-08",
+      "quiz": {
+        "q": "What did the RBI deputy governor identify as a new concern in banking technology?",
+        "options": [
+          "Agentic AI that can initiate actions on a customer's behalf",
+          "The use of paper cheques in rural branches",
+          "The decline of ATM networks",
+          "The rise of cooperative banks"
+        ],
+        "answer": 0,
+        "explain": "Swaminathan flagged questions over consent, authentication and accountability when AI systems act rather than merely advise."
+      },
+      "tags": [
+        "RBI",
+        "banking",
+        "AI",
+        "systemic risk"
+      ]
+    },
+    {
+      "id": "news-2026-12-08-07",
+      "type": "news",
+      "category": "economy",
+      "headline": "India eyes FTAs covering $85 trillion in global GDP",
+      "body": "Commerce and industry minister Piyush Goyal said India expects its free trade and preferential trade agreements to cover economies with a combined GDP of $85 trillion, nearly three-fourths of global output, within 18 months. Nine FTAs, finalised or near conclusion, already cover 38 countries with $60 trillion in GDP. He urged businesses to convert these pacts into commercial gains and said India targets $1 trillion in exports this financial year.",
+      "why_it_matters": "Trade agreements can lower tariffs on Indian goods abroad, potentially helping exporters, farmers and MSMEs sell more in foreign markets.",
+      "key_fact": "$85 trillion: expected combined GDP covered by India's trade pacts",
+      "source_url": "https://www.livemint.com/news/india-eyes-ftas-covering-85-trillion-global-gdp-next-18-months-piyush-goyal-11796660987321.html",
+      "date": "2026-12-08",
+      "quiz": {
+        "q": "What combined GDP coverage does India expect from its trade agreements in the next 18 months?",
+        "options": [
+          "$85 trillion",
+          "$15 trillion",
+          "$60 trillion",
+          "$863 billion"
+        ],
+        "answer": 0,
+        "explain": "Goyal said existing and upcoming pacts would together cover about $85 trillion, close to three-fourths of global output."
+      },
+      "tags": [
+        "trade",
+        "FTA",
+        "exports",
+        "Piyush Goyal"
+      ]
+    },
+    {
+      "id": "news-2026-12-08-08",
+      "type": "news",
+      "category": "economy",
+      "headline": "India-US trade deal likely in coming days, says Goyal",
+      "body": "Commerce and industry minister Piyush Goyal said the India-US trade deal is likely to be concluded in the coming days, with most key points finalised and details in the final stages. The broad framework was announced by Prime Minister Narendra Modi and President Donald Trump in February. Goyal said what matters is how US tariffs on Indian goods compare with those on competing countries, not the absolute rate.",
+      "why_it_matters": "The US is a major export destination for Indian goods, so tariff levels under the deal affect exporters' price competitiveness.",
+      "key_fact": "India-US trade deal framework announced in February by Modi and Trump",
+      "source_url": "https://www.thehindu.com/news/national/india-us-trade-deal-likely-to-be-concluded-in-coming-days-goyal/article71791003.ece",
+      "date": "2026-12-08",
+      "quiz": {
+        "q": "According to Goyal, what matters most in judging a trade deal?",
+        "options": [
+          "How tariffs compare with those on competing countries",
+          "The absolute tariff rate alone",
+          "The signing ceremony location",
+          "The number of press conferences"
+        ],
+        "answer": 0,
+        "explain": "Goyal said the absolute rate matters less than whether Indian goods face lower duties than competitors."
+      },
+      "tags": [
+        "India-US",
+        "trade deal",
+        "tariffs",
+        "exports"
+      ]
+    },
+    {
+      "id": "news-2026-12-08-09",
+      "type": "news",
+      "category": "economy",
+      "headline": "PM-SETU committee clears ₹1,769 crore for ITI upgrades",
+      "body": "The seventh National Steering Committee of PM-SETU, chaired by the skill development and entrepreneurship secretary, approved eight Strategic Investment Plans worth ₹1,769.18 crore for ITI clusters in Tamil Nadu, Maharashtra, Uttarakhand, West Bengal, Chhattisgarh and Jharkhand. Major private companies and public sector undertakings will partner with government ITIs to modernise infrastructure and design industry-aligned courses. Total approved investment under PM-SETU now exceeds ₹5,400 crore.",
+      "why_it_matters": "Better-equipped ITIs with industry-designed courses can improve vocational training quality and job prospects for young Indians.",
+      "key_fact": "PM-SETU: PM Skilling and Employability Transformation through Advanced ITIs",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346985",
+      "date": "2026-12-08",
+      "quiz": {
+        "q": "Which scheme's committee approved the ₹1,769 crore ITI modernisation plans?",
+        "options": [
+          "PM-SETU",
+          "Skill India Mission",
+          "PM Kaushal Vikas Yojana",
+          "Startup India"
+        ],
+        "answer": 0,
+        "explain": "The National Steering Committee of PM-SETU approved the eight Strategic Investment Plans for ITI clusters."
+      },
+      "tags": [
+        "skill development",
+        "ITI",
+        "PM-SETU",
+        "vocational training"
+      ]
+    },
+    {
+      "id": "news-2026-12-08-10",
+      "type": "news",
+      "category": "sports",
+      "headline": "Gukesh wins Game 11 to stay alive in world chess final",
+      "body": "D. Gukesh, trailing badly, won Game 11 of the World chess championship against Javokhir Sindarov after the Uzbek made a costly error in the endgame, according to The Hindu. With three games left, Sindarov leads 6-5 and needs 1.5 more points to become champion. Gukesh had earlier lost Games 5 and 6 to time trouble. A draw in Game 11 would have given Sindarov the title early.",
+      "why_it_matters": "Gukesh's win sets up a tight finish, keeping India's hopes alive in a championship that draws wide public interest in chess.",
+      "key_fact": "Sindarov leads Gukesh 6-5 with three games remaining",
+      "source_url": "https://www.thehindu.com/sport/gukesh-finds-the-winning-move/article71788870.ece",
+      "date": "2026-12-08",
+      "quiz": {
+        "q": "What is the score after Game 11 of the world chess championship?",
+        "options": [
+          "Sindarov leads 6-5",
+          "Gukesh leads 6-5",
+          "The match is tied 5.5-5.5",
+          "Sindarov leads 7-4"
+        ],
+        "answer": 0,
+        "explain": "Gukesh won Game 11, but Sindarov still leads 6-5 with three games to play."
+      },
+      "tags": [
+        "chess",
+        "Gukesh",
+        "world championship",
+        "Sindarov"
+      ]
+    },
+    {
+      "id": "news-2026-12-08-11",
+      "type": "news",
+      "category": "science",
+      "headline": "China's Tianwen-2 collects asteroid samples, a third for any nation",
+      "body": "On December 5, 2026, China's Tianwen-2 spacecraft descended on asteroid 2016HO3, also called Kamoʻoalewa, collected material and lifted off. China is now only the third country, after the U.S. and Japan, to acquire samples from an asteroid. The mission will be complete only when the samples return to Earth, but scientists are excited because Kamoʻoalewa may be a fragment of the moon.",
+      "why_it_matters": "Asteroid samples help scientists study the early solar system and the moon's history, and the feat shows China's growing deep-space capability.",
+      "key_fact": "Third country after U.S. and Japan to collect asteroid samples",
+      "source_url": "https://www.thehindu.com/sci-tech/science/china-third-nation-tianwen-2-collect-dust-asteroid-space-exploration/article71786328.ece",
+      "date": "2026-12-08",
+      "quiz": {
+        "q": "Which country became the third to collect samples from an asteroid?",
+        "options": [
+          "China",
+          "India",
+          "Russia",
+          "France"
+        ],
+        "answer": 0,
+        "explain": "China's Tianwen-2 collected samples from asteroid Kamoʻoalewa, after the U.S. and Japan."
+      },
+      "tags": [
+        "space",
+        "China",
+        "asteroid",
+        "Tianwen-2"
+      ]
+    },
+    {
+      "id": "news-2026-12-08-12",
+      "type": "news",
+      "category": "science",
+      "headline": "NASA's Roman Space Telescope releases first images of the universe",
+      "body": "NASA released the first pictures from its Roman Space Telescope on December 7, 2026. Launched in August, the $4.3 billion observatory is still being fine-tuned before science operations begin next month. The seven images, presented at the American Geophysical Union meeting in San Francisco, include star-forming nebulas and the Large Magellanic Cloud. Scientists said the results moved them to tears.",
+      "why_it_matters": "Roman's wide, fast surveys will complement the Hubble and Webb telescopes, helping astronomers study countless galaxies and planets beyond our solar system.",
+      "key_fact": "$4.3 billion Roman Space Telescope launched in August 2026",
+      "source_url": "https://www.thehindu.com/sci-tech/science/first-pictures-from-nasas-roman-space-telescope-reveal-the-vast-beauty-of-the-universe/article71789048.ece",
+      "date": "2026-12-08",
+      "quiz": {
+        "q": "What is the cost of NASA's Roman Space Telescope?",
+        "options": [
+          "$4.3 billion",
+          "$1.2 billion",
+          "$8.5 billion",
+          "$430 million"
+        ],
+        "answer": 0,
+        "explain": "The article states the observatory is a $4.3 billion mission."
+      },
+      "tags": [
+        "NASA",
+        "space",
+        "Roman telescope"
+      ]
+    },
+    {
+      "id": "news-2026-12-08-13",
+      "type": "news",
+      "category": "science",
+      "headline": "India and Russia discuss fourth-generation fast-neutron nuclear reactors",
+      "body": "India and Russia are exploring fourth-generation nuclear reactors, with Rosatom chief Aleksey Likhachev saying India's Atomic Energy Commission proposed extending cooperation to advanced fast-neutron reactors. India aims to raise installed nuclear capacity more than elevenfold to 100 GW by 2047. Fast-neutron reactors extract more energy from fuel and can enable fuel recycling, supporting India's three-stage programme and its thorium reserves.",
+      "why_it_matters": "Nuclear expansion can help India meet rising electricity demand while reducing dependence on fossil fuels.",
+      "key_fact": "India targets 100 GW nuclear capacity by 2047",
+      "source_url": "https://www.livemint.com/news/world/can-fast-neutron-tech-help-meet-india-s-100-gw-target-by-2047-as-india-russia-in-talks-for-next-gen-nuclear-reactors-11796665360626.html",
+      "date": "2026-12-08",
+      "quiz": {
+        "q": "What nuclear power capacity has India set as its target for 2047?",
+        "options": [
+          "100 GW",
+          "50 GW",
+          "20 GW",
+          "200 GW"
+        ],
+        "answer": 0,
+        "explain": "The article says India aims to increase installed nuclear capacity more than elevenfold to 100 GW by 2047."
+      },
+      "tags": [
+        "nuclear",
+        "India-Russia",
+        "energy",
+        "Rosatom"
+      ]
+    },
+    {
+      "id": "news-2026-12-08-14",
+      "type": "news",
+      "category": "international",
+      "headline": "India and Canada hold first meeting of new ministerial energy dialogue",
+      "body": "Petroleum Minister Hardeep Singh Puri and Canada's Energy and Natural Resources Minister Timothy Hodgson co-chaired the first meeting of a new round of India-Canada ministerial energy talks, held virtually. The new round began during India Energy Week 2026 in Goa. Ministers discussed increasing trade in crude oil, LNG, LPG and refined products, and Puri invited Canadian firms to join India's Samudra Manthan offshore exploration plan.",
+      "why_it_matters": "Closer energy ties with resource-rich Canada can help India secure oil and gas supplies amid volatile global hydrocarbon markets.",
+      "key_fact": "India-Canada ministerial energy dialogue's new round began at India Energy Week 2026",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346768",
+      "date": "2026-12-08",
+      "quiz": {
+        "q": "Where did the new round of the India-Canada ministerial energy dialogue begin?",
+        "options": [
+          "India Energy Week 2026 in Goa",
+          "G20 summit in New Delhi",
+          "Kudankulam in Tamil Nadu",
+          "World Energy Congress in Canada"
+        ],
+        "answer": 0,
+        "explain": "The article says the new round began during India Energy Week 2026 held in Goa."
+      },
+      "tags": [
+        "India-Canada",
+        "energy",
+        "petroleum",
+        "Puri"
+      ]
+    },
+    {
+      "id": "news-2026-12-08-15",
+      "type": "news",
+      "category": "international",
+      "headline": "Tanker with 23 Indian crew hit by projectile off UAE; all safe",
+      "body": "Hong Kong-flagged oil/chemical tanker MT ALEXANDRA, carrying 23 Indian seafarers, was targeted in an unknown projectile attack while anchored off Khor Fakkan in the UAE on December 6, 2026. Shipping Minister Sarbananda Sonowal said all 23 Indians and the entire crew are safe with no injuries. The government is monitoring the situation and is in contact with the ship management company and authorities.",
+      "why_it_matters": "Many Indians work on merchant ships in West Asian waters, so attacks on vessels there directly affect Indian seafarers' safety.",
+      "key_fact": "23 Indian seafarers on tanker MT ALEXANDRA",
+      "source_url": "https://www.thehindu.com/news/national/tanker-carrying-23-indians-hit-by-projectile-off-khor-fakkan-crew-safe-says-sarbananda-sonowal/article71788736.ece",
+      "date": "2026-12-08",
+      "quiz": {
+        "q": "How many Indian seafarers were on the tanker MT ALEXANDRA?",
+        "options": [
+          "23",
+          "12",
+          "35",
+          "50"
+        ],
+        "answer": 0,
+        "explain": "The article says the tanker was carrying 23 Indian seafarers, all of whom were safe."
+      },
+      "tags": [
+        "shipping",
+        "UAE",
+        "seafarers",
+        "security"
+      ]
+    },
+    {
+      "id": "news-2026-12-08-16",
+      "type": "news",
+      "category": "international",
+      "headline": "Iran says four tankers hit mines, caught fire in Strait of Hormuz",
+      "body": "Iran's army and the Islamic Revolutionary Guard Corps said on December 7, 2026 that four oil tankers struck naval mines and caught fire in the Strait of Hormuz. Tehran said three tankers hit mines near Ghanem Island and in the eastern strait, while a 'violating' tanker in a restricted area also caught fire. The U.S. has imposed a naval blockade on Iranian ports and helped tankers transit the strait.",
+      "why_it_matters": "The Strait of Hormuz normally carries about one-fifth of global oil supplies, so disruption there can affect fuel prices and energy security worldwide, including in India.",
+      "key_fact": "Strait of Hormuz carries about one-fifth of global oil supplies",
+      "source_url": "https://www.thehindu.com/news/international/iran-says-four-tankers-on-fire-after-hitting-mines-in-hormuz/article71789827.ece",
+      "date": "2026-12-08",
+      "quiz": {
+        "q": "Roughly what share of global oil supplies passes through the Strait of Hormuz under normal circumstances?",
+        "options": [
+          "About one-tenth",
+          "About one-fifth",
+          "About one-third",
+          "About half"
+        ],
+        "answer": 1,
+        "explain": "The article states the strait normally carries about one-fifth of global oil supplies."
+      },
+      "tags": [
+        "Iran",
+        "Strait of Hormuz",
+        "oil",
+        "West Asia"
+      ]
+    },
+    {
+      "id": "news-2026-12-08-17",
+      "type": "news",
+      "category": "international",
+      "headline": "Taiwan reviews tighter chip export controls amid U.S. scrutiny of China shipments",
+      "body": "Taiwan's Ministry of Economic Affairs said on December 6, 2026 it is reviewing expansion of export controls on advanced semiconductors and high-tech products. This follows U.S. efforts to stop AI chips and servers reaching China via third countries. Taiwan is cooperating with U.S. authorities on suspected illegal transshipments and has held 18 industry outreach sessions this year on export compliance.",
+      "why_it_matters": "Taiwan is a major hub for advanced chip manufacturing, so tighter controls can influence global electronics supply chains and prices.",
+      "key_fact": "Taiwan reviewing export controls on advanced semiconductors",
+      "source_url": "https://www.thehindu.com/news/international/taiwan-mulls-tighter-chip-export-controls-amid-us-efforts-to-curb-shipments-to-china/article71786466.ece",
+      "date": "2026-12-08",
+      "quiz": {
+        "q": "Which body in Taiwan is reviewing the expansion of chip export controls?",
+        "options": [
+          "Ministry of Economic Affairs",
+          "Bureau of Industry and Security",
+          "Central News Agency",
+          "Taiwan News"
+        ],
+        "answer": 0,
+        "explain": "The article says Taiwan's Ministry of Economic Affairs is reviewing the expansion of export controls."
+      },
+      "tags": [
+        "Taiwan",
+        "semiconductors",
+        "export controls",
+        "China"
+      ]
+    },
+    {
+      "id": "news-2026-12-08-18",
+      "type": "news",
+      "category": "international",
+      "headline": "Mirwaiz backs dialogue to address demands of PoK protesters",
+      "body": "Kashmir chief cleric Mirwaiz Umar Farooq on December 7, 2026 welcomed the Jammu Kashmir Joint Awami Action Committee's move to end its sit-in protest in Pakistan Occupied Kashmir. He called for talks between the civil society body and the Pakistani government, hoping commitments made by authorities would be fulfilled. PoK has seen street protests since June over various demands; deaths were reported in Rawalakot and Poonch.",
+      "why_it_matters": "The statement reflects cross-LoC civil society engagement on rights demands, relevant to India-Pakistan and Kashmir discourse.",
+      "key_fact": "JKAAC is a civil society body in PoK",
+      "source_url": "https://www.thehindu.com/news/national/jammu-and-kashmir/adopt-path-of-dialogue-address-legitimate-demands-mirwaiz-on-pok-protests/article71788418.ece",
+      "date": "2026-12-08",
+      "quiz": {
+        "q": "Which organisation's decision to end its sit-in protest did Mirwaiz Umar Farooq welcome?",
+        "options": [
+          "Jammu Kashmir Joint Awami Action Committee",
+          "Islamic Revolutionary Guard Corps",
+          "UN Human Rights Council",
+          "Awami National Conference"
+        ],
+        "answer": 0,
+        "explain": "The Mirwaiz welcomed the JKAAC's move to end its peaceful sit-in protest."
+      },
+      "tags": [
+        "Kashmir",
+        "PoK",
+        "Mirwaiz",
+        "protests"
+      ]
+    },
+    {
+      "id": "news-2026-12-08-19",
+      "type": "news",
+      "category": "international",
+      "headline": "UN Human Rights Council adopts call for Myanmar to obey ICJ genocide ruling",
+      "body": "The UN Human Rights Council on December 7, 2026 called on Myanmar's leaders to comply with the International Court of Justice ruling that found genocide against the Rohingya. The consensus at a special session in Geneva drew wide support, though China broke with it. Myanmar was not represented. UN rights chief Volker Türk said the military has continued attacks since the verdict.",
+      "why_it_matters": "It shows international pressure through UN bodies to enforce a World Court genocide judgment and protect the Rohingya minority.",
+      "key_fact": "ICJ found Myanmar guilty of genocide against Rohingya",
+      "source_url": "https://www.thehindu.com/news/international/unhrc-adopts-call-for-myanmar-to-comply-with-icj-genocide-ruling/article71789829.ece",
+      "date": "2026-12-08",
+      "quiz": {
+        "q": "Which court's ruling found Myanmar guilty of genocide against the Rohingya?",
+        "options": [
+          "International Criminal Court",
+          "International Court of Justice",
+          "UN Human Rights Council",
+          "Permanent Court of Arbitration"
+        ],
+        "answer": 1,
+        "explain": "The article refers to the International Court of Justice finding of genocide against the Rohingya."
+      },
+      "tags": [
+        "Myanmar",
+        "Rohingya",
+        "UNHRC",
+        "ICJ"
+      ]
+    },
+    {
+      "id": "news-2026-12-08-20",
+      "type": "news",
+      "category": "economy",
+      "headline": "RBI draft rules allow banks to raise funds via general-purpose bonds",
+      "body": "The Reserve Bank of India on December 4, 2026 released draft rules allowing banks to raise funds through general-purpose bonds, rupee-denominated debt instruments. The move follows a widening gap between credit and deposit growth that pushed banks to seek additional funding channels. The RBI has invited feedback, with the rules proposed to take effect from April 1, 2027.",
+      "why_it_matters": "New funding routes for banks can support credit growth, which affects loan availability and interest rates for borrowers.",
+      "key_fact": "General-purpose bond rules proposed from April 1, 2027",
+      "source_url": "https://www.thehindu.com/business/Economy/what-are-general-purpose-bonds-the-rbis-proposed-funding-route-for-banks-explained/article71790463.ece",
+      "date": "2026-12-08",
+      "quiz": {
+        "q": "From which date are the RBI's proposed general-purpose bond rules set to take effect?",
+        "options": [
+          "April 1, 2026",
+          "December 4, 2026",
+          "April 1, 2027",
+          "January 1, 2027"
+        ],
+        "answer": 2,
+        "explain": "The RBI's draft rules are proposed to take effect from April 1, 2027."
+      },
+      "tags": [
+        "RBI",
+        "banking",
+        "bonds",
+        "credit growth"
+      ]
+    }
+  ]
+}
