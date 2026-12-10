@@ -1,0 +1,559 @@
+{
+  "date": "2026-12-10",
+  "cards": [
+    {
+      "id": "news-2026-12-10-01",
+      "type": "news",
+      "category": "polity",
+      "headline": "West Bengal Assembly passes resolution renaming state Paschimbanga",
+      "body": "The West Bengal Legislative Assembly passed a unanimous resolution to rename the state 'Paschimbanga' in English, Bengali and Hindi. Tabled by Parliamentary Affairs Minister Shankar Ghosh, it was supported by opposition parties. Chief Minister Suvendu Adhikari said the Union government's approval is expected, citing a 'double-engine government'. The resolution recalled the 1947 partition of Bengal into Paschimbanga and Purbabanga.",
+      "why_it_matters": "Renaming a state requires Parliament's approval, so this resolution is only the first step in a long constitutional process that affects how the state is officially identified nationwide.",
+      "key_fact": "Resolution passed under Rule 169 of West Bengal Assembly Rules",
+      "source_url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-assembly-passes-resolution-to-rename-state-as-paschimbanga/article71799318.ece",
+      "date": "2026-12-10",
+      "quiz": {
+        "q": "Under which rule was the West Bengal renaming resolution tabled?",
+        "options": [
+          "Rule 169",
+          "Article 368",
+          "Rule 132",
+          "Rule 356"
+        ],
+        "answer": 0,
+        "explain": "The resolution was tabled under Rule 169 of the Rules of Procedure and Conduct of Business in the West Bengal Assembly."
+      },
+      "tags": [
+        "West Bengal",
+        "state rename",
+        "Paschimbanga",
+        "Assembly"
+      ]
+    },
+    {
+      "id": "news-2026-12-10-02",
+      "type": "news",
+      "category": "polity",
+      "headline": "Kerala Assembly first to reject ratification of Constitution 132nd Amendment Bill",
+      "body": "The Kerala Assembly became the first state legislature to reject the statutory resolution ratifying the Constitution (132nd Amendment) Bill, 2026, on delimitation and women's reservation. UDF and LDF members united against it; three BJP legislators supported it. The Bill needs ratification by at least half of the state legislatures — 14 of 28 — under Article 368 before presidential assent. Chief Minister V.D. Satheesan said delimitation could weaken southern states' voice.",
+      "why_it_matters": "Constitutional amendments affecting federal representation need broad state ratification, so Kerala's rejection signals southern states' concerns about delimitation and their political weight.",
+      "key_fact": "132nd Amendment needs ratification by 14 of 28 states",
+      "source_url": "https://www.thehindu.com/news/national/kerala/udf-ldf-join-hands-to-reject-ratification-of-delimitation-bill-in-kerala-assembly/article71800143.ece",
+      "date": "2026-12-10",
+      "quiz": {
+        "q": "How many state legislatures must ratify the Constitution (132nd Amendment) Bill?",
+        "options": [
+          "14 of 28",
+          "7 of 28",
+          "20 of 28",
+          "All 28"
+        ],
+        "answer": 0,
+        "explain": "The Bill requires ratification by at least half of the state legislatures, i.e., 14 out of 28."
+      },
+      "tags": [
+        "Kerala",
+        "Constitution amendment",
+        "delimitation",
+        "women's reservation"
+      ]
+    },
+    {
+      "id": "news-2026-12-10-03",
+      "type": "news",
+      "category": "polity",
+      "headline": "Karnataka Assembly says Mahajan Commission report final on Belagavi",
+      "body": "The Karnataka Legislative Assembly adopted a unanimous resolution declaring the Mahajan Commission's recommendation final on Belagavi's status, vowing to protect state integrity. It noted Belagavi merged with the then Mysore State in 1956. The commission, headed by retired Chief Justice M.C. Mahajan, was appointed in 1966 and reported on August 25, 1967 that Belagavi should remain with Karnataka. Maharashtra rejected the report it had sought.",
+      "why_it_matters": "The Belagavi border dispute is a long-running inter-state issue; the Mahajan Commission report is the key reference point in Karnataka's claim.",
+      "key_fact": "Mahajan Commission reported on August 25, 1967",
+      "source_url": "https://www.thehindu.com/news/national/karnataka/karnataka-assembly-adopts-resolution-stating-that-recommendation-of-mahajan-commission-is-final-on-deciding-status-of-belagavi/article71799865.ece",
+      "date": "2026-12-10",
+      "quiz": {
+        "q": "Who headed the commission on the Belagavi border dispute?",
+        "options": [
+          "Mehar Chand Mahajan",
+          "Shivaraj Tangadagi",
+          "N. Cheluvarayaswamy",
+          "Achal Sachdev"
+        ],
+        "answer": 0,
+        "explain": "The commission was headed by retired Chief Justice of India Mehar Chand Mahajan."
+      },
+      "tags": [
+        "Karnataka",
+        "Belagavi",
+        "Mahajan Commission",
+        "border dispute"
+      ]
+    },
+    {
+      "id": "news-2026-12-10-04",
+      "type": "news",
+      "category": "polity",
+      "headline": "Allahabad HC quashes journalist's NSA detention, reprimands DM",
+      "body": "The Allahabad High Court quashed journalist Satyam Verma's preventive detention under the National Security Act over the April 2026 Noida workers' protest. A Bench of Justices Atul Sreedharan and Achal Sachdev found that Gautam Buddh Nagar DM Medha Roopam's personal bias influenced the order and directed the UP government to withdraw her power to order NSA detentions. The Court said Verma was held 'only for his ideology' and called him a 'prisoner of conscience'.",
+      "why_it_matters": "The ruling reinforces that preventive detention under the NSA must rest on evidence, not on an official's personal views, which matters for press freedom and civil liberties.",
+      "key_fact": "NSA detention quashed by Allahabad High Court",
+      "source_url": "https://www.thehindu.com/news/national/uttar-pradesh/allahabad-hc-quashes-nsa-detention-of-journalist-satyam-verma-directs-state-to-withdraw-gb-nagar-dm-medha-roopams-nsa-detention-powers/article71799758.ece",
+      "date": "2026-12-10",
+      "quiz": {
+        "q": "Which law was used to detain journalist Satyam Verma?",
+        "options": [
+          "National Security Act",
+          "Unlawful Activities (Prevention) Act",
+          "Prevention of Terrorism Act",
+          "Maintenance of Internal Security Act"
+        ],
+        "answer": 0,
+        "explain": "Verma was detained under the National Security Act (NSA), which the High Court quashed."
+      },
+      "tags": [
+        "Allahabad High Court",
+        "NSA",
+        "press freedom",
+        "Uttar Pradesh"
+      ]
+    },
+    {
+      "id": "news-2026-12-10-05",
+      "type": "news",
+      "category": "polity",
+      "headline": "Supreme Court allows Uroos festival but bars flag-hoisting at disputed spot",
+      "body": "The Supreme Court permitted the Sikkandar Badhusha dargah to prepare for the Uroos and Santhana Koodu festivals on Thirupparankundram hill, Madurai. However, it barred hoisting a ceremonial flag near a tree claimed sacred by Hindu parties and close to the 'deepathoon' stone pillar, allowing the flag within the dargah as a temporary measure. The dargah said it would not hoist the flag at all.",
+      "why_it_matters": "The order balances competing religious claims at a site of syncretic tradition, illustrating how courts handle inter-faith disputes over shared worship spaces.",
+      "key_fact": "Sikkandar Badhusha dargah, Thirupparankundram hill, Madurai",
+      "source_url": "https://www.thehindu.com/news/national/tamil-nadu/supreme-court-allows-urs-bars-flag-hoisting/article71798859.ece",
+      "date": "2026-12-10",
+      "quiz": {
+        "q": "Where is the Sikkandar Badhusha dargah located?",
+        "options": [
+          "Thirupparankundram hill, Madurai",
+          "Noida",
+          "Belagavi",
+          "Kolkata"
+        ],
+        "answer": 0,
+        "explain": "The dargah is atop the Thirupparankundram hill in Madurai, Tamil Nadu."
+      },
+      "tags": [
+        "Supreme Court",
+        "Madurai",
+        "dargah",
+        "religious dispute"
+      ]
+    },
+    {
+      "id": "news-2026-12-10-06",
+      "type": "news",
+      "category": "economy",
+      "headline": "Cabinet approves Sagarmala 2.0 with ₹8,872.85 crore outlay",
+      "body": "The Union Cabinet approved the second phase of the Sagarmala scheme, covering FY 2026-27 to FY 2035-36, with an outlay of ₹8,872.85 crore. Sagarmala 2.0 focuses on port modernisation, connectivity, island development and coastal community welfare. It will fund up to 50% of project costs and aims to add about 160 MTPA of port capacity and 18 island development projects.",
+      "why_it_matters": "Sagarmala is the Centre's flagship port-led development programme, and lower logistics costs affect the price of goods traded through Indian ports.",
+      "key_fact": "Sagarmala 2.0: ₹8,872.85 crore outlay for 2026-27 to 2035-36",
+      "source_url": "https://www.thehindu.com/business/Industry/union-cabinet-sagarmala-programme-2-0-updates-on-december-9-2026/article71794219.ece",
+      "date": "2026-12-10",
+      "quiz": {
+        "q": "What is the approved outlay for the Sagarmala 2.0 scheme?",
+        "options": [
+          "₹8,872.85 crore",
+          "₹6.06 lakh crore",
+          "₹1.57 lakh crore",
+          "₹160 crore"
+        ],
+        "answer": 0,
+        "explain": "The Cabinet approved Sagarmala 2.0 at an outlay of ₹8,872.85 crore over ten years."
+      },
+      "tags": [
+        "Sagarmala",
+        "ports",
+        "cabinet",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "news-2026-12-10-07",
+      "type": "news",
+      "category": "economy",
+      "headline": "RBI to use durable liquidity tools as core surplus narrows",
+      "body": "After raising the repo rate by 50 basis points to 6% on December 4, the RBI is expected to focus on liquidity management to ensure policy transmission. Core liquidity, at ₹6 trillion on November 27, is projected to fall to around ₹2 trillion by March 2027. Governor Sanjay Malhotra said the RBI would use tools like OMO purchases and buy-sell swaps if needed.",
+      "why_it_matters": "Liquidity conditions influence the interest rates banks charge on loans, so the RBI's liquidity tools affect borrowing costs for households and businesses.",
+      "key_fact": "Repo rate raised 50 bps to 6% on December 4",
+      "source_url": "https://www.thehindu.com/business/Economy/rbi-eyes-durable-liquidity-tools-as-core-surplus-seen-narrowing-to-2-trillion/article71795758.ece",
+      "date": "2026-12-10",
+      "quiz": {
+        "q": "By how much did the MPC raise the repo rate on December 4?",
+        "options": [
+          "50 basis points",
+          "25 basis points",
+          "75 basis points",
+          "100 basis points"
+        ],
+        "answer": 0,
+        "explain": "The MPC raised the repo rate by 50 bps to 6%, its highest in three years."
+      },
+      "tags": [
+        "RBI",
+        "repo rate",
+        "liquidity",
+        "monetary policy"
+      ]
+    },
+    {
+      "id": "news-2026-12-10-08",
+      "type": "news",
+      "category": "economy",
+      "headline": "8th Pay Commission may add up to 0.6% of GDP to fiscal burden: Icra",
+      "body": "Rating agency Icra estimates the 8th Central Pay Commission could raise the Centre's fiscal burden by 0.4-0.6% of GDP in 2027-28, or ₹1.9-2.8 trillion, depending on salary and pension revisions. The report is expected in mid-2027, with recommendations likely effective retrospectively from January 2026, implying arrears of at least 18 months.",
+      "why_it_matters": "Pay Commission awards set the salaries and pensions of central government employees and also shape the government's fiscal deficit and debt targets.",
+      "key_fact": "8th CPC may cost ₹1.9-2.8 trillion, or 0.4-0.6% of GDP",
+      "source_url": "https://www.livemint.com/economy/8th-pay-commission-may-push-centre-s-fiscal-burden-up-by-upto-0-6-of-gdp-icra-11796904073261.html",
+      "date": "2026-12-10",
+      "quiz": {
+        "q": "What is the estimated additional fiscal burden from the 8th Pay Commission, according to Icra?",
+        "options": [
+          "₹1.9-2.8 trillion",
+          "₹8.35 trillion",
+          "₹5.4 trillion",
+          "₹3 trillion"
+        ],
+        "answer": 0,
+        "explain": "Icra estimated the extra burden at ₹1.9-2.8 trillion, or 0.4-0.6% of GDP, over a business-as-usual scenario."
+      },
+      "tags": [
+        "8th Pay Commission",
+        "fiscal deficit",
+        "Icra",
+        "pensions"
+      ]
+    },
+    {
+      "id": "news-2026-12-10-09",
+      "type": "news",
+      "category": "economy",
+      "headline": "CBDT withdraws 2009 notification on India-Montenegro tax treaty",
+      "body": "The finance ministry withdrew its January 2009 notification giving effect to the double taxation avoidance agreement with Montenegro. The CBDT order of 8 December protects actions already taken under the earlier notification. India had signed the convention with the state union of Serbia and Montenegro in February 2006. One reason cited was Montenegro's failure to share tax information with Indian authorities.",
+      "why_it_matters": "Tax treaties determine whether income is taxed twice and enable information sharing, which matters for Indians with cross-border income or investments.",
+      "key_fact": "CBDT rescinded the January 2009 DTAA notification with Montenegro",
+      "source_url": "https://www.livemint.com/economy/india-montenegro-dtaa-cbdt-withdraws-tax-treaty-notification-11796814169708.html",
+      "date": "2026-12-10",
+      "quiz": {
+        "q": "Which body issued the notification withdrawing the India-Montenegro tax treaty notification?",
+        "options": [
+          "Central Board of Direct Taxes",
+          "Reserve Bank of India",
+          "Ministry of External Affairs",
+          "Income Tax Appellate Tribunal"
+        ],
+        "answer": 0,
+        "explain": "The CBDT issued the 8 December notification rescinding the 2009 notification."
+      },
+      "tags": [
+        "CBDT",
+        "DTAA",
+        "tax",
+        "Montenegro"
+      ]
+    },
+    {
+      "id": "news-2026-12-10-10",
+      "type": "news",
+      "category": "international",
+      "headline": "India-US trade deal close but no G20 announcement: Rubio",
+      "body": "US Secretary of State Marco Rubio said India and the US are close to a trade agreement but are not scheduled to announce it at the G20 Leaders' Summit in Miami on 14-15 December. He said a few more weeks of engagement could bridge remaining gaps. India faces additional US tariffs of up to 25%, which could fall to 17% if a deal is concluded.",
+      "why_it_matters": "A trade deal could lower US tariffs on Indian exports, affecting prices and jobs in sectors that sell to the American market.",
+      "key_fact": "India faces US tariffs of up to 25%, possibly 17% with a deal",
+      "source_url": "https://www.livemint.com/news/india/indiaus-trade-deal-very-close-but-no-g20-announcement-scheduled-rubio-11796882838907.html",
+      "date": "2026-12-10",
+      "quiz": {
+        "q": "Where is the 21st G20 Leaders' Summit being held on 14-15 December?",
+        "options": [
+          "Miami",
+          "Washington",
+          "New Delhi",
+          "Ottawa"
+        ],
+        "answer": 0,
+        "explain": "The summit is scheduled in Miami, where Prime Minister Modi is due to attend at President Trump's invitation."
+      },
+      "tags": [
+        "India-US",
+        "trade deal",
+        "G20",
+        "tariffs"
+      ]
+    },
+    {
+      "id": "news-2026-12-10-11",
+      "type": "news",
+      "category": "international",
+      "headline": "India seeks $100 bn Canadian investment in trade pact",
+      "body": "India is asking Canada for a long-term investment of over $100 billion in exchange for greater access to its agriculture market under a proposed Comprehensive Economic Partnership Agreement (CEPA). The deal, targeted for conclusion during PM Modi's Canada visit, aims to raise bilateral trade to $50 billion by 2030 from about $9 billion in 2024-25. India may offer duty-free quotas for Canadian pulses like lentils.",
+      "why_it_matters": "Trade deals linking market access to investment commitments can bring long-term capital and infrastructure, affecting jobs and farmer interests.",
+      "key_fact": "India seeks over $100 billion investment commitment from Canada",
+      "source_url": "https://www.livemint.com/news/world/indiacanada-trade-deal-decoded-why-delhi-seeks-100-bn-investment-commitments-in-exchange-for-greater-market-access-11796836469836.html",
+      "date": "2026-12-10",
+      "quiz": {
+        "q": "What investment commitment is India seeking from Canada under the proposed trade deal?",
+        "options": [
+          "Over $100 billion",
+          "Over $50 billion",
+          "$9 billion",
+          "$10 billion"
+        ],
+        "answer": 0,
+        "explain": "India wants Canada to commit more than $100 billion, similar to the EFTA agreement, in exchange for greater market access."
+      },
+      "tags": [
+        "India-Canada",
+        "trade",
+        "investment",
+        "CEPA"
+      ]
+    },
+    {
+      "id": "news-2026-12-10-12",
+      "type": "news",
+      "category": "international",
+      "headline": "Bangladesh urges India to start Ganga water treaty talks",
+      "body": "Bangladesh has asked India to begin formal negotiations on sharing Ganges waters before the 30-year treaty expires on December 12. Signed in 1996, the treaty governs lean-season sharing at the Farakka Barrage. Dhaka says it sent three letters seeking talks without a reply. India maintains that water-sharing issues are discussed through the Joint Rivers Commission (JRC), established in 1972.",
+      "why_it_matters": "The Ganges treaty affects Bangladesh's irrigation, navigation and fisheries, and its renewal impacts India-Bangladesh relations.",
+      "key_fact": "1996 Ganga Water Treaty expires on December 12",
+      "source_url": "https://www.thehindu.com/news/international/bangladesh-urges-india-to-begin-talks-on-ganga-water-treaty/article71774783.ece",
+      "date": "2026-12-10",
+      "quiz": {
+        "q": "Which body does India say handles water-sharing discussions with Bangladesh?",
+        "options": [
+          "Joint Rivers Commission",
+          "SAARC Water Council",
+          "Ganges Basin Authority",
+          "India-Bangladesh Water Tribunal"
+        ],
+        "answer": 0,
+        "explain": "India has maintained that discussions on shared rivers take place through the bilateral Joint Rivers Commission, established in 1972."
+      },
+      "tags": [
+        "India-Bangladesh",
+        "Ganga treaty",
+        "water sharing"
+      ]
+    },
+    {
+      "id": "news-2026-12-10-13",
+      "type": "news",
+      "category": "environment",
+      "headline": "Cabinet approves ratification of High Seas Treaty (BBNJ)",
+      "body": "The Union Cabinet has approved the ratification of the BBNJ Agreement, also known as the High Seas Treaty, under UNCLOS. It is the third implementation agreement under UNCLOS and covers marine biodiversity beyond national jurisdiction, which lies beyond the 200-nautical-mile Exclusive Economic Zone. The agreement provides a framework to conserve and sustainably use marine biodiversity in areas beyond national jurisdiction, about 65% of the ocean.",
+      "why_it_matters": "Ratifying the treaty strengthens India's role in global ocean governance and helps protect marine biodiversity in international waters.",
+      "key_fact": "BBNJ Agreement, also called the High Seas Treaty, under UNCLOS",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347996",
+      "date": "2026-12-10",
+      "quiz": {
+        "q": "The BBNJ Agreement is an implementation agreement under which international convention?",
+        "options": [
+          "UNCLOS",
+          "UNFCCC",
+          "Convention on Biological Diversity",
+          "Ramsar Convention"
+        ],
+        "answer": 0,
+        "explain": "The BBNJ Agreement, or High Seas Treaty, is the third implementation agreement under the UN Convention on the Law of the Sea (UNCLOS)."
+      },
+      "tags": [
+        "BBNJ",
+        "High Seas Treaty",
+        "UNCLOS",
+        "marine biodiversity"
+      ]
+    },
+    {
+      "id": "news-2026-12-10-14",
+      "type": "news",
+      "category": "environment",
+      "headline": "Ground-level ozone pollution reaches hazardous levels in India",
+      "body": "Ground-level ozone, a health hazard, reached hazardous levels across most of India in 2026, according to Copernicus Atmosphere Monitoring Service (CAMS) data. India is among the worst-hit parts of Asia, the most affected continent. Ozone forms when sunlight triggers reactions between nitrogen oxides, carbon monoxide and volatile organic compounds, linked to vehicular and industrial activity. Hot, sunny weather raises ozone levels, and exposure can affect lung function.",
+      "why_it_matters": "High ozone levels can harm lung health, especially for children and the elderly, and signal the need for stricter pollution control.",
+      "key_fact": "Ground-level ozone reached hazardous levels across most of India in 2026",
+      "source_url": "https://www.thehindu.com/data/ground-level-ozone-pollution-reaches-toxic-levels-across-india/article71796533.ece",
+      "date": "2026-12-10",
+      "quiz": {
+        "q": "Which organisation released the data on global ground-level ozone pollution?",
+        "options": [
+          "Copernicus Atmosphere Monitoring Service (CAMS)",
+          "World Health Organization (WHO)",
+          "Central Pollution Control Board (CPCB)",
+          "UN Environment Programme (UNEP)"
+        ],
+        "answer": 0,
+        "explain": "The data was released by the Copernicus Atmosphere Monitoring Service (CAMS), as mentioned in the article."
+      },
+      "tags": [
+        "ozone pollution",
+        "health",
+        "CAMS",
+        "air quality"
+      ]
+    },
+    {
+      "id": "news-2026-12-10-15",
+      "type": "news",
+      "category": "environment",
+      "headline": "Andhra Pradesh records six tiger deaths in 2026",
+      "body": "Andhra Pradesh has recorded six tiger deaths in 2026, including one confirmed poaching case. The deaths include two in territorial fights, one from injuries, one in an accident and one cub found dead on December 4. After the poaching case, a committee headed by retired IFS officer P. Mallikharjuna Rao recommended measures to strengthen protection in the Nagarjunasagar-Srisailam Tiger Reserve (NSTR), including more camps and watchers.",
+      "why_it_matters": "Tiger deaths, especially from poaching, highlight the need for stronger wildlife protection in India's tiger reserves.",
+      "key_fact": "Six tiger deaths in Andhra Pradesh in 2026",
+      "source_url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-loses-six-tigers-in-2026-including-one-to-poachers/article71794867.ece",
+      "date": "2026-12-10",
+      "quiz": {
+        "q": "How many tiger deaths were recorded in Andhra Pradesh in 2026?",
+        "options": [
+          "Six",
+          "Five",
+          "Seven",
+          "Four"
+        ],
+        "answer": 0,
+        "explain": "The article states that Andhra Pradesh recorded six tiger deaths in 2026, including one confirmed poaching case."
+      },
+      "tags": [
+        "tiger conservation",
+        "Andhra Pradesh",
+        "NSTR",
+        "wildlife"
+      ]
+    },
+    {
+      "id": "news-2026-12-10-16",
+      "type": "news",
+      "category": "science",
+      "headline": "Global dengue cases rose 34-fold between 1990 and 2024: study",
+      "body": "A study published in Nature estimates annual reported dengue cases worldwide rose from about 4,33,000 in 1990 to 14.7 million in 2024 — a 33.9-fold increase, or roughly 9% annual growth. Researchers from the London School of Hygiene and Tropical Medicine and others built a month-by-month record across 143 countries. Growth was fastest in Africa, the Middle East and South Asia. Dengue is spread by infected Aedes mosquitoes.",
+      "why_it_matters": "Dengue is a seasonal threat in much of India, and faster spread in South Asia signals growing pressure on local public health systems.",
+      "key_fact": "Dengue cases grew 9% a year, 1990-2024",
+      "source_url": "https://www.thehindu.com/sci-tech/health/yearly-dengue-cases-increased-34-fold-since-1990-globally-study-estimates/article71799084.ece",
+      "date": "2026-12-10",
+      "quiz": {
+        "q": "According to the study, what was the average annual growth rate of dengue cases between 1990 and 2024?",
+        "options": [
+          "3%",
+          "9%",
+          "15.3%",
+          "24.4%"
+        ],
+        "answer": 1,
+        "explain": "The authors said cases increased 33.9-fold, an annual growth rate of about 9%, roughly 60% higher than the previous global estimate."
+      },
+      "tags": [
+        "dengue",
+        "public health",
+        "science"
+      ]
+    },
+    {
+      "id": "news-2026-12-10-17",
+      "type": "news",
+      "category": "science",
+      "headline": "Sickle cell gene therapy hope, but testing and treatment gaps remain",
+      "body": "About 1.2 million people in India live with sickle cell disease, an inherited blood disorder producing abnormal haemoglobin. Patients like 14-year-old Shamser in Chhattisgarh travel long distances monthly for check-ups. India launched development of BIRSA 101, a one-time gene therapy that could potentially correct the disease permanently, but experts say access to testing and treatment remains out of reach for many patients.",
+      "why_it_matters": "India carries one of the world's highest sickle cell disease burdens, so affordable diagnosis and care matter to lakhs of families, especially in tribal regions.",
+      "key_fact": "About 1.2 million people in India have sickle cell disease",
+      "source_url": "https://www.thehindu.com/sci-tech/health/even-as-gene-therapy-promises-hope-indias-sickle-cell-patients-face-testing-treatment-gaps/article71772831.ece",
+      "date": "2026-12-10",
+      "quiz": {
+        "q": "Approximately how many people in India are affected by sickle cell disease, according to the article?",
+        "options": [
+          "1.2 lakh",
+          "12 million",
+          "1.2 million",
+          "12,000"
+        ],
+        "answer": 2,
+        "explain": "The article states Shamser is one of approximately 1.2 million people in India affected by sickle cell disease."
+      },
+      "tags": [
+        "sickle cell",
+        "health",
+        "gene therapy"
+      ]
+    },
+    {
+      "id": "news-2026-12-10-18",
+      "type": "news",
+      "category": "science",
+      "headline": "Study explains why solar spicules appear to spin rapidly",
+      "body": "An international team, including scientists from the Indian Institute of Astrophysics (an autonomous institute under the Department of Science and Technology) and Australian researchers, compared space-based observations with 3D numerical simulations of solar plasma. They found that dense plasma forms pleated, curtain-like structures whose complex motion can look like rotating jets in 2D images, explaining the apparent spin of spicules in the Sun's chromosphere.",
+      "why_it_matters": "Spicules feed the solar wind, which affects space weather near Earth, so understanding them helps improve predictions of conditions that can disrupt satellites and communications.",
+      "key_fact": "Spicules are jet-like plasma structures in the Sun's chromosphere",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347895",
+      "date": "2026-12-10",
+      "quiz": {
+        "q": "What are 'spicules' in this study?",
+        "options": [
+          "Sunspots on the photosphere",
+          "Jet-like plasma structures rising from the Sun's chromosphere",
+          "Craters on the Moon",
+          "Dust storms on Mars"
+        ],
+        "answer": 1,
+        "explain": "The article describes spicules as narrow streams of magnetic plasma emerging from the chromosphere, a layer above the Sun's visible surface."
+      },
+      "tags": [
+        "space",
+        "Sun",
+        "science"
+      ]
+    },
+    {
+      "id": "news-2026-12-10-19",
+      "type": "news",
+      "category": "science",
+      "headline": "RBI asks banks to bring AI adoption under board oversight",
+      "body": "The Reserve Bank of India issued its Responsible Adoption of Artificial Intelligence (RAAI) guidance, asking banks and financial entities to have board-approved AI strategies and policies, AI skilling at board level, and clear accountability for AI-driven decisions. Entities should set an AI risk appetite and classify applications by potential impact, with stricter testing for high-risk uses. The RBI said responsibility cannot be shifted to an algorithm or external vendor.",
+      "why_it_matters": "As banks use AI for decisions like loan approvals and fraud checks, board-level accountability and customer protection affect ordinary depositors and borrowers.",
+      "key_fact": "RBI's RAAI guidance puts AI adoption under board oversight",
+      "source_url": "https://www.livemint.com/news/rbi-asks-banks-to-put-boards-in-charge-of-ai-adoption-tighten-cyber-safeguards-11796901245037.html",
+      "date": "2026-12-10",
+      "quiz": {
+        "q": "What is the name of the RBI's AI guidance for the financial sector?",
+        "options": [
+          "RAAI (Responsible Adoption of Artificial Intelligence)",
+          "AIF (AI Framework)",
+          "DIGI-AI",
+          "API 2.0"
+        ],
+        "answer": 0,
+        "explain": "The RBI's guidance is titled Responsible Adoption of Artificial Intelligence (RAAI) Guidance for the financial sector."
+      },
+      "tags": [
+        "RBI",
+        "banking",
+        "artificial intelligence"
+      ]
+    },
+    {
+      "id": "news-2026-12-10-20",
+      "type": "news",
+      "category": "science",
+      "headline": "National Core Repository and targeted mineral exploration initiatives launched",
+      "body": "Union Minister of State for Coal and Mines Satish Chandra Dubey launched the National Core Repository Programme and targeted exploration initiatives at a national conference on mineral exploration and innovation organised by the National Mineral Exploration Trust (NMET) in New Delhi. The programme will systematically preserve and use geological core samples to speed up focused exploration in mineral-rich belts. Officials stressed using decades of geological data and modern technology to boost mineral security.",
+      "why_it_matters": "Better mineral exploration supports domestic supplies of key raw materials, reducing import dependence and supporting India's self-reliance goals.",
+      "key_fact": "National Core Repository Programme preserves geological core samples",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347946",
+      "date": "2026-12-10",
+      "quiz": {
+        "q": "Which body organised the conference where the National Core Repository Programme was launched?",
+        "options": [
+          "Geological Survey of India",
+          "National Mineral Exploration Trust (NMET)",
+          "NITI Aayog",
+          "Coal India Limited"
+        ],
+        "answer": 1,
+        "explain": "The Ministry of Mines' National Mineral Exploration Trust (NMET) organised the conference, as stated in the release."
+      },
+      "tags": [
+        "mining",
+        "minerals",
+        "NMET"
+      ]
+    }
+  ]
+}
