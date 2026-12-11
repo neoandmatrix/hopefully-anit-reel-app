@@ -1,0 +1,551 @@
+{
+  "date": "2026-12-11",
+  "cards": [
+    {
+      "id": "news-2026-12-11-01",
+      "type": "news",
+      "category": "international",
+      "headline": "Gadi Eisenkot sworn in as Israel's 15th Prime Minister",
+      "body": "Israeli lawmakers voted 58-50 to approve the government of former general Gadi Eisenkot, ousting Benjamin Netanyahu as Prime Minister on December 10, 2026. Eisenkot took oath as Israel's 15th Prime Minister, backed by Arab members outside his coalition and ultra-Orthodox lawmakers who had earlier supported Netanyahu. He promised to heal internal divisions and rehabilitate Israel's international image after the Gaza war.",
+      "why_it_matters": "A change of leadership in Israel affects the Gaza conflict and West Asia stability, which matters for India's energy security, diaspora and diplomatic balancing.",
+      "key_fact": "Gadi Eisenkot is Israel's 15th Prime Minister",
+      "source_url": "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece",
+      "date": "2026-12-11",
+      "quiz": {
+        "q": "Who became Israel's 15th Prime Minister after Benjamin Netanyahu?",
+        "options": [
+          "Isaac Herzog",
+          "Gadi Eisenkot",
+          "Benjamin Netanyahu",
+          "Mark Carney"
+        ],
+        "answer": 1,
+        "explain": "Gadi Eisenkot, a former general, took oath as Israel's 15th Prime Minister after a 58-50 Knesset vote."
+      },
+      "tags": [
+        "Israel",
+        "West Asia",
+        "politics"
+      ]
+    },
+    {
+      "id": "news-2026-12-11-02",
+      "type": "news",
+      "category": "economy",
+      "headline": "ADB raises India's FY27 growth forecast to 7.1%",
+      "body": "The Asian Development Bank raised India's growth forecast for FY27 to 7.1% from 7%, citing resilient domestic demand, stronger exports and sustained investment. It retained FY28 growth at 7.1%, while cutting China's forecast to 4.5% for 2026 and 4.4% for 2027. India grew 7.9% in July-September 2026, with merchandise exports up 23% year on year. ADB also raised India's FY27 inflation forecast to 5.2%.",
+      "why_it_matters": "Strong growth above 7% means more jobs and income, but rising inflation of 5.2% signals higher prices for ordinary households.",
+      "key_fact": "ADB projects India's FY27 GDP growth at 7.1%",
+      "source_url": "https://www.livemint.com/economy/india-to-outpace-china-as-adb-projects-7-1-growth-in-fy27-what-is-driving-the-gap-11796964827713.html",
+      "date": "2026-12-11",
+      "quiz": {
+        "q": "What growth rate has the ADB projected for India in FY27?",
+        "options": [
+          "4.5%",
+          "7.9%",
+          "7.1%",
+          "5.2%"
+        ],
+        "answer": 2,
+        "explain": "The ADB raised India's FY27 growth forecast to 7.1%, up from its earlier 7% projection."
+      },
+      "tags": [
+        "economy",
+        "ADB",
+        "GDP"
+      ]
+    },
+    {
+      "id": "news-2026-12-11-03",
+      "type": "news",
+      "category": "economy",
+      "headline": "Retail inflation likely hit 39-month high of 6.3% in November",
+      "body": "A Mint poll of 20 economists projects India's retail inflation at a 39-month high of 6.3% for November, up from 6.1% in October, driven by food prices and an unfavourable base effect. This would be the second straight month above the RBI's 6% upper tolerance limit. The RBI's Monetary Policy Committee earlier hiked the repo rate by 50 basis points to 6%, with official CPI data due on December 14.",
+      "why_it_matters": "Inflation above 6% raises everyday costs and, with a repo rate hike, makes home and personal loans costlier for ordinary borrowers.",
+      "key_fact": "RBI's upper inflation tolerance limit is 6%",
+      "source_url": "https://www.livemint.com/economy/retail-inflation-likely-hit-39-month-high-of-6-3-in-november-mint-poll-11796897153925.html",
+      "date": "2026-12-11",
+      "quiz": {
+        "q": "What is the RBI's upper tolerance limit for retail inflation?",
+        "options": [
+          "4%",
+          "5%",
+          "6%",
+          "7%"
+        ],
+        "answer": 2,
+        "explain": "The RBI's inflation-targeting framework sets a 4% target with a tolerance band, and 6% is the upper limit."
+      },
+      "tags": [
+        "inflation",
+        "RBI",
+        "economy"
+      ]
+    },
+    {
+      "id": "news-2026-12-11-04",
+      "type": "news",
+      "category": "international",
+      "headline": "India, Czech Republic elevate ties to strategic partnership",
+      "body": "India and the Czech Republic elevated their ties to a strategic partnership during PM Narendra Modi's visit to Prague on December 10, 2026, the first by an Indian PM. The two sides signed seven agreements covering nuclear energy, health, sports, defence and people-to-people mobility, and set a goal to triple annual two-way trade, currently over $4 billion, within five years.",
+      "why_it_matters": "Closer trade and defence ties with a central European partner open export and technology opportunities for Indian firms and workers.",
+      "key_fact": "India-Czech annual trade is over $4 billion",
+      "source_url": "https://www.thehindu.com/news/national/india-czech-republic-elevate-ties-to-strategic-partnership-set-five-year-goal-to-triple-bilateral-trade/article71802506.ece",
+      "date": "2026-12-11",
+      "quiz": {
+        "q": "What is the current annual India-Czech Republic bilateral trade volume?",
+        "options": [
+          "Over $4 billion",
+          "Over $40 billion",
+          "Over $400 million",
+          "Over $1 billion"
+        ],
+        "answer": 0,
+        "explain": "The article states annual two-way trade is over $4 billion, with both sides aiming to triple it in five years."
+      },
+      "tags": [
+        "diplomacy",
+        "Czech Republic",
+        "trade"
+      ]
+    },
+    {
+      "id": "news-2026-12-11-05",
+      "type": "news",
+      "category": "international",
+      "headline": "PM Modi departs for Canada after Czech visit; India-Canada pacts signed",
+      "body": "Prime Minister Narendra Modi left the Czech Republic for Canada on December 11, 2026, after a two-day visit where ties were elevated to a strategic partnership. Ahead of the trip, India and Canada signed agreements on students, skilled workers, customs assistance and food safety, including a Mobility and Mutual Professional Arrangement. Modi and Canadian PM Mark Carney are expected to announce concluded free trade talks.",
+      "why_it_matters": "Mobility pacts ease travel and work paths for Indian students and professionals, while a free trade deal could expand market access for Indian goods.",
+      "key_fact": "India-Canada signed a Mobility and Mutual Professional Arrangement",
+      "source_url": "https://www.thehindu.com/news/international/pm-nanrendra-modi-four-nation-tour-canada-mark-carney-czech-republic-prague-us-belgium-live-updates-december-11-2026/article71802979.ece",
+      "date": "2026-12-11",
+      "quiz": {
+        "q": "Which agreement did India and Canada sign ahead of PM Modi's visit?",
+        "options": [
+          "A nuclear energy pact",
+          "A Mobility and Mutual Professional Arrangement",
+          "A defence cooperation plan",
+          "A mining joint working group"
+        ],
+        "answer": 1,
+        "explain": "The India-Canada Mobility and Mutual Professional Arrangement covers movement of professionals, entrepreneurs, skilled workers and students."
+      },
+      "tags": [
+        "Canada",
+        "diplomacy",
+        "mobility"
+      ]
+    },
+    {
+      "id": "news-2026-12-11-06",
+      "type": "news",
+      "category": "international",
+      "headline": "India, US launch Energy Security Partnership",
+      "body": "India and the US formally launched the India-US Energy Security Partnership on Thursday to expand cooperation in oil and gas, power, emerging fuels and critical minerals. The partnership aims to boost energy trade and investment, deepen technical cooperation and diversify supply chains. The two sides are working on three MoUs covering coal gasification, strategic petroleum reserves and methane hydrates research. It follows the February 2025 Modi-Trump meeting.",
+      "why_it_matters": "Energy security is vital for India's growth, and this partnership could help secure affordable and reliable energy supplies for ordinary Indians.",
+      "key_fact": "India-US Energy Security Partnership (ESP)",
+      "source_url": "https://www.thehindu.com/business/india-us-launch-energy-security-pact-to-deepen-trade-investment/article71801130.ece",
+      "date": "2026-12-11",
+      "quiz": {
+        "q": "What is the name of the new India-US partnership launched to expand cooperation in oil and gas, power and critical minerals?",
+        "options": [
+          "India-US Energy Security Partnership",
+          "India-US Strategic Energy Alliance",
+          "India-US Clean Energy Initiative",
+          "India-US Power Cooperation Forum"
+        ],
+        "answer": 0,
+        "explain": "The article states that India and the US formally unveiled the India-US Energy Security Partnership (ESP)."
+      },
+      "tags": [
+        "India-US",
+        "energy",
+        "bilateral"
+      ]
+    },
+    {
+      "id": "news-2026-12-11-07",
+      "type": "news",
+      "category": "international",
+      "headline": "India at UNSC condemns Pakistan blocking Afghanistan's trade access",
+      "body": "At the UN Security Council on December 10, 2026, India's Permanent Representative P. Harish strongly condemned Pakistan for blocking Afghanistan's access to global markets, calling it a weaponisation of a landlocked country's vulnerability. He cited UN declarations, WTO norms and international law. India continues to facilitate Afghan exports through tariff-free access and the India-Afghanistan Air Freight Corridor. He also condemned airstrikes causing civilian casualties.",
+      "why_it_matters": "This highlights India's stand on upholding international law and supporting Afghanistan's people, which affects regional stability and India's security.",
+      "key_fact": "India condemns Pakistan's blockade of Afghanistan at UNSC",
+      "source_url": "https://www.thehindu.com/news/national/at-unsc-india-condemns-pakistan-weaponising-afghanistans-access-to-world-in-breach-of-international-standards/article71802796.ece",
+      "date": "2026-12-11",
+      "quiz": {
+        "q": "Who is India's Permanent Representative to the UN who condemned Pakistan at the UNSC?",
+        "options": [
+          "P. Harish",
+          "T.S. Tirumurti",
+          "Syed Akbaruddin",
+          "Ruchira Kamboj"
+        ],
+        "answer": 0,
+        "explain": "The article names Ambassador Parvathaneni Harish as India's Permanent Representative to the UN."
+      },
+      "tags": [
+        "UNSC",
+        "Afghanistan",
+        "Pakistan",
+        "diplomacy"
+      ]
+    },
+    {
+      "id": "news-2026-12-11-08",
+      "type": "news",
+      "category": "international",
+      "headline": "South Korea parliament impeaches Chief Justice Jo Hee-de",
+      "body": "South Korea's Parliament voted on December 10, 2026, to impeach Supreme Court Chief Justice Jo Hee-de, triggering a Constitutional Court trial. It is the first time in South Korea's modern history that a chief justice has been impeached. The motion, backed by the ruling Democratic Party and four minor parties, cites alleged constitutional violations, irregularities in politically sensitive trials, and interference in the 2025 presidential election.",
+      "why_it_matters": "This unprecedented impeachment underscores judicial accountability and the rule of law, and could impact South Korea's political stability.",
+      "key_fact": "First impeachment of a chief justice in South Korea's modern history",
+      "source_url": "https://www.thehindu.com/news/international/south-korea-parliament-impeaches-chief-justice-over-martial-law-cases/article71799100.ece",
+      "date": "2026-12-11",
+      "quiz": {
+        "q": "Which country's parliament impeached its Supreme Court Chief Justice for the first time in its modern history?",
+        "options": [
+          "South Korea",
+          "Japan",
+          "Taiwan",
+          "Philippines"
+        ],
+        "answer": 0,
+        "explain": "The article reports that South Korea's Parliament voted to impeach Chief Justice Jo Hee-de, a first in its modern history."
+      },
+      "tags": [
+        "South Korea",
+        "impeachment",
+        "judiciary"
+      ]
+    },
+    {
+      "id": "news-2026-12-11-09",
+      "type": "news",
+      "category": "economy",
+      "headline": "RBI MPC hikes rates by 50 bps, inflation crosses 6%",
+      "body": "The Reserve Bank of India's Monetary Policy Committee hiked interest rates by 50 basis points on December 4, following a 25 bps hike in October. The central bank also raised its inflation and growth outlooks. The hikes were due to rising inflation and resilient growth. Retail inflation averaged 4.7% from April to October 2026, up from 2% in the same period of 2025, and crossed the 6% upper comfort limit in October 2026.",
+      "why_it_matters": "Higher interest rates affect loan EMIs and borrowing costs for ordinary Indians, while inflation erodes purchasing power.",
+      "key_fact": "RBI MPC hiked rates by 50 bps on December 4",
+      "source_url": "https://www.thehindu.com/business/Economy/explained-will-the-rbi-mpc-continue-with-more-rate-hikes/article71803545.ece",
+      "date": "2026-12-11",
+      "quiz": {
+        "q": "By how many basis points did the RBI MPC hike interest rates on December 4?",
+        "options": [
+          "50 bps",
+          "25 bps",
+          "75 bps",
+          "100 bps"
+        ],
+        "answer": 0,
+        "explain": "The article states that the RBI MPC hiked interest rates by 50 bps on December 4."
+      },
+      "tags": [
+        "RBI",
+        "monetary policy",
+        "inflation"
+      ]
+    },
+    {
+      "id": "news-2026-12-11-10",
+      "type": "news",
+      "category": "economy",
+      "headline": "Govt proposes mandatory pre-export inspection of non-basmati rice",
+      "body": "The government has proposed mandatory quality checks and pre-export inspection of non-basmati rice shipments, including tests for pesticide residues and mycotoxins. A draft order requires exporters to obtain an inspection certificate from an agency under the Export (Quality Control and Inspection) Act, 1963. The move aims to strengthen food-safety compliance and prevent rejections in importing countries. Maximum residue limits for 23 pesticides align with EU and UK standards.",
+      "why_it_matters": "This ensures Indian rice meets global safety standards, protecting farmers' exports and the country's reputation as a reliable supplier.",
+      "key_fact": "Draft order mandates inspection certificate for non-basmati rice exports",
+      "source_url": "https://www.livemint.com/news/mandatory-pre-export-inspection-of-non-basmati-rice-11796997746681.html",
+      "date": "2026-12-11",
+      "quiz": {
+        "q": "What does the draft order propose for non-basmati rice shipments?",
+        "options": [
+          "Mandatory pre-export inspection and certification",
+          "A ban on all non-basmati rice exports",
+          "A minimum export price",
+          "A subsidy for rice exporters"
+        ],
+        "answer": 0,
+        "explain": "The draft order proposes mandatory quality checks and pre-export inspection of non-basmati rice shipments."
+      },
+      "tags": [
+        "agriculture",
+        "exports",
+        "food safety"
+      ]
+    },
+    {
+      "id": "news-2026-12-11-11",
+      "type": "news",
+      "category": "economy",
+      "headline": "8th Pay Commission may add up to 0.6% of GDP to Centre's burden",
+      "body": "Rating agency Icra estimates the 8th Central Pay Commission could raise the Centre's salary and pension bill by ₹1.9-2.8 trillion in FY28, or 0.4-0.6% of GDP. The Centre budgeted ₹8.35 trillion for salaries and pensions in FY27. The commission's report is expected mid-2027, with recommendations likely effective retrospectively from 1 January 2026, creating at least 18 months of arrears.",
+      "why_it_matters": "A higher wage bill can squeeze government funds for subsidies and capex, and affects its target of cutting the Centre's debt-to-GDP ratio to 50% by FY31.",
+      "key_fact": "8th CPC could add 0.4-0.6% of GDP to fiscal burden",
+      "source_url": "https://www.livemint.com/economy/8th-pay-commission-may-push-centre-s-fiscal-burden-up-by-upto-0-6-of-gdp-icra-11796904073261.html",
+      "date": "2026-12-11",
+      "quiz": {
+        "q": "By how much of GDP could the 8th Pay Commission raise the Centre's fiscal burden, per Icra?",
+        "options": [
+          "0.4-0.6%",
+          "1.5-2%",
+          "3-4%",
+          "0.05-0.1%"
+        ],
+        "answer": 0,
+        "explain": "Icra projected an additional burden of 0.4-0.6% of GDP in FY28, worth ₹1.9-2.8 trillion."
+      },
+      "tags": [
+        "8th Pay Commission",
+        "fiscal deficit",
+        "Icra"
+      ]
+    },
+    {
+      "id": "news-2026-12-11-12",
+      "type": "news",
+      "category": "science",
+      "headline": "Centre steps up Nipah surveillance, sends central team to Telangana",
+      "body": "Five Nipah deaths have been reported in Telangana's Jagtial and Karimnagar districts, with a sixth patient under treatment. Of 64 samples tested, six were positive. The Centre has deployed a National Joint Outbreak Response Team with NCDC, ICMR-NIV and NIE experts, and asked neighbouring states to raise surveillance. About 692 people are under monitoring. There is no vaccine for humans or animals.",
+      "why_it_matters": "Nipah has a high fatality rate and no approved vaccine or treatment, so early contact tracing and isolation are the main tools to stop an outbreak.",
+      "key_fact": "National Joint Outbreak Response Team (NJORT) leads Nipah response",
+      "source_url": "https://www.livemint.com/news/centre-asks-states-to-up-surveillance-for-nipah-virus-deploys-central-teams-to-telangana-to-tackle-outbreak-11796909545396.html",
+      "date": "2026-12-11",
+      "quiz": {
+        "q": "Which central body has been sent to Telangana to tackle the Nipah outbreak?",
+        "options": [
+          "National Joint Outbreak Response Team",
+          "NDRF",
+          "National Disaster Management Authority",
+          "Central Reserve Police Force"
+        ],
+        "answer": 0,
+        "explain": "The NJORT comprises experts from NCDC, ICMR-NIV, NIE and animal husbandry and environment officials."
+      },
+      "tags": [
+        "Nipah",
+        "Telangana",
+        "public health"
+      ]
+    },
+    {
+      "id": "news-2026-12-11-13",
+      "type": "news",
+      "category": "science",
+      "headline": "Nipah: Jagtial, Karimnagar intensify containment; bat samples tested",
+      "body": "After five confirmed Nipah deaths, authorities in Jagtial and Karimnagar districts have stepped up contact tracing, quarantine and awareness drives. Over 435 people are in home quarantine and around 264 in isolation facilities. Central teams collected bat samples from Oddelingapur and two other Jagtial locations for testing. Preliminary investigation points to raw palm sap or toddy possibly contaminated by bats, though the source is unconfirmed.",
+      "why_it_matters": "Identifying the infection source, such as contaminated palm sap, helps health officials issue targeted advisories and prevent further spread.",
+      "key_fact": "Central teams collected bat samples in Jagtial for testing",
+      "source_url": "https://www.thehindu.com/news/national/telangana/nipah-concerns-investigation-into-infection-source-surveillance-intensified/article71804768.ece",
+      "date": "2026-12-11",
+      "quiz": {
+        "q": "What does preliminary investigation suggest as a possible Nipah infection source in Jagtial?",
+        "options": [
+          "Raw palm sap or toddy contaminated by bats",
+          "Contaminated drinking water",
+          "Mosquito bites",
+          "Poultry consumption"
+        ],
+        "answer": 0,
+        "explain": "Officials suspect raw palm sap or toddy contaminated by bats, though the source is not yet confirmed."
+      },
+      "tags": [
+        "Nipah",
+        "Jagtial",
+        "containment"
+      ]
+    },
+    {
+      "id": "news-2026-12-11-14",
+      "type": "news",
+      "category": "polity",
+      "headline": "India drops plan to stop messaging apps when SIM is removed",
+      "body": "The Telecom Ministry has dropped a proposal requiring WhatsApp and other messaging apps to stop working when a phone's SIM card is removed. A letter dated December 10 instead asks companies to take graded steps, such as implementing the measure where feasible and showing alerts if SIM binding is not done. Users already on apps by December 31 can continue even without the registered SIM in their phone. The rules, introduced in November 2025, aimed to curb online fraud.",
+      "why_it_matters": "The rule affects how over 500 million WhatsApp users in India, the app's biggest market, access messaging services.",
+      "key_fact": "SIM-binding rules introduced in November 2025 to curb fraud",
+      "source_url": "https://www.thehindu.com/news/national/india-drops-plan-mandating-whatsapp-other-apps-to-stop-when-sim-card-removed/article71800860.ece",
+      "date": "2026-12-11",
+      "quiz": {
+        "q": "What was the purpose of the SIM-binding rules introduced in November 2025?",
+        "options": [
+          "To curb online fraud",
+          "To raise telecom revenue",
+          "To limit internet speeds",
+          "To promote 5G adoption"
+        ],
+        "answer": 0,
+        "explain": "The Ministry said scammers used accounts tied to Indian numbers after SIMs were removed or deactivated, making them hard to trace."
+      },
+      "tags": [
+        "WhatsApp",
+        "SIM binding",
+        "Telecom Ministry"
+      ]
+    },
+    {
+      "id": "news-2026-12-11-15",
+      "type": "news",
+      "category": "polity",
+      "headline": "Government eases SIM-binding rules, gives messaging apps graded approach",
+      "body": "The Department of Telecommunications has asked app-based messaging services to adopt a graded approach to SIM binding instead of blocking users outright. Platforms can attempt automatic SIM verification, notify users and offer support, and flag or limit features for non-compliant accounts in stages. Users existing as on 31 December 2026 can keep using the services during the transition. SIM binding was set to take effect from 1 January.",
+      "why_it_matters": "SIM binding aims to stop cyber criminals using fake identifiers, but a hard cut-off could have locked out genuine users, so a phased rollout balances security and access.",
+      "key_fact": "DoT asks apps to follow a graded approach to SIM binding",
+      "source_url": "https://www.livemint.com/news/india/whatsapp-breather-india-relaxes-sim-binding-rules-11796922524880.html",
+      "date": "2026-12-11",
+      "quiz": {
+        "q": "Which department issued the revised SIM-binding directive to messaging apps?",
+        "options": [
+          "Department of Telecommunications",
+          "Ministry of Electronics and IT",
+          "MeitY",
+          "RBI"
+        ],
+        "answer": 0,
+        "explain": "The DoT wrote to messaging apps asking for a graded, non-intrusive approach to SIM binding."
+      },
+      "tags": [
+        "SIM binding",
+        "DoT",
+        "WhatsApp"
+      ]
+    },
+    {
+      "id": "news-2026-12-11-16",
+      "type": "news",
+      "category": "polity",
+      "headline": "Delhi HC quashes Registrar's PFI registration notice",
+      "body": "The Delhi High Court set aside a show-cause notice issued by the Registrar of Societies to the Popular Front of India on November 16, 2021, asking why its registration should not be cancelled. The court held the registrar lacked jurisdiction, since the applicable Societies Registration Act at that time had no provision for cancelling a registration already granted. The order is confined to the notice's validity and does not affect PFI's declaration as an unlawful association.",
+      "why_it_matters": "It clarifies that a registered society cannot be deregistered unless a law expressly gives the registrar that power, a principle affecting how civil society organisations function in India.",
+      "key_fact": "Registrar cannot cancel a society's registration without express statutory power",
+      "source_url": "https://www.thehindu.com/news/cities/Delhi/delhi-hc-sets-aside-show-cause-notice-to-popular-front-says-registrar-of-societies-lacked-power-to-issue-it/article71804094.ece",
+      "date": "2026-12-11",
+      "quiz": {
+        "q": "On what basis did the Delhi High Court set aside the notice to PFI?",
+        "options": [
+          "The society had dissolved itself",
+          "The registrar had no power under the Act then in force to cancel a registration",
+          "The notice was filed after a delay of many years",
+          "The Union Home Ministry objected to the notice"
+        ],
+        "answer": 1,
+        "explain": "The court held that without an express statutory provision conferring such power, a registration once granted cannot be cancelled."
+      },
+      "tags": [
+        "Delhi High Court",
+        "PFI",
+        "Societies Registration Act",
+        "law"
+      ]
+    },
+    {
+      "id": "news-2026-12-11-17",
+      "type": "news",
+      "category": "polity",
+      "headline": "Over 21 lakh women get free Pink Saheli DTC bus cards",
+      "body": "More than 21 lakh women in Delhi have received the Pink Saheli National Common Mobility Card, which allows free travel on DTC buses, with 8-9 lakh daily users. The Delhi government issues the card free through 38 distribution centres across four zones and special camps, adding 2,000-2,500 beneficiaries daily. Linked to Aadhaar and mobile numbers for verification, the card launched in March 2026 and can also be recharged for Metro and RRTS travel.",
+      "why_it_matters": "The scheme gives eligible women and transgender people free bus travel, improving mobility and replacing paper pink tickets with a digital, traceable system.",
+      "key_fact": "Pink Saheli NCMC card replaces paper pink tickets on DTC buses",
+      "source_url": "https://www.livemint.com/news/india/delhi-pink-saheli-card-over-21-lakh-women-get-free-dtc-bus-pass-how-to-get-yours-full-list-of-38-centres-11796991759224.html",
+      "date": "2026-12-11",
+      "quiz": {
+        "q": "What does the Pink Saheli card replace on DTC buses?",
+        "options": [
+          "Paper pink tickets",
+          "Metro smart cards",
+          "Bus passes issued by the Delhi Traffic Police",
+          "Aadhaar-based ticketing"
+        ],
+        "answer": 0,
+        "explain": "The Pink Saheli Card was launched to replace paper-based pink tickets with a digital system for free bus travel."
+      },
+      "tags": [
+        "Delhi",
+        "Pink Saheli Card",
+        "DTC",
+        "women"
+      ]
+    },
+    {
+      "id": "news-2026-12-11-18",
+      "type": "news",
+      "category": "polity",
+      "headline": "Congress MLAs removed from MP Assembly after 20-hour sit-in",
+      "body": "Congress MLAs in Madhya Pradesh were forcibly removed from the Legislative Assembly on December 11, 2026, ending a demonstration of over 20 hours. The protest began after their no-confidence motion against the BJP government was defeated by voice vote on December 10. The Opposition alleged the vote was rushed without detailed discussion and demanded the Winter Session, adjourned sine die, be resumed. Leader of Opposition Umang Singhar was seen carried away by marshals.",
+      "why_it_matters": "It shows how short Assembly sessions and limited debate time can escalate into confrontations between the Opposition and the ruling party, affecting legislative scrutiny.",
+      "key_fact": "Congress no-confidence motion defeated by voice vote in MP Assembly",
+      "source_url": "https://www.thehindu.com/news/national/madhya-pradesh/congress-mlas-thrown-out-of-mp-assembly-after-20-hours-of-sit-in/article71804264.ece",
+      "date": "2026-12-11",
+      "quiz": {
+        "q": "What ended the Congress MLAs' sit-in inside the MP Assembly?",
+        "options": [
+          "The Speaker promised a new debate",
+          "The session was extended by a day",
+          "They were forcibly removed by marshals and security personnel",
+          "The no-confidence motion was accepted"
+        ],
+        "answer": 2,
+        "explain": "The MLAs were removed by force on December 11 after holding the House for over 20 hours."
+      },
+      "tags": [
+        "Madhya Pradesh",
+        "Assembly",
+        "Congress",
+        "no-confidence motion"
+      ]
+    },
+    {
+      "id": "news-2026-12-11-19",
+      "type": "news",
+      "category": "environment",
+      "headline": "CAQM reviews winter pollution action plan in Ghaziabad, Hapur",
+      "body": "The Commission for Air Quality Management, chaired by Rajesh Verma, met urban local bodies of Ghaziabad and Hapur to review pollution control measures and the Winter Action Plan. Verma stressed curbing open burning of municipal solid waste and biomass, noting over 900 complaints of illegal dumping and open burning in Ghaziabad. He also asked for a work plan to ease persistent traffic jams on NH-9 between Sector-62 Noida and Indirapuram, and for strict dust control at construction sites.",
+      "why_it_matters": "Winter air pollution in the National Capital Region is driven partly by waste burning and traffic congestion, so enforcement in these towns directly affects residents' health.",
+      "key_fact": "CAQM is chaired by Rajesh Verma",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348608",
+      "date": "2026-12-11",
+      "quiz": {
+        "q": "Who chairs the Commission for Air Quality Management?",
+        "options": [
+          "Rajesh Verma",
+          "Mohan Yadav",
+          "Umang Singhar",
+          "Pankaj Kumar Singh"
+        ],
+        "answer": 0,
+        "explain": "The meeting was held under CAQM Chairperson Rajesh Verma."
+      },
+      "tags": [
+        "CAQM",
+        "air pollution",
+        "Ghaziabad",
+        "NCR"
+      ]
+    },
+    {
+      "id": "news-2026-12-11-20",
+      "type": "news",
+      "category": "environment",
+      "headline": "WWF campaign highlights 19 lesser-known Himalayan species",
+      "body": "WWF offices in India, Bhutan and Nepal launched the \"Coolest Species Campaign\" on International Mountain Day, December 11, 2026, spotlighting 19 lesser-known species of the Greater Himalayas Trans-boundary Conservation Landscape. One species is revealed each day, starting with the Pallas' cat, which has the densest fur of all wild cats. The landscape includes 21 protected areas, seven in each country. A social media vote on January 15, 2027 will pick ten \"coolest unsung mountain species\".",
+      "why_it_matters": "It draws attention to shared Himalayan biodiversity that crosses national borders and supports vital forest, river and mountain ecosystems.",
+      "key_fact": "Pallas' cat, or manul, has the densest fur of all wild cats",
+      "source_url": "https://www.thehindu.com/sci-tech/energy-and-environment/wwf-spotlights-19-lesser-known-himalayan-species-in-three-countries/article71803899.ece",
+      "date": "2026-12-11",
+      "quiz": {
+        "q": "Which animal was the first species unveiled in WWF's campaign?",
+        "options": [
+          "Snow leopard",
+          "Red panda",
+          "Pallas' cat",
+          "Himalayan monal"
+        ],
+        "answer": 2,
+        "explain": "The Pallas' cat, also called the manul, was the first of 19 species revealed on December 11, 2026."
+      },
+      "tags": [
+        "WWF",
+        "Himalayas",
+        "biodiversity",
+        "conservation"
+      ]
+    }
+  ]
+}
