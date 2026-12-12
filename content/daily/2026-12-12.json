@@ -1,0 +1,559 @@
+{
+  "date": "2026-12-12",
+  "cards": [
+    {
+      "id": "news-2026-12-12-01",
+      "type": "news",
+      "category": "polity",
+      "headline": "President assents to three laws enabling women's reservation",
+      "body": "President Droupadi Murmu gave assent to three laws: the Constitution (107th Amendment) Act, 2026, the Delimitation Act, 2026, and the Union Territories Laws (Amendment) Act, 2026. These provide a framework for fresh delimitation to implement 33% reservation for women in the Lok Sabha and State Assemblies by expanding legislature strength by 50%. The laws will come into force on a date notified by the Central government.",
+      "why_it_matters": "This paves the way for one-third of seats in legislatures to be reserved for women, potentially from the 2029 general election, significantly changing political representation.",
+      "key_fact": "Constitution (107th Amendment) Act, 2026",
+      "source_url": "https://www.thehindu.com/news/national/president-murmu-gives-assent-to-delimitation-bills/article71807725.ece",
+      "date": "2026-12-12",
+      "quiz": {
+        "q": "Which Constitutional amendment act provides the framework for women's reservation in legislatures?",
+        "options": [
+          "Constitution (107th Amendment) Act, 2026",
+          "Constitution (106th Amendment) Act, 2023",
+          "Constitution (108th Amendment) Act, 2026",
+          "Constitution (105th Amendment) Act, 2021"
+        ],
+        "answer": 0,
+        "explain": "The article states that the Constitution (107th Amendment) Act, 2026 provides the legal framework for women's reservation."
+      },
+      "tags": [
+        "women's reservation",
+        "delimitation",
+        "constitution",
+        "parliament"
+      ]
+    },
+    {
+      "id": "news-2026-12-12-02",
+      "type": "news",
+      "category": "polity",
+      "headline": "Three laws enacted for delimitation and women's reservation",
+      "body": "The Constitution (107th Amendment) Act, 2026, the Delimitation (Second) Act, 2026, and the Union Territories Laws (Amendment) Second Act, 2026 have been enacted to operationalise one-third reservation for women in the Lok Sabha and State Assemblies. The laws increase the number of seats by 50% and pave the way for fresh delimitation based on the latest census. A Delimitation Commission headed by a Supreme Court judge will redraw constituencies.",
+      "why_it_matters": "These laws aim to enhance women's participation in legislative bodies and ensure fair representation as India's population grows.",
+      "key_fact": "50% increase in seats",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348835",
+      "date": "2026-12-12",
+      "quiz": {
+        "q": "By what percentage will the number of seats in the Lok Sabha and State Assemblies be increased under the new laws?",
+        "options": [
+          "33%",
+          "50%",
+          "25%",
+          "100%"
+        ],
+        "answer": 1,
+        "explain": "The article states that the laws provide for a 50% increase in the number of seats."
+      },
+      "tags": [
+        "women's reservation",
+        "delimitation",
+        "legislation"
+      ]
+    },
+    {
+      "id": "news-2026-12-12-03",
+      "type": "news",
+      "category": "economy",
+      "headline": "RBI MPC raises interest rates by 50 bps to combat inflation",
+      "body": "The Reserve Bank of India's Monetary Policy Committee (MPC) raised interest rates by 50 basis points on December 4, following a 25 bps hike in October. The central bank also raised its inflation and growth outlooks. Inflation averaged 4.7% from April to October 2026, compared to 2% in the same period of 2025, and crossed the 6% upper comfort limit in October 2026.",
+      "why_it_matters": "Higher interest rates can make loans more expensive for consumers and businesses, but are aimed at controlling inflation which affects household budgets.",
+      "key_fact": "50 bps rate hike on December 4",
+      "source_url": "https://www.thehindu.com/business/Economy/explained-will-the-rbi-mpc-continue-with-more-rate-hikes/article71803545.ece",
+      "date": "2026-12-12",
+      "quiz": {
+        "q": "By how many basis points did the RBI MPC raise interest rates on December 4?",
+        "options": [
+          "25 bps",
+          "50 bps",
+          "75 bps",
+          "100 bps"
+        ],
+        "answer": 1,
+        "explain": "The article states that the MPC hiked interest rates by 50 bps on December 4."
+      },
+      "tags": [
+        "RBI",
+        "monetary policy",
+        "inflation",
+        "interest rates"
+      ]
+    },
+    {
+      "id": "news-2026-12-12-04",
+      "type": "news",
+      "category": "economy",
+      "headline": "FM Sitharaman urges PSBs to boost lending in Sikkim",
+      "body": "Finance Minister Nirmala Sitharaman chaired a review meeting in Gangtok, asking public sector banks to increase lending to agriculture, animal husbandry, fisheries, and tourism in Sikkim. She called for a targeted approach to improve the state's credit-deposit ratio and expand institutional credit for youth, women, and first-time entrepreneurs. Banks were urged to issue more Kisan Credit Cards, especially to women farmers.",
+      "why_it_matters": "Improved access to credit can boost local livelihoods, entrepreneurship, and agricultural development in Sikkim.",
+      "key_fact": "Sikkim's credit-deposit ratio",
+      "source_url": "https://www.livemint.com/news/fm-asks-state-owned-banks-to-step-up-lending-to-agriculture-and-tourism-in-sikkim-11797079859482.html",
+      "date": "2026-12-12",
+      "quiz": {
+        "q": "Which state's banking performance was reviewed by Finance Minister Nirmala Sitharaman?",
+        "options": [
+          "Sikkim",
+          "Assam",
+          "West Bengal",
+          "Meghalaya"
+        ],
+        "answer": 0,
+        "explain": "The article states that Sitharaman chaired a review meeting on the performance of PSBs in Gangtok, Sikkim."
+      },
+      "tags": [
+        "banking",
+        "Sikkim",
+        "financial inclusion",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "news-2026-12-12-05",
+      "type": "news",
+      "category": "international",
+      "headline": "India, Canada target $70 billion trade by 2030",
+      "body": "Prime Minister Narendra Modi announced that India and Canada aim to achieve $70 billion (about ₹4.5 trillion) in bilateral trade by 2030. During his visit to Canada, Modi said the two countries are finalising a Comprehensive Economic Partnership Agreement (CEPA) to open markets in energy, critical minerals, AI, and agriculture. Canadian FDI in India has increased tenfold over 12 years to $5 billion.",
+      "why_it_matters": "A trade agreement could lower tariffs and boost exports, benefiting businesses and consumers in both countries.",
+      "key_fact": "$70 billion bilateral trade target by 2030",
+      "source_url": "https://www.livemint.com/news/india/pm-modi-says-india-canada-expect-70-billion-in-trade-by-2030-as-two-sides-work-to-finalise-cepa-amid-strained-relations-11797051044932.html",
+      "date": "2026-12-12",
+      "quiz": {
+        "q": "What is the target for India-Canada bilateral trade by 2030?",
+        "options": [
+          "$50 billion",
+          "$70 billion",
+          "$100 billion",
+          "$30 billion"
+        ],
+        "answer": 1,
+        "explain": "The article states that Modi announced a target of $70 billion in bilateral trade by 2030."
+      },
+      "tags": [
+        "India-Canada",
+        "trade",
+        "CEPA",
+        "diplomacy"
+      ]
+    },
+    {
+      "id": "news-2026-12-12-06",
+      "type": "news",
+      "category": "international",
+      "headline": "PM Modi begins two-day Canada visit to rebuild bilateral ties",
+      "body": "Prime Minister Narendra Modi arrived in Toronto on December 11, 2026, starting a two-day Canada visit aimed at strengthening the India-Canada Strategic Partnership after a diplomatic row that began in mid-2023. He was received by Foreign Minister Anita Anand and Trade Minister Maninder Sidhu. On December 12 he meets counterpart Mark Carney in Ottawa, with talks expected on trade, energy, critical minerals, education and people-to-people ties.",
+      "why_it_matters": "A repaired India-Canada relationship matters for trade, student and diaspora links, and for the proposed CEPA that could lower import duties on goods traded between the two countries.",
+      "key_fact": "India and Canada are negotiating a Comprehensive Economic Partnership Agreement (CEPA)",
+      "source_url": "https://www.thehindu.com/news/national/pm-mod-in-canada-bilateral-partnership-across-multiple-areas/article71805930.ece",
+      "date": "2026-12-12",
+      "quiz": {
+        "q": "What trade agreement are India and Canada negotiating during this visit?",
+        "options": [
+          "Comprehensive Economic Partnership Agreement (CEPA)",
+          "Regional Comprehensive Economic Partnership (RCEP)",
+          "India-Canada Free Port Treaty",
+          "Indo-Pacific Trade and Tariff Accord"
+        ],
+        "answer": 0,
+        "explain": "The article says the two countries are negotiating CEPA, which reduces or eliminates import duties on most traded goods."
+      },
+      "tags": [
+        "India-Canada",
+        "diplomacy",
+        "trade",
+        "Modi visit"
+      ]
+    },
+    {
+      "id": "news-2026-12-12-07",
+      "type": "news",
+      "category": "science",
+      "headline": "Indigenous AK-203 rifle 'Sher' handed over to Defence Minister",
+      "body": "On December 12, 2026, the fully indigenous AK-203 assault rifle 'Sher' was handed to Defence Minister Rajanath Singh in Amethi, Uttar Pradesh. It is made by Indo-Russian Rifles Private Limited (IRRPL). Singh said indigenous content rose from about 5% at production start to 100% within three years, and that the rifle passed all 76 technical tests plus a 15,000-round life-cycle test.",
+      "why_it_matters": "It shows India's push under Atmanirbhar Bharat to make defence equipment at home instead of depending on imports, though the Army will first conduct large-scale trials.",
+      "key_fact": "Indigenous content of AK-203 'Sher' rose from about 5% to 100%",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348767",
+      "date": "2026-12-12",
+      "quiz": {
+        "q": "How much indigenous content does the AK-203 'Sher' rifle now have, per the Defence Minister?",
+        "options": [
+          "100%",
+          "75%",
+          "About 50%",
+          "About 5%"
+        ],
+        "answer": 0,
+        "explain": "Singh said the share rose from roughly 5% at production start to 100% within three years."
+      },
+      "tags": [
+        "defence",
+        "Atmanirbhar Bharat",
+        "AK-203",
+        "Make in India"
+      ]
+    },
+    {
+      "id": "news-2026-12-12-08",
+      "type": "news",
+      "category": "culture",
+      "headline": "Dholavira named UNWTO Best Tourism Village 2026",
+      "body": "Prime Minister Narendra Modi expressed happiness that Dholavira in Gujarat's Kutch has been recognised as a Best Tourism Village 2026 by the United Nations World Tourism Organization. He noted that Dhordo received the same honour in 2023, calling Dholavira's recognition another milestone for Kutch and a tribute to its people's culture, heritage conservation and hospitality, which continues to enrich India's tourism landscape.",
+      "why_it_matters": "Such UNWTO recognition can boost tourism and local livelihoods in Kutch, and highlights India's archaeological heritage; Dholavira is a Harappan-era site and UNESCO World Heritage Site.",
+      "key_fact": "Dholavira in Gujarat's Kutch named UNWTO Best Tourism Village 2026",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348747",
+      "date": "2026-12-12",
+      "quiz": {
+        "q": "Which village in Kutch received the same UNWTO recognition in 2023, as mentioned by the PM?",
+        "options": [
+          "Dhordo",
+          "Dholavira",
+          "Bhuj",
+          "Nirona"
+        ],
+        "answer": 0,
+        "explain": "Modi said Dhordo received the prestigious recognition in 2023, before Dholavira in 2026."
+      },
+      "tags": [
+        "tourism",
+        "UNWTO",
+        "Gujarat",
+        "heritage"
+      ]
+    },
+    {
+      "id": "news-2026-12-12-09",
+      "type": "news",
+      "category": "environment",
+      "headline": "WWF campaign spotlights 19 lesser-known Himalayan species",
+      "body": "WWF offices in India, Bhutan and Nepal launched the 'Coolest Species Campaign', revealing one of 19 lesser-known species of the Greater Himalayas Trans-boundary Conservation Landscape each day. It was launched on International Mountain Day, December 11, 2026, with the Pallas' cat unveiled first. The campaign is part of WWF's Vision 2025 to secure 10 million hectares of mountain ecosystems by 2050; ten species will be chosen in a vote on January 15, 2027.",
+      "why_it_matters": "It draws attention to biodiversity that crosses national borders and to the shared need for conservation across India, Bhutan and Nepal.",
+      "key_fact": "WWF campaign spotlights 19 species across India, Bhutan and Nepal",
+      "source_url": "https://www.thehindu.com/sci-tech/energy-and-environment/wwf-spotlights-19-lesser-known-himalayan-species-in-three-countries/article71803899.ece",
+      "date": "2026-12-12",
+      "quiz": {
+        "q": "Which animal was the first species unveiled in the WWF campaign?",
+        "options": [
+          "Pallas' cat (manul)",
+          "Snow leopard",
+          "Red panda",
+          "Himalayan monal"
+        ],
+        "answer": 0,
+        "explain": "The article says the Pallas' cat, also called the manul, was the first species unveiled on December 11, 2026."
+      },
+      "tags": [
+        "wildlife",
+        "WWF",
+        "Himalayas",
+        "conservation"
+      ]
+    },
+    {
+      "id": "news-2026-12-12-10",
+      "type": "news",
+      "category": "environment",
+      "headline": "'Soilethon 2026' held to promote soil conservation and sustainable land use",
+      "body": "The Soil and Land Use Survey of India, under the Department of Agriculture and Farmers Welfare, organised 'Soilethon 2026' on December 12, 2026, to spread awareness on soil resources and encourage sustainable land use through public participation. Joint Secretary Franklin L. Khobung flagged off an about 7-km walk from ICAR-IARI's Nehru Experimental Centre, with around 200 participants. A soil monolith was later inaugurated at the survey's New Delhi headquarters.",
+      "why_it_matters": "Healthy soil underpins food security and farmer livelihoods, so awareness efforts like this support long-term agricultural sustainability in India.",
+      "key_fact": "Soil and Land Use Survey of India organised Soilethon 2026 on December 12",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348803",
+      "date": "2026-12-12",
+      "quiz": {
+        "q": "Which organisation's unit organised 'Soilethon 2026'?",
+        "options": [
+          "Soil and Land Use Survey of India",
+          "ICAR-Indian Agricultural Research Institute",
+          "National Bureau of Soil Survey",
+          "Central Ground Water Board"
+        ],
+        "answer": 0,
+        "explain": "The event was held by the Soil and Land Use Survey of India under the Department of Agriculture and Farmers Welfare."
+      },
+      "tags": [
+        "soil",
+        "agriculture",
+        "sustainability",
+        "Soilethon"
+      ]
+    },
+    {
+      "id": "news-2026-12-12-11",
+      "type": "news",
+      "category": "international",
+      "headline": "India-Bangladesh Ganga Water Treaty lapses after 30 years",
+      "body": "The 1996 India-Bangladesh Ganga Water Treaty lapsed on December 12, 2026, ending three decades of cooperation on sharing the Ganga, called Padma in Bangladesh. Signed in New Delhi by Prime Ministers H.D. Deve Gowda and Sheikh Hasina, it promised fair and equitable sharing and immediate consultation if Farakka barrage flow fell below 50,000 cusecs in any 10-day period. It has no automatic extension clause.",
+      "why_it_matters": "The treaty underpins predictable dry-season water flow to Bangladesh, and its lapse leaves South Asia's biggest shared river without an active formal arrangement.",
+      "key_fact": "Ganga Water Treaty signed December 12, 1996; lapsed December 12, 2026",
+      "source_url": "https://www.thehindu.com/news/national/what-next-after-lapse-of-ganga-water-treaty-explained/article71805238.ece",
+      "date": "2026-12-12",
+      "quiz": {
+        "q": "When was the India-Bangladesh Ganga Water Treaty signed?",
+        "options": [
+          "December 12, 1996",
+          "June 12, 1996",
+          "December 12, 1971",
+          "February 12, 1996"
+        ],
+        "answer": 0,
+        "explain": "The treaty on sharing Ganga waters was signed in New Delhi on December 12, 1996."
+      },
+      "tags": [
+        "India-Bangladesh",
+        "water treaty",
+        "Ganga",
+        "diplomacy"
+      ]
+    },
+    {
+      "id": "news-2026-12-12-12",
+      "type": "news",
+      "category": "environment",
+      "headline": "Cyclone Kaani hits Maldives, first cyclone in 150 years",
+      "body": "Cyclone Kaani struck the Maldives on December 11, 2026, the first cyclone to hit the atoll nation in 150 years, prompting a national state of disaster. Winds reached 128 kmph and roofs were torn off in Thaa Atoll. The Maldives National Defence Force evacuated about 5,000 residents from 30 islets, eleven international flights were diverted, and no casualties were immediately reported.",
+      "why_it_matters": "The Maldives is a low-lying nation of 1,192 coral islets where tourism drives revenue, so unprecedented cyclones raise serious climate and disaster-preparedness concerns.",
+      "key_fact": "Cyclone Kaani: first cyclone to hit Maldives since 1878",
+      "source_url": "https://www.thehindu.com/news/international/maldives-hit-by-cyclone-for-first-time-in-150-years/article71802911.ece",
+      "date": "2026-12-12",
+      "quiz": {
+        "q": "When did a cyclone last strike the Maldives before Kaani?",
+        "options": [
+          "1878",
+          "1978",
+          "1926",
+          "1876"
+        ],
+        "answer": 0,
+        "explain": "Cyclone Kaani was the first cyclonic storm to hit the Maldives since 1878."
+      },
+      "tags": [
+        "Maldives",
+        "Cyclone Kaani",
+        "disaster",
+        "climate"
+      ]
+    },
+    {
+      "id": "news-2026-12-12-13",
+      "type": "news",
+      "category": "science",
+      "headline": "Haryana issues Nipah advisory after suspected cases linked to Telangana",
+      "body": "Haryana's health department issued a Nipah virus advisory after three Sirsa residents who returned from Telangana died. Four suspected patients were sent to PGIMS Rohtak and 19 samples to Pune for testing. A six-bed ICU, quarantine and isolation ward were set up in Sirsa. Nipah spreads through infected bats or pigs, contaminated fruit or raw date palm sap, and bodily fluids of patients.",
+      "why_it_matters": "Nipah has a high fatality rate and no widely available vaccine, so early identification, testing and isolation are the main tools for containing outbreaks.",
+      "key_fact": "Nipah samples tested at ICMR-National Institute of Virology, Pune",
+      "source_url": "https://www.livemint.com/news/india/nipah-virus-alert-haryana-issues-advisory-death-of-three-sirsa-residents-under-scrutiny-as-cases-emerge-in-telangana-11797040497576.html",
+      "date": "2026-12-12",
+      "quiz": {
+        "q": "Where are suspected Nipah samples tested for confirmation?",
+        "options": [
+          "ICMR-National Institute of Virology, Pune",
+          "PGIMS Rohtak",
+          "Sirsa District Civil Hospital",
+          "Betul government hospital"
+        ],
+        "answer": 0,
+        "explain": "RT-PCR and serological tests for Nipah are conducted at the ICMR-National Institute of Virology in Pune."
+      },
+      "tags": [
+        "Nipah virus",
+        "Haryana",
+        "health advisory",
+        "ICMR"
+      ]
+    },
+    {
+      "id": "news-2026-12-12-14",
+      "type": "news",
+      "category": "environment",
+      "headline": "EU backs listing of Alang yards on approved ship recycling list",
+      "body": "European Union member states supported a European Commission proposal to add two ship recycling yards at Alang-Sosiya in Gujarat, covering three units, to the EU list of approved facilities. This is the first time a facility outside OECD countries has received such support. The current EU list has 41 facilities, including 30 in Europe, 10 in Turkiye and one in the US. India's global ship recycling share rose from 30.1% in 2024 to 35.4%.",
+      "why_it_matters": "EU approval opens European shipping tonnage to Indian yards, boosting green steel supply while reinforcing safe and environmentally sound recycling standards.",
+      "key_fact": "First non-OECD ship recycling facility to win EU list support",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348826",
+      "date": "2026-12-12",
+      "quiz": {
+        "q": "What is notable about the EU's support for Alang yards?",
+        "options": [
+          "It is the first such support for a facility outside OECD countries",
+          "It is the first EU approval for Turkiye",
+          "It removes Alang from the EU list",
+          "It covers all 41 listed facilities"
+        ],
+        "answer": 0,
+        "explain": "This is the first time a ship recycling facility located outside OECD countries has received such EU support."
+      },
+      "tags": [
+        "ship recycling",
+        "Alang",
+        "European Union",
+        "green steel"
+      ]
+    },
+    {
+      "id": "news-2026-12-12-15",
+      "type": "news",
+      "category": "international",
+      "headline": "India hands five elite Mithun bulls to Bhutan",
+      "body": "ICAR's National Research Centre on Mithun, Medziphema, handed over five breeding Mithun bulls (Bos frontalis) to a Bhutanese delegation for Bhutan's National Mithun Breeding Centre in Zongkhag. The animals were screened for major infectious diseases at ICAR-IVRI, Izatnagar, and exported under DGFT permission, National Biodiversity Authority approval and DAHD guidelines. Bhutan uses Mithun bulls for controlled breeding and crossbreeding with local cattle.",
+      "why_it_matters": "The transfer strengthens India-Bhutan cooperation in livestock and conservation of a shared Himalayan genetic resource used by hill farmers.",
+      "key_fact": "Five Mithun bulls (Bos frontalis) exported from Medziphema to Bhutan",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348762",
+      "date": "2026-12-12",
+      "quiz": {
+        "q": "What is the scientific name of the Mithun?",
+        "options": [
+          "Bos frontalis",
+          "Bos indicus",
+          "Bos taurus",
+          "Bubalus bubalis"
+        ],
+        "answer": 0,
+        "explain": "Mithun is the semi-domesticated gaur, scientifically named Bos frontalis."
+      },
+      "tags": [
+        "Mithun",
+        "Bhutan",
+        "ICAR",
+        "livestock"
+      ]
+    },
+    {
+      "id": "news-2026-12-12-16",
+      "type": "news",
+      "category": "international",
+      "headline": "India, Kenya review defence ties at Joint Defence Cooperation Committee",
+      "body": "The 5th India–Kenya Joint Defence Cooperation Committee meeting was held in New Delhi on December 10-11, 2026. Co-chaired by Amitabh Prasad of India's Ministry of Defence and Dr. Patrick Mariru of Kenya, the talks covered maritime security, military training, information sharing and defence industrial collaboration. The Kenyan delegation was briefed on Indian shipbuilding, counter-drone systems and simulators. Cooperation is guided by a defence MoU signed in July 2016.",
+      "why_it_matters": "Defence exports and training partnerships deepen India's ties with African nations and open markets for India's indigenous defence industry.",
+      "key_fact": "India–Kenya defence cooperation is guided by an MoU signed in July 2016",
+      "source_url": "https://www.thehindu.com/news/national/india-kenya-review-defence-cooperation-explore-industrial-partnerships/article71804877.ece",
+      "date": "2026-12-12",
+      "quiz": {
+        "q": "When was the India–Kenya Memorandum of Understanding on Defence Cooperation signed?",
+        "options": [
+          "July 2016",
+          "December 2016",
+          "July 2020",
+          "December 2026"
+        ],
+        "answer": 0,
+        "explain": "The article states that defence cooperation between the two countries is guided by the MoU on Defence Cooperation signed in July 2016."
+      },
+      "tags": [
+        "defence",
+        "India-Kenya",
+        "diplomacy"
+      ]
+    },
+    {
+      "id": "news-2026-12-12-17",
+      "type": "news",
+      "category": "international",
+      "headline": "India at UNSC condemns Pakistan for blocking Afghanistan's trade access",
+      "body": "Addressing the UN Security Council on December 10, 2026, India's Permanent Representative P. Harish condemned Pakistan for cutting Afghanistan's access to ports, calling it a deliberate weaponisation of a landlocked country's vulnerability. He cited a General Assembly resolution on freedom of transit and noted India's tariff-free access and Air Freight Corridor for Afghan exports. He also flagged 33 civilian casualties from cross-border strikes between July and September.",
+      "why_it_matters": "The stand reflects India's position that landlocked developing countries must not have trade routes blocked for political reasons, a principle that affects global trade rules.",
+      "key_fact": "India's UN representative is P. Harish, Permanent Representative to the UN",
+      "source_url": "https://www.thehindu.com/news/national/at-unsc-india-condemns-pakistan-weaponising-afghanistans-access-to-world-in-breach-of-international-standards/article71802796.ece",
+      "date": "2026-12-12",
+      "quiz": {
+        "q": "Who is India's Permanent Representative to the United Nations, who spoke at the UNSC on Afghanistan?",
+        "options": [
+          "P. Harish",
+          "Amitabh Prasad",
+          "Rajesh Kumar Singh",
+          "Antonio Guterres"
+        ],
+        "answer": 0,
+        "explain": "The article names Ambassador Parvathaneni Harish as India's Permanent Representative to the UN who made the intervention."
+      },
+      "tags": [
+        "UNSC",
+        "Afghanistan",
+        "diplomacy"
+      ]
+    },
+    {
+      "id": "news-2026-12-12-18",
+      "type": "news",
+      "category": "states",
+      "headline": "Naidu inaugurates 4.90 MW solar plant for farmers in Kuppam",
+      "body": "Andhra Pradesh Chief Minister N. Chandrababu Naidu inaugurated a 4.90 MW feeder-level solar power plant at Balla village in Kuppam constituency on Saturday. Built at a cost of ₹550 crore across 594 acres, it is expected to benefit 32,106 farmers under the PM-KUSUM scheme. It is part of a plan for plants at 26 locations totalling 140.90 MW; construction is done at four sites and ongoing at 18.",
+      "why_it_matters": "PM-KUSUM aims to give farmers reliable daytime solar power for irrigation, reducing dependence on diesel and conventional electricity.",
+      "key_fact": "PM-KUSUM scheme provides solar power to farmers",
+      "source_url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-cm-naidu-inaugurates-550-crore-solar-power-project-in-kuppam/article71807760.ece",
+      "date": "2026-12-12",
+      "quiz": {
+        "q": "Under which scheme is the Kuppam feeder-level solar plant meant to supply renewable energy to farmers?",
+        "options": [
+          "PM-KUSUM",
+          "PM Surya Ghar",
+          "PM Saubhagya",
+          "Deen Dayal Upadhyaya Gram Jyoti Yojana"
+        ],
+        "answer": 0,
+        "explain": "The article says the plant is a key initiative to provide renewable energy to farmers under the PM-KUSUM scheme."
+      },
+      "tags": [
+        "solar",
+        "Andhra Pradesh",
+        "PM-KUSUM"
+      ]
+    },
+    {
+      "id": "news-2026-12-12-19",
+      "type": "news",
+      "category": "states",
+      "headline": "Naidu lays foundation for three Kuppam projects worth ₹2,314 crore",
+      "body": "Andhra Pradesh Chief Minister N. Chandrababu Naidu laid foundation stones for three industrial projects in Kuppam mandals, with combined investments of ₹2,314.50 crore and a promise of 3,550 jobs. They include an MDF unit by Aviroon Panels, a multi-modal logistics park by HIQ Ports and an explosives facility by Sri Sai Pooja Explosives. He also launched 122 road works worth ₹72.55 crore and a hockey turf.",
+      "why_it_matters": "Industrial investment in a home constituency shows how state governments use single-window clearances to attract manufacturing and jobs to smaller towns.",
+      "key_fact": "Three projects worth ₹2,314.50 crore, promising 3,550 jobs",
+      "source_url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cm-lays-stone-for-three-industrial-projects-worth-2314-crore-in-kuppam/article71807813.ece",
+      "date": "2026-12-12",
+      "quiz": {
+        "q": "What is the combined investment of the three industrial projects whose foundation stones Naidu laid in Kuppam?",
+        "options": [
+          "₹2,314.50 crore",
+          "₹550 crore",
+          "₹72.55 crore",
+          "₹3,550 crore"
+        ],
+        "answer": 0,
+        "explain": "The article states the three projects involve total investments of ₹2,314.50 crore and are expected to create 3,550 jobs."
+      },
+      "tags": [
+        "investment",
+        "Andhra Pradesh",
+        "industry"
+      ]
+    },
+    {
+      "id": "news-2026-12-12-20",
+      "type": "news",
+      "category": "sports",
+      "headline": "Ishan Kishan to bat at No. 4 in first ODI, says Gill",
+      "body": "India ODI captain Shubman Gill said Ishan Kishan will bat at No. 4 against Sri Lanka in the first ODI on December 13, 2026, a call he described as not easy since it means leaving out Shreyas Iyer. Gill said Kishan's form and the need for a left-hander in a right-hand-heavy top order shaped the decision. He backed Rohit Sharma to return to form after a poor New Zealand series.",
+      "why_it_matters": "Team combination choices ahead of a World Cup show how selectors balance form, left-right batting mix and long-term planning.",
+      "key_fact": "Ishan Kishan picked at No. 4 for the first ODI vs Sri Lanka",
+      "source_url": "https://www.thehindu.com/sport/cricket/kishan-is-in-a-purple-patch-will-bat-at-no-4-gill/article71807648.ece",
+      "date": "2026-12-12",
+      "quiz": {
+        "q": "At which batting position will Ishan Kishan play in the first ODI against Sri Lanka, according to Gill?",
+        "options": [
+          "No. 4",
+          "No. 3",
+          "No. 5",
+          "Opening"
+        ],
+        "answer": 0,
+        "explain": "Gill said Kishan's form and the need for a left-hander led to him batting at No. 4, with K.L. Rahul at five."
+      },
+      "tags": [
+        "cricket",
+        "ODI",
+        "team India"
+      ]
+    }
+  ]
+}
