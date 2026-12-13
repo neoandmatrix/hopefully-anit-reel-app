@@ -1,0 +1,557 @@
+{
+  "date": "2026-12-13",
+  "cards": [
+    {
+      "id": "news-2026-12-13-01",
+      "type": "news",
+      "category": "polity",
+      "headline": "President approves laws to expand Lok Sabha seats, reserve 33% for women",
+      "body": "President Droupadi Murmu on December 12, 2026, approved three laws allowing a 50% increase in Lok Sabha and state Assembly seats and setting up a 33% women's reservation. The Constitution (107th Amendment) Act, 2026, the Delimitation Act, 2026, and the Union Territories Laws (Amendment) Act, 2026 together enable the changes. Lok Sabha seats can rise from 543 to a maximum of 850, while state Assemblies can go from 500 to 650 members.",
+      "why_it_matters": "This could reshape India's Parliament and Assemblies, increasing representation and reserving one-third of seats for women, though the actual rollout depends on delimitation before the 2029 polls.",
+      "key_fact": "Constitution (107th Amendment) Act, 2026",
+      "source_url": "https://www.livemint.com/news/india/president-murmu-clears-3-laws-for-50-more-lok-sabha-seats-and-33-women-s-quota-what-changes-before-2029-polls-11797090356183.html",
+      "date": "2026-12-13",
+      "quiz": {
+        "q": "Which law provides the legal framework for increasing seats and 33% women's reservation?",
+        "options": [
+          "Constitution (107th Amendment) Act, 2026",
+          "Delimitation Act, 2026",
+          "Union Territories Laws (Amendment) Act, 2026",
+          "Representation of the People Act, 2026"
+        ],
+        "answer": 0,
+        "explain": "The Constitution (107th Amendment) Act, 2026, provides the framework for seat expansion and women's reservation."
+      },
+      "tags": [
+        "women's reservation",
+        "Lok Sabha",
+        "delimitation",
+        "constitutional amendment"
+      ]
+    },
+    {
+      "id": "news-2026-12-13-02",
+      "type": "news",
+      "category": "polity",
+      "headline": "Law Minister welcomes President's assent to 107th Constitutional Amendment",
+      "body": "Union Law Minister Arjun Ram Meghwal welcomed President Droupadi Murmu's assent to the Constitution (107th Amendment) Act, 2026, on December 12, 2026, calling it a historic milestone for women's empowerment. The Act paves the way for one-third reservation for women in the Lok Sabha and state Assemblies, including within SC and ST reserved seats. It builds on the 106th Amendment Act, 2023, known as Nari Shakti Vandan Adhiniyam, by providing a delimitation mechanism.",
+      "why_it_matters": "The law aims to strengthen women's political representation, which could lead to more diverse decision-making and policies reflecting women's priorities.",
+      "key_fact": "Constitution (107th Amendment) Act, 2026",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349060",
+      "date": "2026-12-13",
+      "quiz": {
+        "q": "Which earlier Act established the constitutional framework for women's reservation that the 107th Amendment advances?",
+        "options": [
+          "Constitution (106th Amendment) Act, 2023",
+          "Constitution (107th Amendment) Act, 2026",
+          "Delimitation Act, 2026",
+          "Union Territories Laws (Amendment) Act, 2026"
+        ],
+        "answer": 0,
+        "explain": "The 106th Amendment Act, 2023, also called Nari Shakti Vandan Adhiniyam, introduced the women's reservation framework."
+      },
+      "tags": [
+        "women's reservation",
+        "Constitution",
+        "Arjun Ram Meghwal",
+        "Nari Shakti Vandan Adhiniyam"
+      ]
+    },
+    {
+      "id": "news-2026-12-13-03",
+      "type": "news",
+      "category": "international",
+      "headline": "India and Canada conclude CEPA trade negotiations, target $48 billion trade",
+      "body": "India and Canada concluded negotiations for the Comprehensive Economic Partnership Agreement (CEPA) on December 12, 2026, aiming to boost bilateral trade to 70 billion Canadian dollars (about USD 48 billion) by 2030. Canada will eliminate tariffs on 97.77% of its tariff lines, while India offers preferential access on about 84% of its lines. The deal is expected to be formally signed next year during Canadian PM Mark Carney's visit to India.",
+      "why_it_matters": "The pact could lower prices and expand markets for Indian exporters in textiles, leather, gems and jewellery, pharmaceuticals, and benefit MSMEs and start-ups through new opportunities.",
+      "key_fact": "CEPA aims to boost India-Canada trade to USD 48 billion by 2030",
+      "source_url": "https://indianexpress.com/article/india/india-canada-conclude-48-billion-cepa-trade-pact-modi-mark-carney-ottawa-11003392/",
+      "date": "2026-12-13",
+      "quiz": {
+        "q": "What is the target bilateral trade value between India and Canada by 2030 under CEPA?",
+        "options": [
+          "70 billion Canadian dollars",
+          "50 billion Canadian dollars",
+          "48 billion Canadian dollars",
+          "97 billion Canadian dollars"
+        ],
+        "answer": 0,
+        "explain": "The article states the agreement is expected to boost bilateral trade to 70 billion Canadian dollars by 2030."
+      },
+      "tags": [
+        "India-Canada",
+        "CEPA",
+        "trade",
+        "tariffs"
+      ]
+    },
+    {
+      "id": "news-2026-12-13-04",
+      "type": "news",
+      "category": "international",
+      "headline": "Modi and Carney announce India-Canada trade deal, reset ties",
+      "body": "Prime Ministers Narendra Modi and Mark Carney announced the conclusion of CEPA negotiations on December 12, 2026, marking a new era in India-Canada ties after years of mistrust. Commerce Minister Piyush Goyal said the agreement will be operational within four to five months. The deal aims to reach 70 billion Canadian dollars in trade by 2030, with 12 other agreements covering defence, energy, technology, and people-to-people ties.",
+      "why_it_matters": "The reset in ties could restore trust and open avenues for cooperation in trade, security, and immigration, benefiting Indian professionals and students.",
+      "key_fact": "CEPA to be operational in four to five months",
+      "source_url": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece",
+      "date": "2026-12-13",
+      "quiz": {
+        "q": "According to Piyush Goyal, when will the India-Canada CEPA become operational?",
+        "options": [
+          "Within four to five months",
+          "By 2030",
+          "Immediately after signing",
+          "After the next general election"
+        ],
+        "answer": 0,
+        "explain": "Goyal said the agreement will be operational within four to five months after translations and approvals."
+      },
+      "tags": [
+        "India-Canada",
+        "CEPA",
+        "Modi",
+        "Carney"
+      ]
+    },
+    {
+      "id": "news-2026-12-13-05",
+      "type": "news",
+      "category": "international",
+      "headline": "MEA lists 20 outcomes from PM Modi's Canada visit, including CEPA",
+      "body": "The Ministry of External Affairs highlighted 20 outcomes from Prime Minister Narendra Modi's visit to Canada, including the CEPA trade deal, defence cooperation, nuclear energy, space, and migration. The two countries set a target of doubling bilateral trade to $50 billion by 2030. Other agreements include a joint task force on organised crime, maritime security cooperation, and a migration and mobility partnership. The visit marks a significant reset in ties after previous tensions.",
+      "why_it_matters": "These agreements could enhance India's economic and security cooperation with Canada, potentially leading to more jobs, technology transfer, and safer migration channels.",
+      "key_fact": "20 outcomes from PM Modi's Canada visit",
+      "source_url": "https://www.livemint.com/news/india/from-trade-deal-to-defence-cooperation-mea-highlights-20-major-outcomes-from-pm-modis-canada-visit-11797128861137.html",
+      "date": "2026-12-13",
+      "quiz": {
+        "q": "How many outcomes from PM Modi's Canada visit did the MEA highlight?",
+        "options": [
+          "20",
+          "12",
+          "15",
+          "25"
+        ],
+        "answer": 0,
+        "explain": "The Ministry of External Affairs highlighted 20 major outcomes from the visit."
+      },
+      "tags": [
+        "India-Canada",
+        "MEA",
+        "defence",
+        "trade"
+      ]
+    },
+    {
+      "id": "news-2026-12-13-06",
+      "type": "news",
+      "category": "international",
+      "headline": "India and Canada to deepen nuclear and energy partnership",
+      "body": "Prime Minister Narendra Modi and his Canadian counterpart Mark Carney met in Ottawa on December 12, 2026, and agreed to strengthen long-term cooperation in energy, including nuclear energy, uranium supplies, and small modular reactors. The Nuclear Cooperation Working Group will be elevated to the National Security Advisers' level, and a Joint Committee led by the NSAs has been established. This builds on a nine-year uranium supply agreement worth CAD 2.6 billion signed between Canada's Cameco and India's Department of Atomic Energy in March.",
+      "why_it_matters": "Nuclear cooperation with Canada can help India secure uranium supplies and advanced reactor technology, supporting its energy security and clean energy goals.",
+      "key_fact": "Nuclear Cooperation Working Group elevated to National Security Advisers' level",
+      "source_url": "https://www.thehindu.com/news/national/modi-says-india-canada-to-deepen-energy-partnership-eyes-greater-nuclear-cooperation/article71809016.ece",
+      "date": "2026-12-13",
+      "quiz": {
+        "q": "What institutional change did India and Canada announce regarding nuclear cooperation?",
+        "options": [
+          "Establishment of a Joint Committee led by National Security Advisers",
+          "Creation of a new bilateral nuclear regulatory body",
+          "Signing of a new uranium supply agreement",
+          "Formation of a joint task force on nuclear safety"
+        ],
+        "answer": 0,
+        "explain": "The article states that a Joint Committee led by the National Security Advisors of both countries has been established to take cooperation forward."
+      },
+      "tags": [
+        "India-Canada",
+        "nuclear energy",
+        "energy security"
+      ]
+    },
+    {
+      "id": "news-2026-12-13-07",
+      "type": "news",
+      "category": "economy",
+      "headline": "India secures higher FDI commitment from Canada than EFTA's $100 billion",
+      "body": "India has secured a unilateral foreign direct investment commitment from Canada under the India-Canada Comprehensive Economic Partnership Agreement (CEPA) that is significantly higher than the $100 billion pledged by the EFTA bloc, an official said. The CEPA negotiations concluded on December 12, 2026, and will roll out next year. The investment chapter follows the EFTA model, with safeguards allowing India to take remedial measures if targets are not met within 15 years, plus a 3-year grace period. Disputes will be resolved through a three-tier consultation mechanism.",
+      "why_it_matters": "Higher FDI commitments can boost investment, industrial growth, and job creation in India, strengthening economic ties with Canada.",
+      "key_fact": "India-Canada CEPA includes unilateral FDI commitment higher than EFTA's $100 billion",
+      "source_url": "https://www.thehindu.com/news/national/india-secures-higher-fdi-commitment-under-canada-trade-pact-than-eftas-100-bn-pledge/article71810370.ece",
+      "date": "2026-12-13",
+      "quiz": {
+        "q": "Under the India-Canada CEPA, what model is the investment chapter drafted on?",
+        "options": [
+          "EFTA model",
+          "New Zealand model",
+          "ASEAN model",
+          "USMCA model"
+        ],
+        "answer": 0,
+        "explain": "The article states that the investment chapter under CEPA is drafted on the EFTA model."
+      },
+      "tags": [
+        "India-Canada",
+        "FDI",
+        "trade agreement"
+      ]
+    },
+    {
+      "id": "news-2026-12-13-08",
+      "type": "news",
+      "category": "international",
+      "headline": "India, Canada to jointly counter terrorism; Modi backs Ottawa's Indo-Pacific role",
+      "body": "Prime Minister Narendra Modi and Canadian Prime Minister Mark Carney agreed on December 12, 2026, that India and Canada will work together against terrorism, extremism, and radicalisation. Modi also supported Canada's growing engagement in the Indo-Pacific, saying a free and open region is in both countries' shared interest. The visit is the first bilateral trip to Canada by an Indian Prime Minister since 2015. The remarks come amid India's concerns over pro-Khalistani elements on Canadian soil.",
+      "why_it_matters": "Cooperation on counter-terrorism is important for India's national security, especially regarding concerns over separatist activities abroad.",
+      "key_fact": "First bilateral visit to Canada by an Indian PM since 2015",
+      "source_url": "https://www.thehindu.com/news/national/modi-says-india-canada-to-work-together-against-terrorism-backs-ottawas-indo-pacific-role/article71809019.ece",
+      "date": "2026-12-13",
+      "quiz": {
+        "q": "When was the last bilateral visit by an Indian Prime Minister to Canada before this one?",
+        "options": [
+          "2015",
+          "2010",
+          "2018",
+          "2020"
+        ],
+        "answer": 0,
+        "explain": "The article notes that it is the first bilateral visit to Canada by an Indian Prime Minister since 2015."
+      },
+      "tags": [
+        "India-Canada",
+        "counter-terrorism",
+        "Indo-Pacific"
+      ]
+    },
+    {
+      "id": "news-2026-12-13-09",
+      "type": "news",
+      "category": "international",
+      "headline": "PM Modi to meet Trump, attend G20 Leaders' Meeting in US",
+      "body": "Prime Minister Narendra Modi is scheduled to reach Miami, United States, on December 13, 2026, for a three-day visit to attend the G20 Leaders' Meeting. US President Donald Trump confirmed he will hold a bilateral meeting with Modi on the sidelines. The visit follows Modi's trip to Canada, where he met Prime Minister Mark Carney. The US visit is the third leg of Modi's four-nation tour, which began in Prague and will conclude in Brussels. An announcement on India-US trade talks is also expected.",
+      "why_it_matters": "The G20 summit and bilateral meetings provide India a platform to discuss trade, investment, and global economic issues with world leaders.",
+      "key_fact": "PM Modi to attend G20 Leaders' Meeting in Miami, US",
+      "source_url": "https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece",
+      "date": "2026-12-13",
+      "quiz": {
+        "q": "Where is the G20 Leaders' Meeting being held that PM Modi is attending?",
+        "options": [
+          "Miami, United States",
+          "Toronto, Canada",
+          "Prague, Czech Republic",
+          "Brussels, Belgium"
+        ],
+        "answer": 0,
+        "explain": "The article states that PM Modi is scheduled to reach Miami, United States, for a three-day visit to attend the G20 Leaders' Meeting."
+      },
+      "tags": [
+        "G20",
+        "India-US",
+        "Modi tour"
+      ]
+    },
+    {
+      "id": "news-2026-12-13-10",
+      "type": "news",
+      "category": "international",
+      "headline": "Trump to meet Xi, sign Vietnam trade deal at G20 summit in Florida",
+      "body": "US President Donald Trump will sign a trade deal with Vietnam during the G20 Leaders' Summit 2026 in Florida. The signing is expected on Monday after Trump welcomes G20 leaders, alongside Vietnamese President To Lam. Trump will also meet Chinese President Xi Jinping for the fourth time this year, over dinner at his Miami-area golf course on Tuesday. No major negotiations are expected from the Trump-Xi meeting, according to the White House. An announcement on India-US trade talks may also be made.",
+      "why_it_matters": "Trade deals and US-China discussions at the G20 can influence global trade dynamics and have implications for India's exports and trade relations.",
+      "key_fact": "Trump to sign trade deal with Vietnam at G20 summit",
+      "source_url": "https://www.livemint.com/news/us-news/trump-to-meet-chinas-xi-jinping-sign-vietnam-trade-deal-during-two-day-g20-leaders-summit-in-florida-11797124546868.html",
+      "date": "2026-12-13",
+      "quiz": {
+        "q": "With which country will US President Donald Trump sign a trade deal during the G20 summit?",
+        "options": [
+          "Vietnam",
+          "China",
+          "India",
+          "Canada"
+        ],
+        "answer": 0,
+        "explain": "The article reports that Trump will sign a trade deal with Vietnam alongside Vietnamese President To Lam."
+      },
+      "tags": [
+        "G20",
+        "US-Vietnam",
+        "trade deal"
+      ]
+    },
+    {
+      "id": "news-2026-12-13-11",
+      "type": "news",
+      "category": "science",
+      "headline": "National Military Drone Technology Centre launched at IIT Kanpur",
+      "body": "Defence Minister Rajnath Singh and Uttar Pradesh Chief Minister Yogi Adityanath launched the National Military Drone Technology Centre (NMDTC) at IIT Kanpur during Vimansutram 2026. The Defence Ministry has approved an initial Rs 500 crore for the centre, which will bring together the armed forces, DRDO, defence agencies, industry, startups and academia to promote indigenous development of drones and counter-drone technologies.",
+      "why_it_matters": "It is a step towards self-reliance in defence technology, an area where India has so far depended heavily on imported systems and components.",
+      "key_fact": "Rs 500 crore initial funding for the drone centre",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349082",
+      "date": "2026-12-13",
+      "quiz": {
+        "q": "How much initial funding has the Defence Ministry approved for the National Military Drone Technology Centre?",
+        "options": [
+          "Rs 100 crore",
+          "Rs 250 crore",
+          "Rs 500 crore",
+          "Rs 1,000 crore"
+        ],
+        "answer": 2,
+        "explain": "The Defence Ministry approved an initial Rs 500 crore for the centre at IIT Kanpur."
+      },
+      "tags": [
+        "defence",
+        "drones",
+        "IIT Kanpur",
+        "self-reliance"
+      ]
+    },
+    {
+      "id": "news-2026-12-13-12",
+      "type": "news",
+      "category": "science",
+      "headline": "Bharat Forge-led consortium wins bid to build AMCA prototypes",
+      "body": "A consortium led by Bharat Forge, with BEML and Data Patterns, has won the bid to develop prototypes of the Advanced Medium Combat Aircraft (AMCA), India's first indigenous fifth-generation fighter jet. It will build five prototypes and a structural test specimen in a project of about Rs 15,000 crore, working with the Aeronautical Development Agency. This is the first time a private firm-led group is involved in making fighter jets in India.",
+      "why_it_matters": "The AMCA is meant to give India a stealth fighter of its own, and private-sector participation marks a shift away from HAL's monopoly on fighter manufacturing.",
+      "key_fact": "AMCA: indigenous fifth-generation stealth fighter, 25-tonne twin-engine",
+      "source_url": "https://indianexpress.com/article/explained/amca-india-fifth-generation-fighter-jet-bharat-forge-consortium-11002915/",
+      "date": "2026-12-13",
+      "quiz": {
+        "q": "What kind of aircraft is the AMCA?",
+        "options": [
+          "A transport aircraft",
+          "A fifth-generation stealth fighter jet",
+          "A trainer helicopter",
+          "An unmanned combat drone"
+        ],
+        "answer": 1,
+        "explain": "The AMCA is India's first indigenously made fifth-generation fighter jet, with stealth features."
+      },
+      "tags": [
+        "defence",
+        "AMCA",
+        "Bharat Forge",
+        "fighter jet"
+      ]
+    },
+    {
+      "id": "news-2026-12-13-13",
+      "type": "news",
+      "category": "international",
+      "headline": "Putin says Sarmat nuclear missile system now on combat duty",
+      "body": "Russian President Vladimir Putin told state television that Russia's nuclear-capable Sarmat intercontinental ballistic missile is now on combat duty after a successful test earlier in the year. Work on the heavy ICBM began in 2011 and it was first shown publicly in 2018. Putin has said its range exceeds 35,000 km and described its warhead yield as more than four times that of anything existing.",
+      "why_it_matters": "The Sarmat is part of Russia's strategic nuclear forces, and its deployment is relevant to global nuclear deterrence and arms-control debates.",
+      "key_fact": "Sarmat ICBM range said to exceed 35,000 km",
+      "source_url": "https://www.livemint.com/news/world/russia-now-has-sarmat-missile-system-on-combat-duty-putin-says-11797157376617.html",
+      "date": "2026-12-13",
+      "quiz": {
+        "q": "What is the Sarmat?",
+        "options": [
+          "A Russian submarine",
+          "A Russian intercontinental ballistic missile",
+          "A Russian fighter jet",
+          "A Russian air-defence system"
+        ],
+        "answer": 1,
+        "explain": "The Sarmat is a heavy, nuclear-capable Russian intercontinental ballistic missile system."
+      },
+      "tags": [
+        "Russia",
+        "nuclear",
+        "Sarmat",
+        "defence"
+      ]
+    },
+    {
+      "id": "news-2026-12-13-14",
+      "type": "news",
+      "category": "science",
+      "headline": "All 19 Haryana Nipah samples negative; Telangana cases rise to seven",
+      "body": "All 19 samples from Haryana's Sirsa district, collected after three residents who had travelled from Telangana died, have tested negative for Nipah virus at ICMR-NIV Pune. The deaths were linked to travel from Kagaznagar in Telangana, where an outbreak has spread across Jagtial and Karimnagar districts. Seven Nipah cases have been confirmed in Telangana as of December 12, while 300 of 307 samples tested returned negative.",
+      "why_it_matters": "Nipah is a zoonotic virus with a high fatality rate, so quick testing and contact tracing are key to stopping outbreaks before they spread.",
+      "key_fact": "Seven confirmed Nipah cases in Telangana",
+      "source_url": "https://www.thehindu.com/news/national/haryana/all-19-samples-from-haryanas-sirsa-test-negative-for-nipah-virus-official/article71807160.ece",
+      "date": "2026-12-13",
+      "quiz": {
+        "q": "How many Nipah cases have been confirmed in Telangana as of December 12?",
+        "options": [
+          "Three",
+          "Five",
+          "Seven",
+          "Nineteen"
+        ],
+        "answer": 2,
+        "explain": "The article reports seven confirmed infections in Telangana's Jagtial and Karimnagar districts."
+      },
+      "tags": [
+        "Nipah",
+        "health",
+        "Telangana",
+        "Haryana"
+      ]
+    },
+    {
+      "id": "news-2026-12-13-15",
+      "type": "news",
+      "category": "science",
+      "headline": "New turtle species fossil found in Karnataka predates India-Asia collision",
+      "body": "Scientists have described a new turtle species, Gokakeys eos, from fossils excavated near Upparahatti village in Belagavi district, Karnataka. The study, published in the Journal of Vertebrate Paleontology in November, says the find sheds light on how animals evolved on the Indian subcontinent around 66 million years ago, when it was still drifting across the Indian Ocean. The team suspects the turtles gathered at a small waterhole during a drought and were later buried by heavy rain.",
+      "why_it_matters": "Fossils from this period help explain how India's wildlife evolved while the landmass was an isolated island before it joined Asia.",
+      "key_fact": "New turtle species named Gokakeys eos",
+      "source_url": "https://www.thehindu.com/sci-tech/science/turtle-fossil-found-in-karnataka-is-from-before-india-was-part-of-asia/article71810417.ece",
+      "date": "2026-12-13",
+      "quiz": {
+        "q": "What is the name given to the newly described turtle species?",
+        "options": [
+          "Gokakeys eos",
+          "Upparahattia indica",
+          "Belagavium antiquus",
+          "Testudo karnatakaensis"
+        ],
+        "answer": 0,
+        "explain": "The species is named Gokakeys eos, after Gokak taluka where the fossil site is located."
+      },
+      "tags": [
+        "palaeontology",
+        "Karnataka",
+        "fossil",
+        "turtle"
+      ]
+    },
+    {
+      "id": "news-2026-12-13-16",
+      "type": "news",
+      "category": "science",
+      "headline": "Geminid meteor shower peaks on December 14 over India",
+      "body": "The Geminid meteor shower, one of the strongest annual showers, peaks around 7.30 pm IST on December 14, with the nights of December 13 to 15 offering the best viewing in India. NASA calls it one of the most reliable showers. Under clear, dark skies it can produce around 100-150 meteors an hour. No telescope is needed, and viewing is best around 2-3 am from a spot away from city lights.",
+      "why_it_matters": "It is a free, naked-eye sky event that anyone in India can watch, and knowing the timing and dark-sky tips helps in spotting meteors.",
+      "key_fact": "Geminids originate from debris of asteroid 3200 Phaethon",
+      "source_url": "https://indianexpress.com/article/india/geminid-meteor-shower-2026-india-when-where-to-watch-how-best-time-11003988/",
+      "date": "2026-12-13",
+      "quiz": {
+        "q": "Which object is the source of the Geminid meteor shower's debris?",
+        "options": [
+          "Comet Halley",
+          "Asteroid 3200 Phaethon",
+          "The Moon",
+          "Constellation Gemini's Castor star"
+        ],
+        "answer": 1,
+        "explain": "Unlike most meteor showers, the Geminids come from debris linked to the asteroid 3200 Phaethon, which orbits the Sun every 1.4 years."
+      },
+      "tags": [
+        "meteor shower",
+        "Geminids",
+        "astronomy",
+        "space"
+      ]
+    },
+    {
+      "id": "news-2026-12-13-17",
+      "type": "news",
+      "category": "polity",
+      "headline": "India invites Sri Lankan President Dissanayake as Republic Day 2027 chief guest",
+      "body": "India has invited Sri Lankan President Anura Kumara Dissanayake as chief guest for Republic Day celebrations on January 26, 2027. Sources said formal invitation and acceptance are underway and will be announced by New Delhi and Colombo. The chief guest choice reflects strategic, diplomatic and business considerations. If accepted, Dissanayake would be the third Sri Lankan leader to be chief guest, after Sirimavo Bandaranaike in 1974 and J R Jayewardene in 1988.",
+      "why_it_matters": "The Republic Day chief guest is a signal of India's diplomatic priorities, so the choice reflects the importance New Delhi places on ties with its neighbours.",
+      "key_fact": "Republic Day chief guest is invited annually for the January 26 parade",
+      "source_url": "https://indianexpress.com/article/india/sri-lankan-president-anura-kumara-dissanayake-invited-as-republic-day-chief-guest-11003676/",
+      "date": "2026-12-13",
+      "quiz": {
+        "q": "Which two Sri Lankan leaders were earlier Republic Day chief guests?",
+        "options": [
+          "Mahinda Rajapaksa and Ranil Wickremesinghe",
+          "Sirimavo Bandaranaike and J R Jayewardene",
+          "Chandrika Kumaratunga and Gotabaya Rajapaksa",
+          "Solomon Bandaranaike and Mahinda Rajapaksa"
+        ],
+        "answer": 1,
+        "explain": "Sri Lankan Prime Minister Sirimavo Bandaranaike (1974) and President J R Jayewardene (1988) were the last two Sri Lankan leaders invited as chief guests."
+      },
+      "tags": [
+        "Republic Day",
+        "diplomacy",
+        "Sri Lanka"
+      ]
+    },
+    {
+      "id": "news-2026-12-13-18",
+      "type": "news",
+      "category": "international",
+      "headline": "Dissanayake accepts invite as Republic Day 2027 chief guest",
+      "body": "Sri Lankan President Anura Kumara Dissanayake has accepted India's invitation to be chief guest at Republic Day 2027, Sri Lankan Foreign Minister Vijita Herath told The Hindu. He will travel to Delhi ahead of the January 26 parade. It is the third time a Sri Lankan leader has been invited, after Sirimavo Bandaranaike in 1974 and J R Jayawardene in 1988. India provided nearly $4 billion in support during Sri Lanka's 2022 economic crisis.",
+      "why_it_matters": "Closer India-Sri Lanka ties matter for regional security and trade, and India's support during Sri Lanka's economic crisis underpins the relationship.",
+      "key_fact": "India gave Sri Lanka nearly $4 billion in support during the 2022 crisis",
+      "source_url": "https://www.thehindu.com/news/national/sri-lankan-president-dissanayake-to-be-chief-guest-at-republic-day-2027/article71809997.ece",
+      "date": "2026-12-13",
+      "quiz": {
+        "q": "How much support did India provide Sri Lanka during its 2022 economic crisis?",
+        "options": [
+          "Nearly $4 billion",
+          "About $450 million",
+          "Around $40 billion",
+          "Roughly $400 million"
+        ],
+        "answer": 0,
+        "explain": "India provided nearly $4 billion in credit lines, currency swaps, grants and loans during Sri Lanka's 2022 economic crisis."
+      },
+      "tags": [
+        "Sri Lanka",
+        "diplomacy",
+        "Republic Day"
+      ]
+    },
+    {
+      "id": "news-2026-12-13-19",
+      "type": "news",
+      "category": "economy",
+      "headline": "India and Israel conclude third round of FTA talks in Jerusalem",
+      "body": "India and Israel concluded the third round of Free Trade Agreement negotiations, held in Jerusalem from December 6 to 9, after earlier rounds in New Delhi in February and July 2026. Talks covered goods and services, rules of origin, customs, intellectual property and digital trade, with cooperation explored in AI, agri-tech and advanced manufacturing. Market access, tariffs, services and IP remain key hurdles. A previous attempt stalled in 2013.",
+      "why_it_matters": "A trade deal could widen market access for Indian exporters and bring Israeli technology in farming, water and innovation to India.",
+      "key_fact": "Bilateral merchandise trade was $3.93 billion in FY26",
+      "source_url": "https://www.livemint.com/news/world/india-and-israel-conclude-third-round-of-fta-talks-what-are-key-negotiation-hurdles-and-what-could-a-trade-deal-unlock-11797096699283.html",
+      "date": "2026-12-13",
+      "quiz": {
+        "q": "India-Israel bilateral merchandise trade stood at what figure in FY26?",
+        "options": [
+          "$10.77 billion",
+          "$3.75 billion",
+          "$3.93 billion",
+          "$2.23 billion"
+        ],
+        "answer": 2,
+        "explain": "Trade declined from $10.77 billion in FY23 to $3.75 billion in FY25 and recovered to $3.93 billion in FY26."
+      },
+      "tags": [
+        "FTA",
+        "trade",
+        "Israel"
+      ]
+    },
+    {
+      "id": "news-2026-12-13-20",
+      "type": "news",
+      "category": "economy",
+      "headline": "India-EU FTA signing, inflation data and G20 summit this week",
+      "body": "India's November retail and wholesale inflation data are due Monday, with retail expected to rise to 6.3% from 6.1% in October. Prime Minister Narendra Modi's four-nation tour is set to culminate in Brussels on December 16 with the signing of the India-EU FTA, concluded on January 27 after nearly two decades of talks. Svatantra Microfin's IPO opens Wednesday, and the G20 leaders' summit convenes in Miami.",
+      "why_it_matters": "The India-EU FTA could give Indian exporters wider access to a major market, while inflation data shape interest rate expectations and household budgets.",
+      "key_fact": "EU to eliminate tariffs on 91.4% of its imports from India",
+      "source_url": "https://www.livemint.com/news/inflation-trade-data-food-prices-india-eu-fta-g20-leaders-summit-11797142221112.html",
+      "date": "2026-12-13",
+      "quiz": {
+        "q": "Under the India-EU FTA, the EU will eliminate tariffs on what share of its imports from India?",
+        "options": [
+          "51.4%",
+          "75%",
+          "91.4%",
+          "99%"
+        ],
+        "answer": 2,
+        "explain": "The EU will eliminate tariffs on 91.4% of its imports from India, with partial reductions extending coverage to nearly 99%."
+      },
+      "tags": [
+        "India-EU FTA",
+        "inflation",
+        "trade",
+        "G20"
+      ]
+    }
+  ]
+}
