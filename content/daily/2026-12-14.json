@@ -1,0 +1,555 @@
+{
+  "date": "2026-12-14",
+  "cards": [
+    {
+      "id": "news-2026-12-14-01",
+      "type": "news",
+      "category": "polity",
+      "headline": "Rajasthan passes UCC Bill, becomes fifth state to adopt it",
+      "body": "Rajasthan on Monday became the fifth state to pass a Uniform Civil Code Bill, joining Uttarakhand, Gujarat, Assam and Madhya Pradesh. The BJP is pushing state-specific UCC legislation instead of a single common law through Parliament, following Prime Minister Narendra Modi's call for a \"secular civil code\". Uttarakhand remains the only state where the code is currently in force.",
+      "why_it_matters": "A Uniform Civil Code would replace personal laws governing marriage, divorce and inheritance for all citizens regardless of religion, so state-level UCC laws directly affect family and property matters.",
+      "key_fact": "Five states have passed UCC legislation",
+      "source_url": "https://indianexpress.com/article/india/india-news-live-updates-14-december-2026-delhi-mumbai-weather-breaking-news-g20-modi-trump-miami-udaipur-microsoft-outage-indigo-cancellation-11004669/",
+      "date": "2026-12-14",
+      "quiz": {
+        "q": "How many states have passed Uniform Civil Code legislation, according to the report?",
+        "options": [
+          "Three",
+          "Four",
+          "Five",
+          "Seven"
+        ],
+        "answer": 2,
+        "explain": "Rajasthan became the fifth state to pass a UCC Bill, after Uttarakhand, Gujarat, Assam and Madhya Pradesh."
+      },
+      "tags": [
+        "UCC",
+        "Rajasthan",
+        "Law"
+      ]
+    },
+    {
+      "id": "news-2026-12-14-02",
+      "type": "news",
+      "category": "environment",
+      "headline": "Supreme Court orders closure of 198 tanneries polluting Palar river",
+      "body": "The Supreme Court pulled up the Tamil Nadu Pollution Control Board for failing to curb pollution of the Palar river in Vellore district, saying the river \"seems to be completely dead\". The Bench of Justices J.B. Pardiwala and K. Vinod Chandran directed the Board to immediately issue closure orders against 198 tanneries found violating environmental laws, and noted a dry riverbed is also damaged by effluents.",
+      "why_it_matters": "The Palar is a water source for 30 towns and 50 villages, so the ruling shows courts can hold both polluting industries and regulators accountable for environmental harm.",
+      "key_fact": "198 tanneries ordered closed by Supreme Court",
+      "source_url": "https://www.thehindu.com/news/national/sc-slams-tamil-nadu-pollution-board-orders-immediate-closure-of-198-tanneries-polluting-palar-river/article71813836.ece",
+      "date": "2026-12-14",
+      "quiz": {
+        "q": "How many tanneries did the Supreme Court direct the TNPCB to close?",
+        "options": [
+          "98",
+          "150",
+          "198",
+          "281"
+        ],
+        "answer": 2,
+        "explain": "The court directed closure orders against 198 tanneries found violating environmental laws."
+      },
+      "tags": [
+        "Supreme Court",
+        "Pollution",
+        "Tamil Nadu"
+      ]
+    },
+    {
+      "id": "news-2026-12-14-03",
+      "type": "news",
+      "category": "international",
+      "headline": "PM Modi arrives in Miami for G20 Summit, trade talks expected",
+      "body": "Prime Minister Narendra Modi arrived in Miami for a three-day visit to attend the G20 Leaders' Summit at the invitation of U.S. President Donald Trump, with a bilateral trade deal anticipated. Modi is likely to meet Trump on the margins of the two-day summit at the Trump National Doral golf resort. He will speak on growth, energy abundance and innovation.",
+      "why_it_matters": "India's trade terms with the US affect export prices and jobs in sectors like textiles and pharmaceuticals, so a bilateral deal is watched closely by ordinary consumers and businesses.",
+      "key_fact": "G20 Summit held in Miami",
+      "source_url": "https://www.thehindu.com/news/international/pm-modi-arrives-in-miami-for-g20-meeting-trump-tete-a-tete-also-on-cards/article71811807.ece",
+      "date": "2026-12-14",
+      "quiz": {
+        "q": "Which country's President invited PM Modi to the G20 Leaders' Summit in Miami?",
+        "options": [
+          "Canada",
+          "France",
+          "United States",
+          "Brazil"
+        ],
+        "answer": 2,
+        "explain": "The article says Modi arrived at the invitation of U.S. President Donald Trump, who hosted the summit in Miami."
+      },
+      "tags": [
+        "G20",
+        "Modi",
+        "Trade"
+      ]
+    },
+    {
+      "id": "news-2026-12-14-04",
+      "type": "news",
+      "category": "international",
+      "headline": "India and Canada announce CEPA trade deal, 12 MoUs signed",
+      "body": "Prime Minister Narendra Modi and Canadian Prime Minister Mark Carney announced the conclusion of negotiations on a Comprehensive Economic Partnership Agreement. Commerce Minister Piyush Goyal said it will be operational within four to five months. Canada's release said CEPA will eliminate or reduce tariff and non-tariff barriers on over 95% of trade, alongside 12 agreements and MoUs.",
+      "why_it_matters": "CEPA opens new export opportunities for Indian textiles, leather, gems, pharmaceuticals and MSMEs, potentially creating jobs and lowering costs for consumers.",
+      "key_fact": "India-Canada CEPA on over 95% of trade",
+      "source_url": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece",
+      "date": "2026-12-14",
+      "quiz": {
+        "q": "Under the India-Canada CEPA, tariff and non-tariff barriers will be eliminated or reduced on what share of trade?",
+        "options": [
+          "Over 70%",
+          "Over 85%",
+          "Over 95%",
+          "100%"
+        ],
+        "answer": 2,
+        "explain": "Carney's office said CEPA will eliminate or reduce tariff and non-tariff barriers on over 95% of trade once fully implemented."
+      },
+      "tags": [
+        "CEPA",
+        "Canada",
+        "Trade"
+      ]
+    },
+    {
+      "id": "news-2026-12-14-05",
+      "type": "news",
+      "category": "economy",
+      "headline": "India's overall exports rise 10.22% to $79.48 billion in November",
+      "body": "India's overall exports, including merchandise and services, are estimated to have risen 10.22% year-on-year to $79.48 billion in November 2026, against $72.11 billion a year earlier. Imports grew faster to $113.02 billion, widening the overall trade deficit to $33.54 billion from $7.74 billion. Petroleum and electronic goods recorded strong export growth.",
+      "why_it_matters": "A widening trade deficit indicates India is importing far more than it exports, which can put pressure on the rupee and the broader economy.",
+      "key_fact": "Overall trade deficit $33.54 billion in November",
+      "source_url": "https://www.livemint.com/economy/india-overall-exports-rise-10-22-percent-to-79-48-billion-in-november-trade-deficit-widens-to-33-54-billion-11797248598001.html",
+      "date": "2026-12-14",
+      "quiz": {
+        "q": "What was India's overall trade deficit in November 2026, according to the government data?",
+        "options": [
+          "$7.74 billion",
+          "$16.09 billion",
+          "$33.54 billion",
+          "$79.48 billion"
+        ],
+        "answer": 2,
+        "explain": "The overall trade deficit widened to $33.54 billion in November 2026, compared with $7.74 billion a year earlier."
+      },
+      "tags": [
+        "Exports",
+        "Trade Deficit",
+        "Economy"
+      ]
+    },
+    {
+      "id": "news-2026-12-14-06",
+      "type": "news",
+      "category": "economy",
+      "headline": "Retail inflation rises to 25-month high of 6.2% in November",
+      "body": "Consumer price index-based retail inflation rose to 6.2% in November 2026, a 25-month high, after 6.1% in October. It was the second straight month above the RBI's 6% upper tolerance threshold. Food and beverages inflation rose to 8.6%, a series high, while transport and restaurant inflation also hit series highs. Wholesale inflation stayed at 11.9%.",
+      "why_it_matters": "Retail inflation above 6% matters to households because it directly affects the cost of everyday purchases, and it influences the RBI's decisions on interest rates and EMIs.",
+      "key_fact": "Retail inflation 6.2% in November 2026",
+      "source_url": "https://www.thehindu.com/business/Economy/retail-inflation-rises-to-617-in-november/article71813746.ece",
+      "date": "2026-12-14",
+      "quiz": {
+        "q": "What was the retail inflation rate in November 2026, according to the CPI data?",
+        "options": [
+          "5.8%",
+          "6.1%",
+          "6.2%",
+          "8.6%"
+        ],
+        "answer": 2,
+        "explain": "CPI-based retail inflation hit a 25-month high of 6.2% in November 2026."
+      },
+      "tags": [
+        "inflation",
+        "CPI",
+        "economy",
+        "RBI"
+      ]
+    },
+    {
+      "id": "news-2026-12-14-07",
+      "type": "news",
+      "category": "economy",
+      "headline": "WPI inflation eases to 11.92% in November on food, fuel relief",
+      "body": "Wholesale Price Index-based inflation eased to 11.92% in November 2026, from 12.3% in October, as food and fuel prices softened. Food articles inflation fell to 7.81% from 8.26%, and fuel and power eased to 31.22% from 32.84%. However, non-food articles inflation rose to 13.85% from 11.69%. WPI data is released by the Ministry of Commerce and Industry.",
+      "why_it_matters": "WPI tracks price changes before they reach consumers, so easing wholesale inflation can signal relief for retail prices in the coming months.",
+      "key_fact": "WPI inflation 11.92% in November 2026",
+      "source_url": "https://www.thehindu.com/business/Economy/wpi-inflation-eases-to-1192-in-november/article71813090.ece",
+      "date": "2026-12-14",
+      "quiz": {
+        "q": "Which rate eased to 11.92% in November 2026?",
+        "options": [
+          "Retail inflation (CPI)",
+          "Wholesale inflation (WPI)",
+          "Fuel inflation",
+          "Projected GDP growth"
+        ],
+        "answer": 1,
+        "explain": "The Wholesale Price Index-based inflation eased to 11.92% in November 2026."
+      },
+      "tags": [
+        "inflation",
+        "WPI",
+        "economy"
+      ]
+    },
+    {
+      "id": "news-2026-12-14-08",
+      "type": "news",
+      "category": "economy",
+      "headline": "India's April-November exports estimated at US$645.07 billion, up 15.26%",
+      "body": "India's total exports of goods and services for April-November 2026-27 are estimated at US$645.07 billion, up 15.26% from US$559.69 billion in the same period of 2025-26. For November 2026, combined exports were estimated at US$79.48 billion, up 10.22% year-on-year. Total imports were estimated at US$113.02 billion, up 41.53%. Service sector data is estimated as RBI's latest data is for October.",
+      "why_it_matters": "Trade figures show how India's exports are performing against global demand, and a widening import bill affects the overall trade deficit.",
+      "key_fact": "April-November 2026-27 exports: US$645.07 billion",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349517",
+      "date": "2026-12-14",
+      "quiz": {
+        "q": "What was India's estimated total exports (goods and services) for April-November 2026-27?",
+        "options": [
+          "US$559.69 billion",
+          "US$645.07 billion",
+          "US$774.62 billion",
+          "US$79.48 billion"
+        ],
+        "answer": 1,
+        "explain": "Exports for April-November 2026-27 were estimated at US$645.07 billion, up 15.26%."
+      },
+      "tags": [
+        "trade",
+        "exports",
+        "economy"
+      ]
+    },
+    {
+      "id": "news-2026-12-14-09",
+      "type": "news",
+      "category": "international",
+      "headline": "Trump says India-US trade talks 'very close' ahead of PM Modi meeting",
+      "body": "President Donald Trump said the US and India are getting 'very close' to a trade agreement, speaking ahead of the G20 Summit and a meeting with Prime Minister Narendra Modi. India and the US launched negotiations for a Bilateral Trade Agreement on February 13, 2025, aiming to more than double bilateral trade to US$500 billion by 2030 under Mission 500. An interim agreement framework was finalised in February.",
+      "why_it_matters": "A trade deal could change tariffs on Indian exports, affecting exporters, jobs and prices of imported goods for ordinary Indians.",
+      "key_fact": "Mission 500: US$500 billion bilateral trade by 2030",
+      "source_url": "https://www.livemint.com/news/india/indiaus-trade-deal-donald-trump-says-negotiations-getting-very-close-ahead-of-meeting-with-pm-narendra-modi-11797212751077.html",
+      "date": "2026-12-14",
+      "quiz": {
+        "q": "Under the Mission 500 target, what bilateral India-US trade level is aimed for by 2030?",
+        "options": [
+          "US$100 billion",
+          "US$250 billion",
+          "US$500 billion",
+          "US$1 trillion"
+        ],
+        "answer": 2,
+        "explain": "India and the US seek to more than double bilateral trade to US$500 billion by 2030 under Mission 500."
+      },
+      "tags": [
+        "India-US",
+        "trade deal",
+        "tariffs"
+      ]
+    },
+    {
+      "id": "news-2026-12-14-10",
+      "type": "news",
+      "category": "geography",
+      "headline": "5.8-magnitude quake in northwest China kills 62, injures 124",
+      "body": "A 5.8-magnitude earthquake struck Huining County in Gansu Province and neighbouring Ningxia Hui Autonomous Region of northwest China at 5:13 a.m. on Monday, December 14, 2026. At least 62 people were killed and 124 injured. The quake was at a depth of 10 kilometres. President Xi Jinping ordered all-out rescue efforts amid freezing temperatures, with snow hampering operations.",
+      "why_it_matters": "The earthquake highlights the region's seismic vulnerability and shows how winter weather can worsen rescue challenges after disasters.",
+      "key_fact": "5.8-magnitude quake at 10 km depth",
+      "source_url": "https://www.thehindu.com/news/international/many-people-dead-in-china-earthquake-death-toll/article71812676.ece",
+      "date": "2026-12-14",
+      "quiz": {
+        "q": "What was the magnitude of the earthquake that struck northwest China on December 14, 2026?",
+        "options": [
+          "4.8",
+          "5.8",
+          "6.8",
+          "7.2"
+        ],
+        "answer": 1,
+        "explain": "The quake, which hit Gansu and Ningxia, had a magnitude of 5.8."
+      },
+      "tags": [
+        "China",
+        "earthquake",
+        "disaster"
+      ]
+    },
+    {
+      "id": "news-2026-12-14-11",
+      "type": "news",
+      "category": "states",
+      "headline": "Chinakuri coal mine explosion kills two; 48 workers trapped",
+      "body": "Two workers died and 48 remained trapped inside Chinakuri No 3 colliery of Eastern Coalfields Ltd in Paschim Bardhaman, West Bengal, after an explosion on Sunday evening during the second shift. Of 82 workers on duty, five were rescued, two fatally. The ventilation fan was restored, letting rescuers advance from six to 13 pillars out of 32. IAF, NDRF and WCL teams were deployed.",
+      "why_it_matters": "Underground coal mine accidents are a recurring safety concern in India, where thousands work in collieries, and the response tests disaster management readiness.",
+      "key_fact": "Chinakuri No 3 colliery, Eastern Coalfields Ltd, West Bengal",
+      "source_url": "https://www.livemint.com/news/india/bengal-coal-mine-explosion-death-toll-killed-in-powerful-workers-trapped-rescue-operation-gathers-pace-11797212580988.html",
+      "date": "2026-12-14",
+      "quiz": {
+        "q": "Which company operates the Chinakuri No 3 colliery where the explosion occurred?",
+        "options": [
+          "Bharat Coking Coal Limited",
+          "Eastern Coalfields Ltd",
+          "Central Coalfields Limited",
+          "Western Coalfields Limited"
+        ],
+        "answer": 1,
+        "explain": "The article states that the mine is Chinakuri No 3 colliery of Eastern Coalfields Ltd (ECL), run by a private firm under an MDO arrangement."
+      },
+      "tags": [
+        "coal mine",
+        "West Bengal",
+        "rescue",
+        "ECL"
+      ]
+    },
+    {
+      "id": "news-2026-12-14-12",
+      "type": "news",
+      "category": "states",
+      "headline": "Jharkhand sends rescue teams as Chinakuri mine toll rises",
+      "body": "Jharkhand dispatched a team from Dhanbad with ambulances and medical staff to the Chinakuri coal mine in West Bengal, where workers remain trapped after Sunday's explosion. Police arrested two officials of the private company running the mine on negligence charges. The IAF airlifted a specialised mine rescue team from Nagpur. High carbon monoxide and methane levels hampered rescue, though a restored ventilation fan helped teams advance.",
+      "why_it_matters": "Interceptor rescue speed and accountability after industrial disasters affect worker safety and public trust in mining regulation across states.",
+      "key_fact": "Two officials of the private operator arrested for negligence",
+      "source_url": "https://indianexpress.com/article/india/bengal-coal-mine-explosion-live-updates-death-toll-workes-trapped-in-paschim-bardhaman-news-suvendu-adhikari-11004644/",
+      "date": "2026-12-14",
+      "quiz": {
+        "q": "Why were two officials of the private company running the Chinakuri mine arrested?",
+        "options": [
+          "For obstructing the rescue operation",
+          "On charges of negligence",
+          "For illegal mining without permits",
+          "For tampering with ventilation records"
+        ],
+        "answer": 1,
+        "explain": "Police told PTI that the two officials were arrested by Kulti police on charges of negligence."
+      },
+      "tags": [
+        "rescue",
+        "coal mine",
+        "West Bengal",
+        "negligence"
+      ]
+    },
+    {
+      "id": "news-2026-12-14-13",
+      "type": "news",
+      "category": "science",
+      "headline": "National Military Drone Technology Hub inaugurated at IIT-Kanpur",
+      "body": "Defence Minister Rajnath Singh and Uttar Pradesh Chief Minister Yogi Adityanath inaugurated the National Military Drone Technology Hub at IIT-Kanpur. The hub will bring together the Armed Forces, DRDO, industry, start-ups and academia for indigenous drone and counter-drone development. The Ministry of Defence sanctioned initial funding of Rs 500 crore. Singh stressed self-reliance in critical components and standardisation across the three services.",
+      "why_it_matters": "Drones are reshaping modern warfare, so an indigenous hub matters for India's defence self-reliance and for the technology ecosystem around Kanpur.",
+      "key_fact": "Rs 500 crore initial funding for the drone hub",
+      "source_url": "https://indianexpress.com/article/india/rajnath-singh-yogi-adityanath-inaugurate-national-military-drone-technology-hub-iit-kanpur-500-crore-11004160/",
+      "date": "2026-12-14",
+      "quiz": {
+        "q": "How much initial funding has the Ministry of Defence sanctioned for the National Military Drone Technology Hub?",
+        "options": [
+          "Rs 100 crore",
+          "Rs 250 crore",
+          "Rs 500 crore",
+          "Rs 1,000 crore"
+        ],
+        "answer": 2,
+        "explain": "The Ministry of Defence's statement said it has sanctioned initial funding of Rs 500 crore for the hub."
+      },
+      "tags": [
+        "defence",
+        "drones",
+        "IIT Kanpur",
+        "self-reliance"
+      ]
+    },
+    {
+      "id": "news-2026-12-14-14",
+      "type": "news",
+      "category": "science",
+      "headline": "Geminid meteor shower peaks on December 14 over India",
+      "body": "The annual Geminid meteor shower will peak around December 14, with skywatchers in India able to see increasing activity on the night of December 13-14 and the predicted maximum at about 7.30 pm IST on December 14. Under clear, dark skies, 40 to 50 meteors an hour can be seen. A waxing crescent Moon sets early, reducing moonlight interference. The Geminids are named after the constellation Gemini.",
+      "why_it_matters": "The Geminids are among the most reliable annual meteor showers, making this a good, easily accessible skywatching event for the general public.",
+      "key_fact": "Geminid peak around 7.30 pm IST on December 14",
+      "source_url": "https://www.thehindu.com/news/national/tamil-nadu/geminid-meteor-shower-to-light-up-the-night-sky-today-tomorrow/article71808130.ece",
+      "date": "2026-12-14",
+      "quiz": {
+        "q": "Which constellation gives the Geminid meteor shower its name?",
+        "options": [
+          "Orion",
+          "Gemini",
+          "Perseus",
+          "Leo"
+        ],
+        "answer": 1,
+        "explain": "The article states the Geminids are named after the constellation Gemini, also known as the Twins."
+      },
+      "tags": [
+        "astronomy",
+        "meteor shower",
+        "India"
+      ]
+    },
+    {
+      "id": "news-2026-12-14-15",
+      "type": "news",
+      "category": "science",
+      "headline": "IIA study explains apparent spinning of solar spicules",
+      "body": "Scientists from the Indian Institute of Astrophysics and Australia used numerical simulations to study spicules, narrow jets of magnetised plasma ejected from the chromosphere. They found that rather than being isolated rotating cylinders, the dense plasma can form extended, pleated, curtain-like structures whose motion appears as spinning or braiding when viewed in projection. The simulations used supercomputers in India and the UK.",
+      "why_it_matters": "Spicules contribute mass to the solar wind, which influences space environment near Earth, so understanding them improves space weather knowledge.",
+      "key_fact": "Spicules are jets of magnetised plasma from the chromosphere",
+      "source_url": "https://www.thehindu.com/todays-paper/tp-national/tp-karnataka/iia-study-finds-why-jet-like-structures-in-the-suns-atmosphere-often-appear-to-spin-rapidly/article71810871.ece",
+      "date": "2026-12-14",
+      "quiz": {
+        "q": "What are spicules, as described in the study?",
+        "options": [
+          "Dark patches on the sun's visible surface",
+          "Narrow jets of magnetised plasma from the chromosphere",
+          "Coronal mass ejections from sunspots",
+          "Rings of plasma around the solar equator"
+        ],
+        "answer": 1,
+        "explain": "The article defines spicules as narrow jets of magnetised plasma ejected from the chromosphere, a layer above the sun's visible surface."
+      },
+      "tags": [
+        "science",
+        "sun",
+        "astrophysics",
+        "IIA"
+      ]
+    },
+    {
+      "id": "news-2026-12-14-16",
+      "type": "news",
+      "category": "science",
+      "headline": "New turtle species fossil found in Karnataka",
+      "body": "Scientists have identified a new turtle species, Gokakeys eos, from fossils excavated near Upparahatti village in Belagavi district, Karnataka. The study, published in the Journal of Vertebrate Paleontology in November, says the find sheds light on animal evolution on the Indian subcontinent around 66 million years ago, when it was still drifting across what is now the Indian Ocean. The team suspects the turtles gathered in a small waterhole during a drought and were later buried by heavy rainfall.",
+      "why_it_matters": "This fossil discovery helps scientists understand how life evolved on the Indian landmass before it collided with Asia.",
+      "key_fact": "Gokakeys eos, turtle species from 66 million years ago",
+      "source_url": "https://www.thehindu.com/sci-tech/science/turtle-fossil-found-in-karnataka-is-from-before-india-was-part-of-asia/article71810417.ece",
+      "date": "2026-12-14",
+      "quiz": {
+        "q": "What is the name of the newly discovered turtle species?",
+        "options": [
+          "Gokakeys eos",
+          "Upparahatti turtlus",
+          "Belagavi chelonius",
+          "Karnataka emys"
+        ],
+        "answer": 0,
+        "explain": "The species was named Gokakeys eos, after Gokak taluka where the fossil was found."
+      },
+      "tags": [
+        "fossil",
+        "turtle",
+        "Karnataka",
+        "paleontology"
+      ]
+    },
+    {
+      "id": "news-2026-12-14-17",
+      "type": "news",
+      "category": "sports",
+      "headline": "Kohli hits 56th ODI hundred, surpasses Tendulkar's List A record",
+      "body": "Virat Kohli scored his 56th ODI century during the first ODI against Sri Lanka in Visakhapatnam on December 13, 2026. It was his 61st List A hundred, surpassing Sachin Tendulkar's 60 centuries in the 50-over format. Kohli reached the landmark with a six off spinner Dunith Wellalage and eventually fell for 136 off 96 balls. Tendulkar still holds the record for most international centuries (100).",
+      "why_it_matters": "Kohli's record-breaking century is a major milestone in Indian cricket and places him among the sport's greatest run-scorers.",
+      "key_fact": "Kohli's 61st List A hundred surpasses Tendulkar's 60",
+      "source_url": "https://www.thehindu.com/sport/cricket/kohli-scores-56th-odi-hundred-surpasses-tendulkars-record/article71810621.ece",
+      "date": "2026-12-14",
+      "quiz": {
+        "q": "How many List A hundreds has Virat Kohli now scored, surpassing Sachin Tendulkar?",
+        "options": [
+          "56",
+          "60",
+          "61",
+          "87"
+        ],
+        "answer": 2,
+        "explain": "Kohli's 61st List A century took him past Tendulkar's 60 in the 50-over format."
+      },
+      "tags": [
+        "cricket",
+        "Virat Kohli",
+        "ODI",
+        "record"
+      ]
+    },
+    {
+      "id": "news-2026-12-14-18",
+      "type": "news",
+      "category": "sports",
+      "headline": "Bellana Bhargavi wins Khelo India Youth Games gold with single lifts",
+      "body": "Andhra Pradesh's Bellana Bhargavi won gold at the Khelo India Youth Games in Hyderabad with a single attempt each in snatch (74 kg) and clean and jerk (93 kg), for a combined 167 kg. Silver medallist Sartham Chummi managed 145 kg. Her uncle, Valluri Srinivasa Rao, said he advised her to pace herself ahead of upcoming championships. Weightlifting runs in the family, with Srinivasa Rao winning bronze at the 2010 Commonwealth Games.",
+      "why_it_matters": "Bhargavi's win highlights grassroots sporting talent nurtured through events like the Khelo India Youth Games.",
+      "key_fact": "167 kg total, Khelo India Youth Games gold",
+      "source_url": "https://www.thehindu.com/sport/one-lift-each-one-gold-bellana-bhargavis-khelo-india-youth-games-win/article71813679.ece",
+      "date": "2026-12-14",
+      "quiz": {
+        "q": "What total weight did Bellana Bhargavi lift to win gold at the Khelo India Youth Games?",
+        "options": [
+          "145 kg",
+          "167 kg",
+          "74 kg",
+          "93 kg"
+        ],
+        "answer": 1,
+        "explain": "Bhargavi lifted 74 kg in snatch and 93 kg in clean and jerk, for a combined 167 kg."
+      },
+      "tags": [
+        "weightlifting",
+        "Khelo India",
+        "Andhra Pradesh",
+        "sports"
+      ]
+    },
+    {
+      "id": "news-2026-12-14-19",
+      "type": "news",
+      "category": "sports",
+      "headline": "Delhi High Court allows Vinesh Phogat to compete in Haryana State trials",
+      "body": "The Delhi High Court on Sunday allowed wrestler Vinesh Phogat to participate in the Haryana State trials after she moved an urgent plea. Vinesh was suspended for six months on disciplinary grounds by the Wrestling Federation of India. The trials, originally set for Monday, were postponed to Wednesday by the Haryana association. On October 29, the court had asked the WFI to decide on the pending show-cause notice within two weeks.",
+      "why_it_matters": "The case tests how national sports federations exercise disciplinary powers and the role of courts in protecting athletes' right to compete.",
+      "key_fact": "Vinesh Phogat suspended for six months by WFI",
+      "source_url": "https://www.thehindu.com/sport/wrestling-delhi-high-court-permits-vinesh-phogat-to-participate-in-state-trials/article71811426.ece",
+      "date": "2026-12-14",
+      "quiz": {
+        "q": "Which body suspended Vinesh Phogat for six months on disciplinary grounds?",
+        "options": [
+          "Haryana State Wrestling Association",
+          "Delhi High Court",
+          "Wrestling Federation of India",
+          "Sports Authority of India"
+        ],
+        "answer": 2,
+        "explain": "The Wrestling Federation of India suspended Vinesh for six months on disciplinary grounds."
+      },
+      "tags": [
+        "wrestling",
+        "Vinesh Phogat",
+        "Delhi High Court",
+        "WFI"
+      ]
+    },
+    {
+      "id": "news-2026-12-14-20",
+      "type": "news",
+      "category": "sports",
+      "headline": "KL Rahul appointed Delhi Capitals captain for IPL 2027",
+      "body": "Senior batter K.L. Rahul was appointed captain of Delhi Capitals for the 2027 Indian Premier League season on December 14, 2026, taking over from all-rounder Axar Patel. Rahul, 34, has represented multiple franchises but has been with Delhi for the past two seasons. He said leading the franchise was a huge honour and pledged to create the right environment and play positive cricket.",
+      "why_it_matters": "Captaincy changes in IPL franchises are closely followed by fans and can shape a team's strategy and performance in the league.",
+      "key_fact": "KL Rahul named Delhi Capitals captain for IPL 2027",
+      "source_url": "https://www.thehindu.com/sport/cricket/kl-rahul-named-delhi-capitals-captain-for-ipl-2027/article71813686.ece",
+      "date": "2026-12-14",
+      "quiz": {
+        "q": "Who did KL Rahul replace as Delhi Capitals captain for IPL 2027?",
+        "options": [
+          "Rishabh Pant",
+          "Axar Patel",
+          "Shubman Gill",
+          "Rohit Sharma"
+        ],
+        "answer": 1,
+        "explain": "Rahul took over the leadership reins from all-rounder Axar Patel."
+      },
+      "tags": [
+        "IPL",
+        "Delhi Capitals",
+        "KL Rahul",
+        "cricket"
+      ]
+    }
+  ]
+}
