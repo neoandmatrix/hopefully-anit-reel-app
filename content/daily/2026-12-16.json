@@ -1,0 +1,560 @@
+{
+  "date": "2026-12-16",
+  "cards": [
+    {
+      "id": "news-2026-12-16-01",
+      "type": "news",
+      "category": "international",
+      "headline": "India and U.S. reach interim trade deal framework",
+      "body": "India and the U.S. announced they have reached a \"substantial conclusion\" in talks for an Interim Bilateral Trade Agreement. Commerce Minister Piyush Goyal and U.S. Trade Representative Jamieson Greer signed a 152-word joint statement on the sidelines of the G20 summit in Florida, with PM Modi and President Trump present. Both sides will now begin internal processes before signature, with no timeline fixed.",
+      "why_it_matters": "A trade deal with the U.S., India's largest export destination, can affect tariffs, jobs and prices across sectors like agriculture, MSMEs and start-ups.",
+      "key_fact": "U.S.-India Bilateral Trade Agreement talks launched February 13, 2025",
+      "source_url": "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece",
+      "date": "2026-12-16",
+      "quiz": {
+        "q": "When did India and the U.S. launch negotiations for a Bilateral Trade Agreement?",
+        "options": [
+          "February 7, 2026",
+          "February 13, 2025",
+          "December 14, 2026",
+          "November 2024"
+        ],
+        "answer": 1,
+        "explain": "The joint statement recalled that Trump and Modi launched the BTA negotiations on February 13, 2025."
+      },
+      "tags": [
+        "trade",
+        "India-US",
+        "exports",
+        "G20"
+      ]
+    },
+    {
+      "id": "news-2026-12-16-02",
+      "type": "news",
+      "category": "international",
+      "headline": "India and EU to sign free trade agreement in Brussels",
+      "body": "India and the European Union will formally sign their free trade agreement in Brussels on December 16, during Prime Minister Narendra Modi's visit to Belgium. The pact gives Indian exporters preferential access to the 27-member bloc, with tariff concessions covering over 99% of India's exports by trade value. Textiles, leather, footwear, gems and jewellery are expected to benefit.",
+      "why_it_matters": "With duty-free access covering most Indian exports, sectors like textiles and leather could see higher shipments and employment in the EU market.",
+      "key_fact": "India-EU FTA to be signed in Brussels on December 16",
+      "source_url": "https://www.livemint.com/economy/india-eu-formally-sign-fta-brussels-16-december-11797347646733.html",
+      "date": "2026-12-16",
+      "quiz": {
+        "q": "Where and when is India's free trade agreement with the EU scheduled to be signed?",
+        "options": [
+          "New Delhi, on December 16",
+          "Brussels, on December 16",
+          "Brussels, in January 2026",
+          "Doral, on December 14"
+        ],
+        "answer": 1,
+        "explain": "The article says the formal signing is scheduled in Brussels on Wednesday, December 16, during PM Modi's visit to Belgium."
+      },
+      "tags": [
+        "trade",
+        "India-EU",
+        "FTA",
+        "exports"
+      ]
+    },
+    {
+      "id": "news-2026-12-16-03",
+      "type": "news",
+      "category": "economy",
+      "headline": "Retail inflation hits 25-month high of 6.2% in November",
+      "body": "Retail inflation rose to a 25-month high of 6.2% in November 2026, the second consecutive month above the RBI's 6% upper threshold, up from 6.1% in October. Food and beverages inflation touched 8.6%, the highest in the index's new series. Wholesale inflation eased marginally to 11.9% from 12.3% the previous month.",
+      "why_it_matters": "When retail inflation stays above the RBI's 6% upper tolerance limit, it squeezes household budgets and limits the central bank's room to cut interest rates.",
+      "key_fact": "Retail inflation at 25-month high of 6.2% in November 2026",
+      "source_url": "https://www.thehindu.com/business/Economy/retail-inflation-rises-to-617-in-november/article71813746.ece",
+      "date": "2026-12-16",
+      "quiz": {
+        "q": "What was India's retail inflation in November 2026?",
+        "options": [
+          "5.1%",
+          "6.2%",
+          "8.6%",
+          "11.9%"
+        ],
+        "answer": 1,
+        "explain": "CPI-based retail inflation quickened to a 25-month high of 6.2% in November 2026, while 11.9% was wholesale inflation."
+      },
+      "tags": [
+        "inflation",
+        "CPI",
+        "economy",
+        "RBI"
+      ]
+    },
+    {
+      "id": "news-2026-12-16-04",
+      "type": "news",
+      "category": "economy",
+      "headline": "Trade deficit jumps 335% to $33.5 billion in November",
+      "body": "India's trade deficit surged 335% to $33.5 billion in November 2026, from $7.7 billion a year earlier, driven by imports of oil, gold, electronics, silver and non-ferrous metals. Total exports grew 10.2% to $79.5 billion, but total imports rose 41.5% to $113 billion. Merchandise imports surged 45.6% to $91.7 billion.",
+      "why_it_matters": "A widening trade deficit puts pressure on the rupee and raises the cost of imported goods, affecting prices for ordinary consumers.",
+      "key_fact": "India's trade deficit: $33.5 billion in November 2026",
+      "source_url": "https://www.thehindu.com/business/Economy/india-trade-deficit-jumps-in-november-2026-on-higher-oil-gold-and-metal-imports/article71813757.ece",
+      "date": "2026-12-16",
+      "quiz": {
+        "q": "What was India's total trade deficit in November 2026?",
+        "options": [
+          "$7.7 billion",
+          "$33.5 billion",
+          "$79.5 billion",
+          "$113 billion"
+        ],
+        "answer": 1,
+        "explain": "The deficit rose from $7.7 billion in November 2025 to $33.5 billion in November 2026, while $113 billion was total imports."
+      },
+      "tags": [
+        "trade deficit",
+        "imports",
+        "exports",
+        "economy"
+      ]
+    },
+    {
+      "id": "news-2026-12-16-05",
+      "type": "news",
+      "category": "polity",
+      "headline": "Supreme Court says judges must avoid sweeping comments on religions",
+      "body": "The Supreme Court said judges must avoid generalised comments about religions, institutions and communities, while prima facie observing that remarks in a Madras High Court judgment against the Christian community deserve to be \"erased\". A three-judge Bench headed by Chief Justice of India Surya Kant invoked Article 142 to hear a petition by the National Council of Churches in India.",
+      "why_it_matters": "It signals that constitutional courts are expected to stay neutral and measured in their observations, guarding the dignity of minority communities.",
+      "key_fact": "Supreme Court invoked Article 142 to take up the petition",
+      "source_url": "https://www.thehindu.com/news/national/tamil-nadu/sc-tells-judges-to-avoid-sweeping-comments-on-religion-communities/article71816838.ece",
+      "date": "2026-12-16",
+      "quiz": {
+        "q": "Which constitutional article did the Supreme Court invoke to take up the petition?",
+        "options": [
+          "Article 19",
+          "Article 21",
+          "Article 142",
+          "Article 32"
+        ],
+        "answer": 2,
+        "explain": "The Bench said it was invoking its extraordinary and plenary powers under Article 142 of the Constitution."
+      },
+      "tags": [
+        "Supreme Court",
+        "minorities",
+        "Article 142",
+        "judiciary"
+      ]
+    },
+    {
+      "id": "news-2026-12-16-06",
+      "type": "news",
+      "category": "environment",
+      "headline": "SC orders closure of 198 tanneries polluting Palar river in Tamil Nadu",
+      "body": "The Supreme Court on December 14, 2026, directed the Tamil Nadu Pollution Control Board to immediately issue closure orders against 198 tanneries in Vellore district found violating environmental laws. The Bench of Justices J.B. Pardiwala and K. Vinod Chandran noted the Palar river 'seems to be completely dead' and that untreated effluents were still being discharged. The court was reviewing compliance with its January 30, 2025 ruling.",
+      "why_it_matters": "The Palar is a water source for 30 towns and 50 villages, so closing polluting units directly affects access to clean water and the river's ecology.",
+      "key_fact": "198 tanneries ordered closed for polluting Palar river",
+      "source_url": "https://www.thehindu.com/news/national/sc-slams-tamil-nadu-pollution-board-orders-immediate-closure-of-198-tanneries-polluting-palar-river/article71813836.ece",
+      "date": "2026-12-16",
+      "quiz": {
+        "q": "How many tanneries did the Supreme Court order to be closed for polluting the Palar river?",
+        "options": [
+          "98",
+          "148",
+          "198",
+          "298"
+        ],
+        "answer": 2,
+        "explain": "The Supreme Court directed the TNPCB to issue closure orders against 198 tanneries found violating environmental laws."
+      },
+      "tags": [
+        "Supreme Court",
+        "Tamil Nadu",
+        "Pollution",
+        "Palar river"
+      ]
+    },
+    {
+      "id": "news-2026-12-16-07",
+      "type": "news",
+      "category": "states",
+      "headline": "Maharashtra announces ₹57,557-crore drought relief package for farmers",
+      "body": "The Maharashtra government on December 15, 2026, announced a ₹57,557-crore drought relief package in the State Legislature. It includes ₹19,972 crore for crop-loss compensation across 1.41 crore hectares, ₹5,000 per farmer for 1.03 crore farmers, and ₹2,000 monthly for five months to eligible farmers in drought-hit villages. Drought has been declared in 316 of 358 talukas.",
+      "why_it_matters": "The package provides direct income support and compensation to over one crore farmers facing crop loss due to deficient rainfall.",
+      "key_fact": "₹57,557-crore drought relief package in Maharashtra",
+      "source_url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-government-announces-57557-crore-relief-package-for-drought-hit-farmers/article71818906.ece",
+      "date": "2026-12-16",
+      "quiz": {
+        "q": "What is the total value of the drought relief package announced by the Maharashtra government?",
+        "options": [
+          "₹19,972 crore",
+          "₹57,557 crore",
+          "₹10,000 crore",
+          "₹5,150 crore"
+        ],
+        "answer": 1,
+        "explain": "The Maharashtra government announced a ₹57,557-crore drought relief package, which includes several sub-allocations."
+      },
+      "tags": [
+        "Maharashtra",
+        "Drought relief",
+        "Farmers",
+        "NDRF"
+      ]
+    },
+    {
+      "id": "news-2026-12-16-08",
+      "type": "news",
+      "category": "international",
+      "headline": "India, Australia, Canada agree action plan on AI and chip design",
+      "body": "On December 15, 2026, Prime Minister Narendra Modi chaired the first leaders' summit of the Australia, Canada, India Technology and Innovation (ACITI) Partnership on the sidelines of the G20 Summit. The three countries agreed on a concrete action plan to cooperate in artificial intelligence, semiconductor design and innovation support. ACITI was launched in Johannesburg in November 2025.",
+      "why_it_matters": "Trilateral cooperation in critical technologies like AI and semiconductors can help India build resilient supply chains and advance its tech goals.",
+      "key_fact": "ACITI Partnership launched in November 2025",
+      "source_url": "https://www.thehindu.com/news/national/india-australia-canada-agree-on-action-plan-for-ai-chip-design-pm-modi/article71819732.ece",
+      "date": "2026-12-16",
+      "quiz": {
+        "q": "What does ACITI stand for?",
+        "options": [
+          "Australia, Canada, India Technology and Innovation Partnership",
+          "Australia, China, India Trade and Investment Partnership",
+          "ASEAN, Canada, India Technology and Infrastructure Partnership",
+          "Australia, Canada, Indonesia Technology and Innovation Partnership"
+        ],
+        "answer": 0,
+        "explain": "ACITI is the Australia, Canada, India Technology and Innovation Partnership, launched in Johannesburg in November 2025."
+      },
+      "tags": [
+        "India",
+        "Australia",
+        "Canada",
+        "Technology"
+      ]
+    },
+    {
+      "id": "news-2026-12-16-09",
+      "type": "news",
+      "category": "economy",
+      "headline": "States seek GST revenue loss compensation and continuation of capex scheme",
+      "body": "During a pre-Budget consultation with Union Finance Minister Nirmala Sitharaman on Monday, States including Karnataka, West Bengal and Jharkhand asked the Centre to compensate them for revenue losses from the September 2025 GST rate changes. The Centre said States also sought continuation of the Scheme for Special Assistance to States for Capital Investment (SASCI) with enhanced allocations.",
+      "why_it_matters": "GST rate changes affect State revenues, and compensation or capital investment support influences States' ability to fund public services and infrastructure.",
+      "key_fact": "GST rate changes implemented in September 2025",
+      "source_url": "https://www.thehindu.com/business/Economy/states-ask-centre-for-gst-revenue-loss-compensation-continuation-of-capex-scheme/article71814945.ece",
+      "date": "2026-12-16",
+      "quiz": {
+        "q": "When were the GST rate changes that prompted States to seek compensation implemented?",
+        "options": [
+          "September 2025",
+          "January 2025",
+          "September 2026",
+          "December 2026"
+        ],
+        "answer": 0,
+        "explain": "The GST Council implemented rate changes in September 2025, including doing away with the 12% and 28% slabs."
+      },
+      "tags": [
+        "GST",
+        "Finance",
+        "States",
+        "SASCI"
+      ]
+    },
+    {
+      "id": "news-2026-12-16-10",
+      "type": "news",
+      "category": "polity",
+      "headline": "Haryana govt says Uniform Civil Code under active consideration",
+      "body": "Haryana Chief Minister Nayab Singh Saini told the State Assembly on December 14, 2026, that the Uniform Civil Code (UCC) Haryana, 2026 is under active consideration of the government. The proposed draft includes a provision requiring the registrar to inform parents or guardians if a partner in a live-in relationship is under 21 years of age. The CM said the government does not have data on live-in relationships.",
+      "why_it_matters": "A UCC would standardise personal laws on marriage, divorce and inheritance across communities, directly affecting family and civil matters.",
+      "key_fact": "Uniform Civil Code Haryana, 2026 under consideration",
+      "source_url": "https://www.thehindu.com/news/national/haryana/uniform-civil-code-under-active-consideration-of-haryana-govt-cm-in-assembly/article71819717.ece",
+      "date": "2026-12-16",
+      "quiz": {
+        "q": "What is the proposed UCC in Haryana called?",
+        "options": [
+          "Uniform Civil Code Haryana, 2025",
+          "Uniform Civil Code Haryana, 2026",
+          "Haryana Civil Code Bill, 2026",
+          "Uniform Family Code Haryana, 2026"
+        ],
+        "answer": 1,
+        "explain": "The Chief Minister referred to the proposed law as the Uniform Civil Code (UCC) Haryana, 2026."
+      },
+      "tags": [
+        "Haryana",
+        "Uniform Civil Code",
+        "Assembly",
+        "Live-in relationships"
+      ]
+    },
+    {
+      "id": "news-2026-12-16-11",
+      "type": "news",
+      "category": "science",
+      "headline": "IAF to induct three indigenous HTT-40 trainer aircraft on December 22",
+      "body": "The Indian Air Force will formally induct three HTT-40 basic trainer aircraft at Air Force Station Tambaram on December 22, with Air Chief Marshal Ashutosh Dixit attending and flying the aircraft. Developed by HAL, the turboprop trainer is part of a ₹6,828.36 crore order for 70 aircraft. The HTT-40 currently has about 56% indigenous content, expected to rise above 60%.",
+      "why_it_matters": "Indigenous trainer aircraft reduce dependence on imports and strengthen the pipeline for training new IAF pilots, supporting the Aatmanirbharta push in defence manufacturing.",
+      "key_fact": "Order for 70 HTT-40 aircraft at ₹6,828.36 crore",
+      "source_url": "https://www.thehindu.com/news/national/iaf-to-induct-three-indigenous-htt-40-trainer-aircraft-on-december-22/article71818640.ece",
+      "date": "2026-12-16",
+      "quiz": {
+        "q": "How many HTT-40 trainer aircraft has the IAF ordered from HAL?",
+        "options": [
+          "25",
+          "40",
+          "70",
+          "100"
+        ],
+        "answer": 2,
+        "explain": "The IAF placed an order for 70 HTT-40 aircraft at a cost of ₹6,828.36 crore."
+      },
+      "tags": [
+        "IAF",
+        "HTT-40",
+        "HAL",
+        "defence"
+      ]
+    },
+    {
+      "id": "news-2026-12-16-12",
+      "type": "news",
+      "category": "economy",
+      "headline": "Unemployment rate declined to 4.7% in November: PLFS survey",
+      "body": "The Periodic Labour Force Survey for November 2026 shows the overall unemployment rate among persons aged 15 and above fell to 4.7% from 4.9% in October. Rural unemployment dropped from 4.2% to 3.9% and urban from 6.7% to 6.3%. Labour force participation rose to 56.3%, while the worker population ratio increased to 53.7%.",
+      "why_it_matters": "The monthly PLFS figures are a key indicator of how many Indians are working or seeking work, helping assess job creation and labour market recovery.",
+      "key_fact": "Overall unemployment rate of 4.7% in November 2026",
+      "source_url": "https://www.thehindu.com/news/national/unemployment-rate-declined-in-november-survey/article71819281.ece",
+      "date": "2026-12-16",
+      "quiz": {
+        "q": "What was the overall unemployment rate among persons aged 15 and above in November 2026?",
+        "options": [
+          "3.9%",
+          "4.7%",
+          "6.3%",
+          "56.3%"
+        ],
+        "answer": 1,
+        "explain": "The PLFS release said the overall unemployment rate declined to 4.7% in November 2026 from 4.9% in October."
+      },
+      "tags": [
+        "unemployment",
+        "PLFS",
+        "economy",
+        "labour"
+      ]
+    },
+    {
+      "id": "news-2026-12-16-13",
+      "type": "news",
+      "category": "international",
+      "headline": "62 killed, 124 injured as strong quake hits northwestern China",
+      "body": "A 5.8-magnitude earthquake struck Huining County in Gansu Province and neighbouring Ningxia on December 14, 2026, killing at least 62 people and injuring 124. Sixty deaths were reported in Gansu and two in Xiji County, Ningxia. Rescue efforts were hampered by heavy snowfall and temperatures around minus three degrees Celsius. President Xi Jinping ordered all-out rescue efforts.",
+      "why_it_matters": "The quake highlights the vulnerability of communities in seismically active regions and the role of rapid emergency response and winter-ready shelter in saving lives.",
+      "key_fact": "5.8-magnitude earthquake in Gansu, China, on December 14",
+      "source_url": "https://www.thehindu.com/news/international/many-people-dead-in-china-earthquake-death-toll/article71812676.ece",
+      "date": "2026-12-16",
+      "quiz": {
+        "q": "What was the magnitude of the earthquake that struck northwestern China?",
+        "options": [
+          "4.8",
+          "5.3",
+          "5.8",
+          "6.5"
+        ],
+        "answer": 2,
+        "explain": "According to the China Earthquake Networks Centre, the quake had a magnitude of 5.8 and struck at a depth of 10 kilometres."
+      },
+      "tags": [
+        "earthquake",
+        "China",
+        "Gansu",
+        "disaster"
+      ]
+    },
+    {
+      "id": "news-2026-12-16-14",
+      "type": "news",
+      "category": "science",
+      "headline": "US tightens quantum, semiconductor export controls but may exempt India",
+      "body": "The US is tightening export controls on quantum computing and advanced semiconductor technologies, citing national security concerns. India could be exempted from proposed licensing restrictions, alongside Japan, South Korea and Australia, as it is in Country Group A:5 under US Export Administration Regulations and eligible for the Strategic Trade Authorization exception. The interim final rule is set to be published on December 15, 2026.",
+      "why_it_matters": "Easier access to sensitive US technologies could help India expand semiconductor manufacturing and build its quantum technology ecosystem without added licensing hurdles.",
+      "key_fact": "India in US Export Administration Regulations Country Group A:5",
+      "source_url": "https://www.livemint.com/news/world/explained-why-is-us-tightening-quantum-and-semiconductor-tech-export-control-but-plans-to-exempt-india-from-curbs-11797357727532.html",
+      "date": "2026-12-16",
+      "quiz": {
+        "q": "Under which US export regulations group is India placed, making it eligible for the Strategic Trade Authorization exception?",
+        "options": [
+          "Country Group A:5",
+          "Country Group B:2",
+          "Country Group D:1",
+          "Country Group E:4"
+        ],
+        "answer": 0,
+        "explain": "India is included in Country Group A:5 under the US Export Administration Regulations, making it eligible for consideration under the STA exception."
+      },
+      "tags": [
+        "US",
+        "semiconductors",
+        "quantum",
+        "export controls"
+      ]
+    },
+    {
+      "id": "news-2026-12-16-15",
+      "type": "news",
+      "category": "economy",
+      "headline": "RBI gives banks more flexibility on business correspondent services",
+      "body": "The RBI has finalised amendments to the business correspondent framework, applicable from April 1, 2027. The list of services a BC-banking outlet can deliver is now indicative, letting banks decide. BC-banking touchpoints may additionally open accounts, update KYC and enrol customers for social security schemes. The RBI rejected lender demands to let certain BCs operate in both roles.",
+      "why_it_matters": "Business correspondents bring banking to rural and remote areas, so clearer and more flexible rules can improve access to basic banking and social security enrolment.",
+      "key_fact": "BC-banking outlet service list is now indicative",
+      "source_url": "https://www.livemint.com/news/rbi-allows-banks-more-flexibility-in-what-business-correspondents-can-do-11797347126566.html",
+      "date": "2026-12-16",
+      "quiz": {
+        "q": "What change did the RBI make to the list of services a BC-banking outlet can provide?",
+        "options": [
+          "It expanded the list to 50 fixed services",
+          "It made the list indicative, to be decided by banks",
+          "It removed cash deposit services",
+          "It banned BC-banking outlets altogether"
+        ],
+        "answer": 1,
+        "explain": "The RBI said the list of services to be delivered by a BC-BO is now indicative and can be decided by the banks themselves."
+      },
+      "tags": [
+        "RBI",
+        "banking",
+        "business correspondents",
+        "financial inclusion"
+      ]
+    },
+    {
+      "id": "news-2026-12-16-16",
+      "type": "news",
+      "category": "sports",
+      "headline": "National women's boxing: World Championships spots on the line",
+      "body": "The National women's boxing championships begin in Aurangabad on Tuesday, with top boxers including World champions Minakshi Hooda and Jaismine Lamboria, former champion Nikhat Zareen and Olympian Preeti Pawar competing. Gold winners, barring three weights, will qualify for the World Championships — an Olympic qualifying event — in Astana in April, while silver medallists become reserves. Lovlina Borgohain, Parveen Hooda and Priya Ghanghas already have direct qualification. The event was shifted from Guwahati due to Boxing Federation factionalism.",
+      "why_it_matters": "The Nationals decide which Indian women boxers get to compete at the World Championships, a key Olympic qualifying event.",
+      "key_fact": "World Championships in Astana in April are an Olympic qualifier",
+      "source_url": "https://www.thehindu.com/sport/worlds-spots-up-for-grabs-at-nationals/article71815111.ece",
+      "date": "2026-12-16",
+      "quiz": {
+        "q": "Where will the World Championships — an Olympic qualifying event — be held in April?",
+        "options": [
+          "Astana",
+          "Guwahati",
+          "Aurangabad",
+          "New Delhi"
+        ],
+        "answer": 0,
+        "explain": "The article states that the World Championships, an Olympic qualifying event, will be held in Astana in April."
+      },
+      "tags": [
+        "boxing",
+        "National championships",
+        "Olympics"
+      ]
+    },
+    {
+      "id": "news-2026-12-16-17",
+      "type": "news",
+      "category": "economy",
+      "headline": "10-kg LPG refill gets ₹500 price cut under enrolment scheme",
+      "body": "Oil marketing companies will offer 10-kg LPG cylinder refills at subsidised rates under a new enrolment-based model, aimed at consumers who cannot secure regular domestic connections. In Delhi, an enrolled consumer pays ₹1,096.50 per refill after a one-time security deposit of ₹3,000, compared with ₹1,597.50 without enrolment — a saving of ₹501. The minimum booking interval is cut to 18 days from 25, and GST has been reduced from 18% to 5%.",
+      "why_it_matters": "It makes cooking fuel more affordable for lower-income households, migrants and students who are unable to get regular LPG connections.",
+      "key_fact": "₹501 saving on a 10-kg LPG refill",
+      "source_url": "https://www.thehindu.com/business/Industry/10-kg-lpg-refill-gets-500-price-cut-under-deposit-scheme/article71813648.ece",
+      "date": "2026-12-16",
+      "quiz": {
+        "q": "How much does an enrolled consumer save on a 10-kg LPG refill under the new scheme?",
+        "options": [
+          "₹501",
+          "₹300",
+          "₹1,096.50",
+          "₹1,597.50"
+        ],
+        "answer": 0,
+        "explain": "The article says the enrolled price of ₹1,096.50 compares with ₹1,597.50 without enrolment, a saving of ₹501."
+      },
+      "tags": [
+        "LPG",
+        "subsidy",
+        "GST"
+      ]
+    },
+    {
+      "id": "news-2026-12-16-18",
+      "type": "news",
+      "category": "polity",
+      "headline": "India Justice Report flags 56,002 pending human rights complaints",
+      "body": "A national study by the India Justice Report, titled ‘State Human Rights Commissions: An Unfulfilled Mandate’, found 56,002 human rights complaints pending across 12 State Human Rights Commissions as of March 2026, with Tamil Nadu accounting for 66% of the backlog. Only 10 of 27 commissions had their full three-member composition in 2025-26, while member vacancies stood at 44%. Investigation wings in 23 SHRCs faced nearly 50% vacancies, and suo motu use remained minimal.",
+      "why_it_matters": "State Human Rights Commissions are the first recourse for citizens alleging rights violations, so vacancies and backlogs directly delay justice.",
+      "key_fact": "56,002 human rights complaints pending across 12 SHRCs",
+      "source_url": "https://www.thehindu.com/news/national/india-justice-report-flags-56002-human-rights-complaints-pending-amid-vacancies-across-12-state-commissions/article71819444.ece",
+      "date": "2026-12-16",
+      "quiz": {
+        "q": "How many human rights complaints were pending across 12 State Human Rights Commissions as of March 2026?",
+        "options": [
+          "56,002",
+          "44,000",
+          "27,000",
+          "6,000"
+        ],
+        "answer": 0,
+        "explain": "The India Justice Report study found 56,002 complaints pending across 12 SHRCs, with Tamil Nadu accounting for 66% of the backlog."
+      },
+      "tags": [
+        "human rights",
+        "India Justice Report",
+        "SHRC"
+      ]
+    },
+    {
+      "id": "news-2026-12-16-19",
+      "type": "news",
+      "category": "polity",
+      "headline": "Supreme Court presses Centre to block suicide-promoting online forums",
+      "body": "The Supreme Court pressed the Union government to swiftly block anonymous online forums that discuss and encourage suicide, hearing a plea by the court-appointed National Task Force on student suicides, which also sought curbs on harmful chemicals. The amicus curiae said five such websites had been identified and blocking applications moved, but new sites keep appearing, urging the Ministry of Education to set up an oversight mechanism. The Court suggested a dedicated cell to monitor such sites.",
+      "why_it_matters": "Online forums that encourage self-harm can put vulnerable young people at risk, so monitoring and blocking them is a public safety concern.",
+      "key_fact": "Supreme Court constituted National Task Force on student suicides",
+      "source_url": "https://www.thehindu.com/news/national/supreme-court-asks-centre-to-block-online-forums-that-encourage-suicide/article71815152.ece",
+      "date": "2026-12-16",
+      "quiz": {
+        "q": "Which body approached the Supreme Court seeking blocking of suicide-promoting online forums?",
+        "options": [
+          "The National Task Force on student suicides",
+          "The Ministry of Education",
+          "The Ministry of Home Affairs",
+          "The National Human Rights Commission"
+        ],
+        "answer": 0,
+        "explain": "The article states that the court-appointed National Task Force on student suicides filed the plea seeking blocking of such forums."
+      },
+      "tags": [
+        "Supreme Court",
+        "student suicides",
+        "online safety"
+      ]
+    },
+    {
+      "id": "news-2026-12-16-20",
+      "type": "news",
+      "category": "economy",
+      "headline": "India and ADB sign $516.83 million loan agreements for Karnataka, Tripura",
+      "body": "The Union government and the Asian Development Bank signed two loan agreements totalling $516.83 million. A $341.33 million Karnataka Rural Road Improvement Project will upgrade over 5,000 km of rural roads across all 31 districts, improving all-weather connectivity to post-harvest centres, health facilities and schools. A $175.5 million Tripura programme will provide affordable clean power to low-income households through rooftop solar, grid modernisation and community-owned solar systems, supporting PM Surya Ghar.",
+      "why_it_matters": "Better rural roads and cheaper rooftop solar directly affect access to markets, health care, schools and household electricity bills.",
+      "key_fact": "$516.83 million in ADB loans for Karnataka and Tripura",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349994",
+      "date": "2026-12-16",
+      "quiz": {
+        "q": "What is the total value of the two ADB loan agreements signed with the Union government?",
+        "options": [
+          "$516.83 million",
+          "$341.33 million",
+          "$175.5 million",
+          "$500 million"
+        ],
+        "answer": 0,
+        "explain": "The two agreements — $341.33 million for Karnataka roads and $175.5 million for Tripura renewable energy — total $516.83 million."
+      },
+      "tags": [
+        "ADB",
+        "rural roads",
+        "renewable energy"
+      ]
+    }
+  ]
+}
