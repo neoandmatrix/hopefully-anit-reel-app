@@ -4,29 +4,28 @@
     {
       "id": "news-2026-12-16-01",
       "type": "news",
-      "category": "international",
-      "headline": "India and U.S. reach interim trade deal framework",
-      "body": "India and the U.S. announced they have reached a \"substantial conclusion\" in talks for an Interim Bilateral Trade Agreement. Commerce Minister Piyush Goyal and U.S. Trade Representative Jamieson Greer signed a 152-word joint statement on the sidelines of the G20 summit in Florida, with PM Modi and President Trump present. Both sides will now begin internal processes before signature, with no timeline fixed.",
-      "why_it_matters": "A trade deal with the U.S., India's largest export destination, can affect tariffs, jobs and prices across sectors like agriculture, MSMEs and start-ups.",
-      "key_fact": "U.S.-India Bilateral Trade Agreement talks launched February 13, 2025",
-      "source_url": "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece",
+      "category": "economy",
+      "headline": "Rural, farm ministries highlight 50 crore lifted out of poverty",
+      "body": "At a workshop in New Delhi chaired by Union Agriculture and Rural Development Minister Shivraj Singh Chouhan, four departments — Agriculture, Rural Development, Land Resources (DoLR) and DARE/ICAR — shared data on food security, farm growth, water conservation and rural prosperity. Citing World Bank figures, Chouhan said nearly 50 crore people have risen above the poverty line, with extreme poverty now at 2.6%. He outlined a roadmap for the remaining 2.6%.",
+      "why_it_matters": "Extreme poverty figures shape how the government and international banks judge welfare schemes such as food security and rural employment programmes.",
+      "key_fact": "Extreme poverty in India has fallen to 2.6%, says minister",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350400",
       "date": "2026-12-16",
       "quiz": {
-        "q": "When did India and the U.S. launch negotiations for a Bilateral Trade Agreement?",
+        "q": "According to the workshop, what has India's extreme poverty rate fallen to?",
         "options": [
-          "February 7, 2026",
-          "February 13, 2025",
-          "December 14, 2026",
-          "November 2024"
+          "2.6%",
+          "5.6%",
+          "12.6%",
+          "20.6%"
         ],
-        "answer": 1,
-        "explain": "The joint statement recalled that Trump and Modi launched the BTA negotiations on February 13, 2025."
+        "answer": 0,
+        "explain": "The article states that extreme poverty has come down to about 2.6%, with around 50 crore people lifted above the poverty line."
       },
       "tags": [
-        "trade",
-        "India-US",
-        "exports",
-        "G20"
+        "poverty",
+        "rural development",
+        "agriculture"
       ]
     },
     {
@@ -34,454 +33,368 @@
       "type": "news",
       "category": "international",
       "headline": "India and EU to sign free trade agreement in Brussels",
-      "body": "India and the European Union will formally sign their free trade agreement in Brussels on December 16, during Prime Minister Narendra Modi's visit to Belgium. The pact gives Indian exporters preferential access to the 27-member bloc, with tariff concessions covering over 99% of India's exports by trade value. Textiles, leather, footwear, gems and jewellery are expected to benefit.",
-      "why_it_matters": "With duty-free access covering most Indian exports, sectors like textiles and leather could see higher shipments and employment in the EU market.",
-      "key_fact": "India-EU FTA to be signed in Brussels on December 16",
+      "body": "India and the European Union will formally sign their free trade agreement in Brussels during Prime Minister Narendra Modi's visit to Belgium, a senior official said. Tariff concessions cover over 99% of India's exports by trade value, benefiting textiles, leather, footwear, marine products and gems. Talks concluded in January 2026 at the 16th India-EU Summit and were relaunched in 2022. A separate investment protection pact remains unresolved.",
+      "why_it_matters": "The EU is one of India's largest trading partners, so duty-free access can lower costs and boost jobs in labour-intensive export sectors.",
+      "key_fact": "India-EU FTA to be signed in Brussels on 16 December",
       "source_url": "https://www.livemint.com/economy/india-eu-formally-sign-fta-brussels-16-december-11797347646733.html",
       "date": "2026-12-16",
       "quiz": {
-        "q": "Where and when is India's free trade agreement with the EU scheduled to be signed?",
+        "q": "Where and when are India and the EU scheduled to formally sign the FTA?",
         "options": [
-          "New Delhi, on December 16",
-          "Brussels, on December 16",
-          "Brussels, in January 2026",
-          "Doral, on December 14"
+          "New Delhi, 16 January",
+          "Brussels, 16 December",
+          "Geneva, 16 December",
+          "Paris, 16 January"
         ],
         "answer": 1,
-        "explain": "The article says the formal signing is scheduled in Brussels on Wednesday, December 16, during PM Modi's visit to Belgium."
+        "explain": "The article says the agreement will be signed in Brussels on Wednesday, 16 December, during Prime Minister Modi's visit to Belgium."
       },
       "tags": [
-        "trade",
         "India-EU",
-        "FTA",
-        "exports"
+        "trade",
+        "FTA"
       ]
     },
     {
       "id": "news-2026-12-16-03",
       "type": "news",
-      "category": "economy",
-      "headline": "Retail inflation hits 25-month high of 6.2% in November",
-      "body": "Retail inflation rose to a 25-month high of 6.2% in November 2026, the second consecutive month above the RBI's 6% upper threshold, up from 6.1% in October. Food and beverages inflation touched 8.6%, the highest in the index's new series. Wholesale inflation eased marginally to 11.9% from 12.3% the previous month.",
-      "why_it_matters": "When retail inflation stays above the RBI's 6% upper tolerance limit, it squeezes household budgets and limits the central bank's room to cut interest rates.",
-      "key_fact": "Retail inflation at 25-month high of 6.2% in November 2026",
-      "source_url": "https://www.thehindu.com/business/Economy/retail-inflation-rises-to-617-in-november/article71813746.ece",
+      "category": "international",
+      "headline": "India, U.S. announce substantial conclusion of interim trade deal talks",
+      "body": "In a joint statement, India and the U.S. said they have reached a substantial conclusion in negotiations for an Interim Bilateral Trade Agreement. Commerce Minister Piyush Goyal and U.S. Trade Representative Jamieson Greer signed the statement at a ceremony on the sidelines of the G20 summit in Florida, with Prime Minister Narendra Modi and President Donald Trump present. Both sides will now complete internal processes.",
+      "why_it_matters": "A U.S. trade agreement can affect export prices, market access and jobs for Indian farmers, MSMEs and startups.",
+      "key_fact": "Interim India-U.S. trade deal negotiations reach substantial conclusion",
+      "source_url": "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece",
       "date": "2026-12-16",
       "quiz": {
-        "q": "What was India's retail inflation in November 2026?",
+        "q": "Who signed the joint statement on the interim India-U.S. trade agreement?",
         "options": [
-          "5.1%",
-          "6.2%",
-          "8.6%",
-          "11.9%"
+          "Narendra Modi and Donald Trump",
+          "Piyush Goyal and Jamieson Greer",
+          "S. Jaishankar and Antony Blinken",
+          "Nirmala Sitharaman and Janet Yellen"
         ],
         "answer": 1,
-        "explain": "CPI-based retail inflation quickened to a 25-month high of 6.2% in November 2026, while 11.9% was wholesale inflation."
+        "explain": "Commerce Minister Piyush Goyal and U.S. Trade Representative Jamieson Greer signed the 152-word joint statement while the two leaders watched."
       },
       "tags": [
-        "inflation",
-        "CPI",
-        "economy",
-        "RBI"
+        "India-US",
+        "trade",
+        "G20"
       ]
     },
     {
       "id": "news-2026-12-16-04",
       "type": "news",
-      "category": "economy",
-      "headline": "Trade deficit jumps 335% to $33.5 billion in November",
-      "body": "India's trade deficit surged 335% to $33.5 billion in November 2026, from $7.7 billion a year earlier, driven by imports of oil, gold, electronics, silver and non-ferrous metals. Total exports grew 10.2% to $79.5 billion, but total imports rose 41.5% to $113 billion. Merchandise imports surged 45.6% to $91.7 billion.",
-      "why_it_matters": "A widening trade deficit puts pressure on the rupee and raises the cost of imported goods, affecting prices for ordinary consumers.",
-      "key_fact": "India's trade deficit: $33.5 billion in November 2026",
-      "source_url": "https://www.thehindu.com/business/Economy/india-trade-deficit-jumps-in-november-2026-on-higher-oil-gold-and-metal-imports/article71813757.ece",
+      "category": "international",
+      "headline": "PM Modi arrives in Brussels to sign India-EU trade deal",
+      "body": "Prime Minister Narendra Modi arrived in Brussels on 16 December 2026 for the final leg of a four-nation tour, after the U.S. where he announced substantial conclusion of interim trade talks and attended the G20 summit. In Brussels he is set to sign the India-EU free trade agreement, with negotiations that began in 2022 and concluded in January. A maritime security pact is also expected.",
+      "why_it_matters": "This tour links India's trade diplomacy with the EU, the U.S. and Canada, which can influence export markets and tariffs for Indian businesses.",
+      "key_fact": "India-EU FTA talks began in 2022, concluded January 2026",
+      "source_url": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece",
       "date": "2026-12-16",
       "quiz": {
-        "q": "What was India's total trade deficit in November 2026?",
+        "q": "When did India and the EU conclude negotiations for their free trade agreement?",
         "options": [
-          "$7.7 billion",
-          "$33.5 billion",
-          "$79.5 billion",
-          "$113 billion"
+          "January 2026",
+          "December 2026",
+          "February 2025",
+          "January 2022"
         ],
-        "answer": 1,
-        "explain": "The deficit rose from $7.7 billion in November 2025 to $33.5 billion in November 2026, while $113 billion was total imports."
+        "answer": 0,
+        "explain": "The article says negotiations began in 2022 and concluded in January this year."
       },
       "tags": [
-        "trade deficit",
-        "imports",
-        "exports",
-        "economy"
+        "Modi",
+        "Brussels",
+        "India-EU"
       ]
     },
     {
       "id": "news-2026-12-16-05",
       "type": "news",
-      "category": "polity",
-      "headline": "Supreme Court says judges must avoid sweeping comments on religions",
-      "body": "The Supreme Court said judges must avoid generalised comments about religions, institutions and communities, while prima facie observing that remarks in a Madras High Court judgment against the Christian community deserve to be \"erased\". A three-judge Bench headed by Chief Justice of India Surya Kant invoked Article 142 to hear a petition by the National Council of Churches in India.",
-      "why_it_matters": "It signals that constitutional courts are expected to stay neutral and measured in their observations, guarding the dignity of minority communities.",
-      "key_fact": "Supreme Court invoked Article 142 to take up the petition",
-      "source_url": "https://www.thehindu.com/news/national/tamil-nadu/sc-tells-judges-to-avoid-sweeping-comments-on-religion-communities/article71816838.ece",
+      "category": "international",
+      "headline": "PM Modi at G20 proposes clean cooking, AI partnerships for Global South",
+      "body": "At the G20 summit in Miami, Prime Minister Narendra Modi said every country has the right to choose its energy mix. He noted non-fossil sources make up about 55% of India's power generation capacity and that India targets 100 GW of nuclear capacity by 2047. He proposed a clean cooking partnership, a grid equipment supply chain initiative, and an AI compute access partnership.",
+      "why_it_matters": "G20 proposals on energy, AI and critical minerals can shape technology access and climate cooperation for developing countries.",
+      "key_fact": "India targets 100 GW nuclear power capacity by 2047",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350148",
       "date": "2026-12-16",
       "quiz": {
-        "q": "Which constitutional article did the Supreme Court invoke to take up the petition?",
+        "q": "What nuclear power capacity target did PM Modi mention for India by 2047?",
         "options": [
-          "Article 19",
-          "Article 21",
-          "Article 142",
-          "Article 32"
+          "50 GW",
+          "75 GW",
+          "100 GW",
+          "150 GW"
         ],
         "answer": 2,
-        "explain": "The Bench said it was invoking its extraordinary and plenary powers under Article 142 of the Constitution."
+        "explain": "He spoke of India's target of achieving 100 GW of nuclear energy capacity by 2047."
       },
       "tags": [
-        "Supreme Court",
-        "minorities",
-        "Article 142",
-        "judiciary"
+        "G20",
+        "energy",
+        "AI"
       ]
     },
     {
       "id": "news-2026-12-16-06",
       "type": "news",
-      "category": "environment",
-      "headline": "SC orders closure of 198 tanneries polluting Palar river in Tamil Nadu",
-      "body": "The Supreme Court on December 14, 2026, directed the Tamil Nadu Pollution Control Board to immediately issue closure orders against 198 tanneries in Vellore district found violating environmental laws. The Bench of Justices J.B. Pardiwala and K. Vinod Chandran noted the Palar river 'seems to be completely dead' and that untreated effluents were still being discharged. The court was reviewing compliance with its January 30, 2025 ruling.",
-      "why_it_matters": "The Palar is a water source for 30 towns and 50 villages, so closing polluting units directly affects access to clean water and the river's ecology.",
-      "key_fact": "198 tanneries ordered closed for polluting Palar river",
-      "source_url": "https://www.thehindu.com/news/national/sc-slams-tamil-nadu-pollution-board-orders-immediate-closure-of-198-tanneries-polluting-palar-river/article71813836.ece",
+      "category": "international",
+      "headline": "G-20 leaders adopt Doral Declaration on deregulation, trade, counter-terrorism",
+      "body": "G-20 leaders ended their Miami summit by adopting the Doral Declaration, which backs pro-growth deregulation and freer trade. It opposes coercive agricultural restrictions, forced labour and supply chain chokepoints. Leaders pledged to cut overly burdensome regulations, lift labour force participation, support small businesses and protect fiscal buffers. They urged safe passage through the Strait of Hormuz, Bab al-Mandeb Strait and the Black Sea, and avoiding unnecessary export restrictions.",
+      "why_it_matters": "G-20 declarations shape global trade and economic rules that affect Indian exporters, businesses and consumers.",
+      "key_fact": "Doral Declaration adopted at G-20 Miami summit",
+      "source_url": "https://www.thehindu.com/news/international/g-20-leaders-adopt-doral-declaration-urge-deregulation-freer-trade-and-counter-terrorism-action/article71821162.ece",
       "date": "2026-12-16",
       "quiz": {
-        "q": "How many tanneries did the Supreme Court order to be closed for polluting the Palar river?",
+        "q": "Which declaration was adopted by G-20 leaders at the Miami summit?",
         "options": [
-          "98",
-          "148",
-          "198",
-          "298"
+          "Doral Declaration",
+          "Bali Declaration",
+          "New Delhi Declaration",
+          "Johannesburg Declaration"
         ],
-        "answer": 2,
-        "explain": "The Supreme Court directed the TNPCB to issue closure orders against 198 tanneries found violating environmental laws."
+        "answer": 0,
+        "explain": "The G-20 leaders adopted the Doral Declaration at the end of their Miami summit."
       },
       "tags": [
-        "Supreme Court",
-        "Tamil Nadu",
-        "Pollution",
-        "Palar river"
+        "G-20",
+        "Doral Declaration",
+        "trade",
+        "deregulation"
       ]
     },
     {
       "id": "news-2026-12-16-07",
       "type": "news",
-      "category": "states",
-      "headline": "Maharashtra announces ₹57,557-crore drought relief package for farmers",
-      "body": "The Maharashtra government on December 15, 2026, announced a ₹57,557-crore drought relief package in the State Legislature. It includes ₹19,972 crore for crop-loss compensation across 1.41 crore hectares, ₹5,000 per farmer for 1.03 crore farmers, and ₹2,000 monthly for five months to eligible farmers in drought-hit villages. Drought has been declared in 316 of 358 talukas.",
-      "why_it_matters": "The package provides direct income support and compensation to over one crore farmers facing crop loss due to deficient rainfall.",
-      "key_fact": "₹57,557-crore drought relief package in Maharashtra",
-      "source_url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-government-announces-57557-crore-relief-package-for-drought-hit-farmers/article71818906.ece",
+      "category": "international",
+      "headline": "G-20 Doral Declaration reflects Indian priorities, says Foreign Secretary",
+      "body": "Foreign Secretary Vikram Misri said the Doral Declaration reflects India's key priorities. It condemns terrorism in all forms and underlines each country's sovereign right to choose its energy mix. It recognises context-specific clean cooking solutions, including LPG, significant given India's PM Ujwala Yojana. It also supports worker mobility, seafarer safety and critical minerals circularity, taking forward a proposal Prime Minister Modi made at the 2025 Johannesburg G-20 summit.",
+      "why_it_matters": "It shows how India's positions on energy, clean cooking and worker mobility are shaping global G-20 outcomes.",
+      "key_fact": "PM Ujwala Yojana cited for clean cooking access",
+      "source_url": "https://www.thehindu.com/news/national/doral-declaration-reflects-indian-positions-foreign-secretary/article71821022.ece",
       "date": "2026-12-16",
       "quiz": {
-        "q": "What is the total value of the drought relief package announced by the Maharashtra government?",
+        "q": "Which Indian scheme was cited by the Foreign Secretary for expanding clean cooking access?",
         "options": [
-          "₹19,972 crore",
-          "₹57,557 crore",
-          "₹10,000 crore",
-          "₹5,150 crore"
+          "PM Ujwala Yojana",
+          "PM Garib Kalyan Yojana",
+          "Ujjwala Plus",
+          "PM Surya Ghar"
         ],
-        "answer": 1,
-        "explain": "The Maharashtra government announced a ₹57,557-crore drought relief package, which includes several sub-allocations."
+        "answer": 0,
+        "explain": "Misri said the declaration's clean cooking recognition is significant given India's PM Ujwala Yojana."
       },
       "tags": [
-        "Maharashtra",
-        "Drought relief",
-        "Farmers",
-        "NDRF"
+        "G-20",
+        "India",
+        "clean cooking",
+        "energy"
       ]
     },
     {
       "id": "news-2026-12-16-08",
       "type": "news",
-      "category": "international",
-      "headline": "India, Australia, Canada agree action plan on AI and chip design",
-      "body": "On December 15, 2026, Prime Minister Narendra Modi chaired the first leaders' summit of the Australia, Canada, India Technology and Innovation (ACITI) Partnership on the sidelines of the G20 Summit. The three countries agreed on a concrete action plan to cooperate in artificial intelligence, semiconductor design and innovation support. ACITI was launched in Johannesburg in November 2025.",
-      "why_it_matters": "Trilateral cooperation in critical technologies like AI and semiconductors can help India build resilient supply chains and advance its tech goals.",
-      "key_fact": "ACITI Partnership launched in November 2025",
-      "source_url": "https://www.thehindu.com/news/national/india-australia-canada-agree-on-action-plan-for-ai-chip-design-pm-modi/article71819732.ece",
+      "category": "economy",
+      "headline": "India's unemployment rate falls to 4.7% in November from 4.9%",
+      "body": "India's unemployment rate for people aged 15 and above fell to 4.7% in November from 4.9% in October, according to the Periodic Labour Force Survey monthly bulletin. Urban unemployment dropped to 6.3% from 6.7%, with urban women's rate falling from 8.7% to 8.2%. Rural unemployment eased to 3.9% from 4.2%. Overall labour force participation rose to 56.3% from 55.7%, with female LFPR increasing to 36.1%.",
+      "why_it_matters": "Monthly unemployment and participation data indicate whether more Indians are finding work or joining the labour force.",
+      "key_fact": "November unemployment rate: 4.7%",
+      "source_url": "https://www.livemint.com/economy/unemployment-rate-plfs-rural-urban-nso-mospi-economy-data-11797333752215.html",
       "date": "2026-12-16",
       "quiz": {
-        "q": "What does ACITI stand for?",
+        "q": "What was India's overall unemployment rate for those aged 15 and above in November?",
         "options": [
-          "Australia, Canada, India Technology and Innovation Partnership",
-          "Australia, China, India Trade and Investment Partnership",
-          "ASEAN, Canada, India Technology and Infrastructure Partnership",
-          "Australia, Canada, Indonesia Technology and Innovation Partnership"
+          "4.7%",
+          "4.9%",
+          "6.3%",
+          "3.9%"
         ],
         "answer": 0,
-        "explain": "ACITI is the Australia, Canada, India Technology and Innovation Partnership, launched in Johannesburg in November 2025."
+        "explain": "The PLFS monthly bulletin showed the overall unemployment rate fell to 4.7% in November from 4.9% in October."
       },
       "tags": [
-        "India",
-        "Australia",
-        "Canada",
-        "Technology"
+        "unemployment",
+        "PLFS",
+        "labour market",
+        "NSO"
       ]
     },
     {
       "id": "news-2026-12-16-09",
       "type": "news",
       "category": "economy",
-      "headline": "States seek GST revenue loss compensation and continuation of capex scheme",
-      "body": "During a pre-Budget consultation with Union Finance Minister Nirmala Sitharaman on Monday, States including Karnataka, West Bengal and Jharkhand asked the Centre to compensate them for revenue losses from the September 2025 GST rate changes. The Centre said States also sought continuation of the Scheme for Special Assistance to States for Capital Investment (SASCI) with enhanced allocations.",
-      "why_it_matters": "GST rate changes affect State revenues, and compensation or capital investment support influences States' ability to fund public services and infrastructure.",
-      "key_fact": "GST rate changes implemented in September 2025",
-      "source_url": "https://www.thehindu.com/business/Economy/states-ask-centre-for-gst-revenue-loss-compensation-continuation-of-capex-scheme/article71814945.ece",
+      "headline": "RBI gives banks more flexibility on business correspondent services",
+      "body": "The RBI has allowed banks more flexibility in the services business correspondents (BCs) can provide, saying the listed services are only indicative. It retained two categories: BC-banking outlet (BC-BO) and BC-banking touchpoint (BC-BT). BC-BTs can now additionally open accounts, update KYC and enrol customers for social security schemes. The final amendments apply from 1 April 2027. Banks must board-approve BC policies and display service details and charges.",
+      "why_it_matters": "Business correspondents deliver banking in remote areas, so these rules affect access to accounts, KYC and social security enrolment.",
+      "key_fact": "BC amendments applicable from 1 April 2027",
+      "source_url": "https://www.livemint.com/news/rbi-allows-banks-more-flexibility-in-what-business-correspondents-can-do-11797347126566.html",
       "date": "2026-12-16",
       "quiz": {
-        "q": "When were the GST rate changes that prompted States to seek compensation implemented?",
+        "q": "From which date will the RBI's final business correspondent amendments become applicable?",
         "options": [
-          "September 2025",
-          "January 2025",
-          "September 2026",
-          "December 2026"
+          "1 April 2026",
+          "1 April 2027",
+          "1 January 2027",
+          "1 October 2026"
         ],
-        "answer": 0,
-        "explain": "The GST Council implemented rate changes in September 2025, including doing away with the 12% and 28% slabs."
+        "answer": 1,
+        "explain": "The RBI said the final amendments will become applicable from 1 April 2027."
       },
       "tags": [
-        "GST",
-        "Finance",
-        "States",
-        "SASCI"
+        "RBI",
+        "business correspondents",
+        "banking",
+        "KYC"
       ]
     },
     {
       "id": "news-2026-12-16-10",
       "type": "news",
       "category": "polity",
-      "headline": "Haryana govt says Uniform Civil Code under active consideration",
-      "body": "Haryana Chief Minister Nayab Singh Saini told the State Assembly on December 14, 2026, that the Uniform Civil Code (UCC) Haryana, 2026 is under active consideration of the government. The proposed draft includes a provision requiring the registrar to inform parents or guardians if a partner in a live-in relationship is under 21 years of age. The CM said the government does not have data on live-in relationships.",
-      "why_it_matters": "A UCC would standardise personal laws on marriage, divorce and inheritance across communities, directly affecting family and civil matters.",
-      "key_fact": "Uniform Civil Code Haryana, 2026 under consideration",
-      "source_url": "https://www.thehindu.com/news/national/haryana/uniform-civil-code-under-active-consideration-of-haryana-govt-cm-in-assembly/article71819717.ece",
+      "headline": "Supreme Court seeks fresh affidavit on accessible Aadhaar, e-KYC",
+      "body": "The Supreme Court has sought a fresh affidavit from the Centre on steps to implement its directions making digital services, including Aadhaar authentication and KYC, accessible to visually impaired persons. Justices J.B. Pardiwala and K. Vinod Chandran said the existing affidavit was unsatisfactory and flagged a gap between regulatory directions and implementation by banks. The court asked why visually impaired persons must physically visit banks or LPG agencies for KYC.",
+      "why_it_matters": "Accessible digital authentication and KYC are essential for visually impaired citizens to use banking, subsidies and online services independently.",
+      "key_fact": "Supreme Court seeks fresh affidavit on accessible e-KYC",
+      "source_url": "https://www.thehindu.com/news/national/supreme-court-seeks-fresh-affidavit-on-steps-to-make-aadhaar-e-kyc-accessible-for-visually-impaired/article71822169.ece",
       "date": "2026-12-16",
       "quiz": {
-        "q": "What is the proposed UCC in Haryana called?",
+        "q": "Which processes did the Supreme Court focus on making accessible to visually impaired persons?",
         "options": [
-          "Uniform Civil Code Haryana, 2025",
-          "Uniform Civil Code Haryana, 2026",
-          "Haryana Civil Code Bill, 2026",
-          "Uniform Family Code Haryana, 2026"
+          "Aadhaar authentication and KYC",
+          "PAN card and GST registration",
+          "Voter ID and ration card",
+          "Passport and driving licence"
         ],
-        "answer": 1,
-        "explain": "The Chief Minister referred to the proposed law as the Uniform Civil Code (UCC) Haryana, 2026."
+        "answer": 0,
+        "explain": "The Court sought an affidavit on implementing its directions on Aadhaar-based authentication and KYC accessibility."
       },
       "tags": [
-        "Haryana",
-        "Uniform Civil Code",
-        "Assembly",
-        "Live-in relationships"
+        "Supreme Court",
+        "Aadhaar",
+        "e-KYC",
+        "accessibility"
       ]
     },
     {
       "id": "news-2026-12-16-11",
       "type": "news",
-      "category": "science",
-      "headline": "IAF to induct three indigenous HTT-40 trainer aircraft on December 22",
-      "body": "The Indian Air Force will formally induct three HTT-40 basic trainer aircraft at Air Force Station Tambaram on December 22, with Air Chief Marshal Ashutosh Dixit attending and flying the aircraft. Developed by HAL, the turboprop trainer is part of a ₹6,828.36 crore order for 70 aircraft. The HTT-40 currently has about 56% indigenous content, expected to rise above 60%.",
-      "why_it_matters": "Indigenous trainer aircraft reduce dependence on imports and strengthen the pipeline for training new IAF pilots, supporting the Aatmanirbharta push in defence manufacturing.",
-      "key_fact": "Order for 70 HTT-40 aircraft at ₹6,828.36 crore",
-      "source_url": "https://www.thehindu.com/news/national/iaf-to-induct-three-indigenous-htt-40-trainer-aircraft-on-december-22/article71818640.ece",
+      "category": "polity",
+      "headline": "Supreme Court asks government to examine BNS gap on male-on-male rape",
+      "body": "The Supreme Court on December 16, 2026, asked the Union government to examine a plea that the Bharatiya Nyaya Sanhita (BNS) 2023 does not cover the rape of a man by another man. Chief Justice Surya Kant noted the law's sexual offence provisions are not gender-neutral. The petitioner, senior advocate Rishi Malhotra, argued that Section 63 defines rape using the word 'man' and covers only the rape of a woman by a man.",
+      "why_it_matters": "The BNS replaces the Indian Penal Code, and this case tests whether its sexual offence provisions protect all citizens equally regardless of gender.",
+      "key_fact": "BNS Section 63 defines rape as a man raping a woman",
+      "source_url": "https://www.thehindu.com/news/national/supreme-court-asks-why-bns-does-not-cover-male-on-male-rape/article71822077.ece",
       "date": "2026-12-16",
       "quiz": {
-        "q": "How many HTT-40 trainer aircraft has the IAF ordered from HAL?",
+        "q": "Under which section of the Bharatiya Nyaya Sanhita is rape defined?",
         "options": [
-          "25",
-          "40",
-          "70",
-          "100"
+          "Section 63",
+          "Section 375",
+          "Section 27",
+          "Section 3"
         ],
-        "answer": 2,
-        "explain": "The IAF placed an order for 70 HTT-40 aircraft at a cost of ₹6,828.36 crore."
+        "answer": 0,
+        "explain": "The petition pointed out that Section 63 of the BNS defines rape using the word 'man' and covers only the rape of a woman by a man."
       },
       "tags": [
-        "IAF",
-        "HTT-40",
-        "HAL",
-        "defence"
+        "Supreme Court",
+        "BNS",
+        "gender-neutral law",
+        "sexual offences"
       ]
     },
     {
       "id": "news-2026-12-16-12",
       "type": "news",
-      "category": "economy",
-      "headline": "Unemployment rate declined to 4.7% in November: PLFS survey",
-      "body": "The Periodic Labour Force Survey for November 2026 shows the overall unemployment rate among persons aged 15 and above fell to 4.7% from 4.9% in October. Rural unemployment dropped from 4.2% to 3.9% and urban from 6.7% to 6.3%. Labour force participation rose to 56.3%, while the worker population ratio increased to 53.7%.",
-      "why_it_matters": "The monthly PLFS figures are a key indicator of how many Indians are working or seeking work, helping assess job creation and labour market recovery.",
-      "key_fact": "Overall unemployment rate of 4.7% in November 2026",
-      "source_url": "https://www.thehindu.com/news/national/unemployment-rate-declined-in-november-survey/article71819281.ece",
+      "category": "polity",
+      "headline": "SC shields medics giving consensual care to transgender persons from coercive action",
+      "body": "On December 15, 2026, the Supreme Court issued an interim direction that medical and healthcare professionals providing consensual treatment to transgender persons must not face coercive action while a challenge to the Transgender Persons (Protection of Rights) Amendment Act, 2026, is pending. Petitioners argue the 2026 law dismantles the fundamental right to gender self-identification recognised in the 2014 NALSA judgment.",
+      "why_it_matters": "The case will decide whether the State can legally override a person's self-perceived gender identity, a question central to the autonomy and dignity of transgender Indians.",
+      "key_fact": "2014 NALSA judgment upheld self-determined gender identity",
+      "source_url": "https://www.thehindu.com/news/national/professionals-providing-consensual-healthcare-to-transgenders-must-not-face-coercive-action-sc/article71817055.ece",
       "date": "2026-12-16",
       "quiz": {
-        "q": "What was the overall unemployment rate among persons aged 15 and above in November 2026?",
+        "q": "Which Supreme Court judgment recognised the right to self-determined gender identity?",
         "options": [
-          "3.9%",
-          "4.7%",
-          "6.3%",
-          "56.3%"
+          "NALSA judgment (2014)",
+          "Navtej Singh Johar judgment (2018)",
+          "K.S. Puttaswamy judgment (2017)",
+          "Joseph Shine judgment (2018)"
         ],
-        "answer": 1,
-        "explain": "The PLFS release said the overall unemployment rate declined to 4.7% in November 2026 from 4.9% in October."
+        "answer": 0,
+        "explain": "The 2014 NALSA judgment upheld transgender persons' right to self-determined gender identity, which led to the 2019 Act."
       },
       "tags": [
-        "unemployment",
-        "PLFS",
-        "economy",
-        "labour"
+        "Supreme Court",
+        "transgender rights",
+        "NALSA",
+        "self-identification"
       ]
     },
     {
       "id": "news-2026-12-16-13",
       "type": "news",
-      "category": "international",
-      "headline": "62 killed, 124 injured as strong quake hits northwestern China",
-      "body": "A 5.8-magnitude earthquake struck Huining County in Gansu Province and neighbouring Ningxia on December 14, 2026, killing at least 62 people and injuring 124. Sixty deaths were reported in Gansu and two in Xiji County, Ningxia. Rescue efforts were hampered by heavy snowfall and temperatures around minus three degrees Celsius. President Xi Jinping ordered all-out rescue efforts.",
-      "why_it_matters": "The quake highlights the vulnerability of communities in seismically active regions and the role of rapid emergency response and winter-ready shelter in saving lives.",
-      "key_fact": "5.8-magnitude earthquake in Gansu, China, on December 14",
-      "source_url": "https://www.thehindu.com/news/international/many-people-dead-in-china-earthquake-death-toll/article71812676.ece",
+      "category": "polity",
+      "headline": "SC directs ECI to extend Delhi voter enumeration deadline to December 31",
+      "body": "The Supreme Court on December 16, 2026, directed the Election Commission of India to make physical enumeration forms available at every booth-level office for voters left out of Delhi's Special Intensive Revision (SIR) exercise. It asked the ECI to extend the deadline for filling forms to December 31, fix January 15 for claims and objections, and January 31 for publishing the final voter list.",
+      "why_it_matters": "Ensuring no eligible voter is left out of the electoral roll is essential for the right to vote, especially during a revision that has raised concerns about excluded voters.",
+      "key_fact": "Delhi SIR enumeration forms deadline extended to December 31",
+      "source_url": "https://www.thehindu.com/news/national/sc-asks-eci-to-extend-deadline-for-filling-enumeration-forms-by-left-out-voters-in-delhi-till-december-31/article71821741.ece",
       "date": "2026-12-16",
       "quiz": {
-        "q": "What was the magnitude of the earthquake that struck northwestern China?",
+        "q": "What is the new deadline set by the Supreme Court for filling enumeration forms by left-out voters in Delhi?",
         "options": [
-          "4.8",
-          "5.3",
-          "5.8",
-          "6.5"
+          "December 31",
+          "January 15",
+          "January 31",
+          "December 16"
         ],
-        "answer": 2,
-        "explain": "According to the China Earthquake Networks Centre, the quake had a magnitude of 5.8 and struck at a depth of 10 kilometres."
+        "answer": 0,
+        "explain": "The bench asked the ECI to extend the last date for filling enumeration forms by left-out voters in Delhi till December 31."
       },
       "tags": [
-        "earthquake",
-        "China",
-        "Gansu",
-        "disaster"
+        "Election Commission",
+        "Delhi",
+        "voter rolls",
+        "SIR"
       ]
     },
     {
       "id": "news-2026-12-16-14",
       "type": "news",
-      "category": "science",
-      "headline": "US tightens quantum, semiconductor export controls but may exempt India",
-      "body": "The US is tightening export controls on quantum computing and advanced semiconductor technologies, citing national security concerns. India could be exempted from proposed licensing restrictions, alongside Japan, South Korea and Australia, as it is in Country Group A:5 under US Export Administration Regulations and eligible for the Strategic Trade Authorization exception. The interim final rule is set to be published on December 15, 2026.",
-      "why_it_matters": "Easier access to sensitive US technologies could help India expand semiconductor manufacturing and build its quantum technology ecosystem without added licensing hurdles.",
-      "key_fact": "India in US Export Administration Regulations Country Group A:5",
-      "source_url": "https://www.livemint.com/news/world/explained-why-is-us-tightening-quantum-and-semiconductor-tech-export-control-but-plans-to-exempt-india-from-curbs-11797357727532.html",
+      "category": "polity",
+      "headline": "SC: Hotels need separate music copyright licence for cable TV in rooms",
+      "body": "The Supreme Court upheld an interim injunction requiring Hotel Appolo & Tours in Darjeeling to obtain a separate music copyright licence from the Indian Performing Right Society Ltd (IPRS) for cable TV in guest rooms. The bench of Justices K.V. Viswanathan and Arun Palli asked the trial court to decide the case within a year and allowed hotel associations and cable operators to join the proceedings.",
+      "why_it_matters": "The ruling could affect hotels, guest houses, lodges and hospitals that provide cable television to customers, by clarifying when they need a separate music licence.",
+      "key_fact": "Hotels need separate IPRS music licence for cable TV in rooms",
+      "source_url": "https://www.livemint.com/news/india/supreme-court-ruling-hotels-must-obtain-separate-music-copyright-licence-for-cable-tv-in-rooms-pay-royalties-11797406130828.html",
       "date": "2026-12-16",
       "quiz": {
-        "q": "Under which US export regulations group is India placed, making it eligible for the Strategic Trade Authorization exception?",
+        "q": "Which body sought a separate music copyright licence from the hotel in the Supreme Court case?",
         "options": [
-          "Country Group A:5",
-          "Country Group B:2",
-          "Country Group D:1",
-          "Country Group E:4"
+          "Indian Performing Right Society Ltd (IPRS)",
+          "Federation of Hotel and Restaurant Associations of India",
+          "Telecom Regulatory Authority of India",
+          "Broadcast Audience Research Council"
         ],
         "answer": 0,
-        "explain": "India is included in Country Group A:5 under the US Export Administration Regulations, making it eligible for consideration under the STA exception."
+        "explain": "The dispute was between Hotel Appolo & Tours and the Indian Performing Right Society Ltd over a separate music copyright licence."
       },
       "tags": [
-        "US",
-        "semiconductors",
-        "quantum",
-        "export controls"
+        "Supreme Court",
+        "copyright",
+        "hotels",
+        "IPRS"
       ]
     },
     {
       "id": "news-2026-12-16-15",
       "type": "news",
-      "category": "economy",
-      "headline": "RBI gives banks more flexibility on business correspondent services",
-      "body": "The RBI has finalised amendments to the business correspondent framework, applicable from April 1, 2027. The list of services a BC-banking outlet can deliver is now indicative, letting banks decide. BC-banking touchpoints may additionally open accounts, update KYC and enrol customers for social security schemes. The RBI rejected lender demands to let certain BCs operate in both roles.",
-      "why_it_matters": "Business correspondents bring banking to rural and remote areas, so clearer and more flexible rules can improve access to basic banking and social security enrolment.",
-      "key_fact": "BC-banking outlet service list is now indicative",
-      "source_url": "https://www.livemint.com/news/rbi-allows-banks-more-flexibility-in-what-business-correspondents-can-do-11797347126566.html",
-      "date": "2026-12-16",
-      "quiz": {
-        "q": "What change did the RBI make to the list of services a BC-banking outlet can provide?",
-        "options": [
-          "It expanded the list to 50 fixed services",
-          "It made the list indicative, to be decided by banks",
-          "It removed cash deposit services",
-          "It banned BC-banking outlets altogether"
-        ],
-        "answer": 1,
-        "explain": "The RBI said the list of services to be delivered by a BC-BO is now indicative and can be decided by the banks themselves."
-      },
-      "tags": [
-        "RBI",
-        "banking",
-        "business correspondents",
-        "financial inclusion"
-      ]
-    },
-    {
-      "id": "news-2026-12-16-16",
-      "type": "news",
-      "category": "sports",
-      "headline": "National women's boxing: World Championships spots on the line",
-      "body": "The National women's boxing championships begin in Aurangabad on Tuesday, with top boxers including World champions Minakshi Hooda and Jaismine Lamboria, former champion Nikhat Zareen and Olympian Preeti Pawar competing. Gold winners, barring three weights, will qualify for the World Championships — an Olympic qualifying event — in Astana in April, while silver medallists become reserves. Lovlina Borgohain, Parveen Hooda and Priya Ghanghas already have direct qualification. The event was shifted from Guwahati due to Boxing Federation factionalism.",
-      "why_it_matters": "The Nationals decide which Indian women boxers get to compete at the World Championships, a key Olympic qualifying event.",
-      "key_fact": "World Championships in Astana in April are an Olympic qualifier",
-      "source_url": "https://www.thehindu.com/sport/worlds-spots-up-for-grabs-at-nationals/article71815111.ece",
-      "date": "2026-12-16",
-      "quiz": {
-        "q": "Where will the World Championships — an Olympic qualifying event — be held in April?",
-        "options": [
-          "Astana",
-          "Guwahati",
-          "Aurangabad",
-          "New Delhi"
-        ],
-        "answer": 0,
-        "explain": "The article states that the World Championships, an Olympic qualifying event, will be held in Astana in April."
-      },
-      "tags": [
-        "boxing",
-        "National championships",
-        "Olympics"
-      ]
-    },
-    {
-      "id": "news-2026-12-16-17",
-      "type": "news",
-      "category": "economy",
-      "headline": "10-kg LPG refill gets ₹500 price cut under enrolment scheme",
-      "body": "Oil marketing companies will offer 10-kg LPG cylinder refills at subsidised rates under a new enrolment-based model, aimed at consumers who cannot secure regular domestic connections. In Delhi, an enrolled consumer pays ₹1,096.50 per refill after a one-time security deposit of ₹3,000, compared with ₹1,597.50 without enrolment — a saving of ₹501. The minimum booking interval is cut to 18 days from 25, and GST has been reduced from 18% to 5%.",
-      "why_it_matters": "It makes cooking fuel more affordable for lower-income households, migrants and students who are unable to get regular LPG connections.",
-      "key_fact": "₹501 saving on a 10-kg LPG refill",
-      "source_url": "https://www.thehindu.com/business/Industry/10-kg-lpg-refill-gets-500-price-cut-under-deposit-scheme/article71813648.ece",
-      "date": "2026-12-16",
-      "quiz": {
-        "q": "How much does an enrolled consumer save on a 10-kg LPG refill under the new scheme?",
-        "options": [
-          "₹501",
-          "₹300",
-          "₹1,096.50",
-          "₹1,597.50"
-        ],
-        "answer": 0,
-        "explain": "The article says the enrolled price of ₹1,096.50 compares with ₹1,597.50 without enrolment, a saving of ₹501."
-      },
-      "tags": [
-        "LPG",
-        "subsidy",
-        "GST"
-      ]
-    },
-    {
-      "id": "news-2026-12-16-18",
-      "type": "news",
       "category": "polity",
-      "headline": "India Justice Report flags 56,002 pending human rights complaints",
-      "body": "A national study by the India Justice Report, titled ‘State Human Rights Commissions: An Unfulfilled Mandate’, found 56,002 human rights complaints pending across 12 State Human Rights Commissions as of March 2026, with Tamil Nadu accounting for 66% of the backlog. Only 10 of 27 commissions had their full three-member composition in 2025-26, while member vacancies stood at 44%. Investigation wings in 23 SHRCs faced nearly 50% vacancies, and suo motu use remained minimal.",
-      "why_it_matters": "State Human Rights Commissions are the first recourse for citizens alleging rights violations, so vacancies and backlogs directly delay justice.",
+      "headline": "India Justice Report: 56,002 human rights complaints pending across 12 State commissions",
+      "body": "The India Justice Report's study, 'State Human Rights Commissions: An Unfulfilled Mandate', released on December 15, 2026, found 56,002 human rights complaints pending across 12 State Human Rights Commissions as of March 2026, with Tamil Nadu accounting for 66% of the backlog. Only 10 of 27 commissions had their full three-member composition in 2025-26; member vacancies stood at 44%.",
+      "why_it_matters": "State Human Rights Commissions are the first recourse for citizens whose rights are violated, so vacancies and backlogs directly weaken protection at the state level.",
       "key_fact": "56,002 human rights complaints pending across 12 SHRCs",
       "source_url": "https://www.thehindu.com/news/national/india-justice-report-flags-56002-human-rights-complaints-pending-amid-vacancies-across-12-state-commissions/article71819444.ece",
       "date": "2026-12-16",
@@ -489,71 +402,158 @@
         "q": "How many human rights complaints were pending across 12 State Human Rights Commissions as of March 2026?",
         "options": [
           "56,002",
-          "44,000",
-          "27,000",
-          "6,000"
+          "5,600",
+          "1,00,000",
+          "44,000"
         ],
         "answer": 0,
-        "explain": "The India Justice Report study found 56,002 complaints pending across 12 SHRCs, with Tamil Nadu accounting for 66% of the backlog."
+        "explain": "The India Justice Report study found a total of 56,002 human rights complaints pending across 12 SHRCs as of March 2026."
       },
       "tags": [
-        "human rights",
         "India Justice Report",
-        "SHRC"
+        "human rights",
+        "SHRC",
+        "vacancies"
+      ]
+    },
+    {
+      "id": "news-2026-12-16-16",
+      "type": "news",
+      "category": "polity",
+      "headline": "Supreme Court to hear Umar Khalid, Sharjeel Imam bail pleas on January 11, 2027",
+      "body": "The Supreme Court on December 16, 2026, said it will hear fresh bail pleas by former JNU scholar Umar Khalid and activist Sharjeel Imam on January 11, 2027. Both have spent about six years in custody in the Delhi riots larger conspiracy case under the UAPA. A three-judge Bench sought the Delhi Police's response, and said it would decide the bail applications separately from the pending reference on UAPA bail law.",
+      "why_it_matters": "It tests how far prolonged pre-trial detention can be weighed against the strict bail bar under the UAPA, a question that affects many undertrials.",
+      "key_fact": "UAPA bail bar and six years of custody",
+      "source_url": "https://www.thehindu.com/news/national/2020-delhi-riots-sc-says-it-will-hear-bail-pleas-of-umar-khalid-sharjeel-imam-on-january-8-2027/article71821921.ece",
+      "date": "2026-12-16",
+      "quiz": {
+        "q": "Under which law is the Delhi riots larger conspiracy case against Umar Khalid and Sharjeel Imam registered?",
+        "options": [
+          "Indian Penal Code",
+          "Unlawful Activities (Prevention) Act (UAPA)",
+          "Prevention of Money Laundering Act",
+          "National Security Act"
+        ],
+        "answer": 1,
+        "explain": "The article states the case is under the Unlawful Activities (Prevention) Act, whose stringent bail provisions are the crux of the dispute."
+      },
+      "tags": [
+        "Supreme Court",
+        "UAPA",
+        "Delhi riots",
+        "bail"
+      ]
+    },
+    {
+      "id": "news-2026-12-16-17",
+      "type": "news",
+      "category": "environment",
+      "headline": "Environment Minister reviews Delhi-NCR air pollution measures, seeks monthly targets",
+      "body": "Union Environment Minister Bhupendra Yadav chaired a high-level review on Delhi-NCR air pollution, covering 2026 implementation and proposed 2027 action plans. He asked for a three-tier plan at state, district and municipal levels, with monthly measurable targets and clear accountability. Agencies were told to ensure ground-level compliance and complete a detailed review within 15 days so annual plans are finalised by March 30, 2027. Delhi's average AQI fell 4% and PM2.5 10% in January-November 2026.",
+      "why_it_matters": "Air pollution in the NCR is a public health crisis, so clear targets and accountability for states and municipal bodies directly affect residents' daily exposure.",
+      "key_fact": "Annual action plans to be finalised by March 30, 2027",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350387",
+      "date": "2026-12-16",
+      "quiz": {
+        "q": "By what date did the Environment Ministry ask for annual action plans to be finalised?",
+        "options": [
+          "January 15, 2027",
+          "March 30, 2027",
+          "December 31, 2026",
+          "June 30, 2027"
+        ],
+        "answer": 1,
+        "explain": "The minister directed detailed reviews within 15 days so that annual action plans are finalised by March 30, 2027."
+      },
+      "tags": [
+        "air pollution",
+        "Delhi-NCR",
+        "Environment Ministry",
+        "AQI"
+      ]
+    },
+    {
+      "id": "news-2026-12-16-18",
+      "type": "news",
+      "category": "environment",
+      "headline": "NMCG backs scientific monitoring of glaciers feeding the Ganga",
+      "body": "The National Mission for Clean Ganga is supporting a four-year scientific project on glacier melt and river flow in the upper Ganga basin, run by the National Institute of Hydrology, Roorkee, with IIT Roorkee. Launched on January 8, 2026, it covers the Bhagirathi and Alaknanda valleys up to Devprayag. During an October 19-31, 2026 field campaign, new weather and river monitoring stations were set up, including near Chorabari and Companion glaciers and along the Saraswati.",
+      "why_it_matters": "Glacier melt feeds the Ganga, so better monitoring helps planners understand future water availability for millions of people.",
+      "key_fact": "National Institute of Hydrology, Roorkee, leads the project",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350363",
+      "date": "2026-12-16",
+      "quiz": {
+        "q": "Which institute is conducting the glacier and river flow monitoring project in the upper Ganga basin?",
+        "options": [
+          "Indian Institute of Science, Bengaluru",
+          "National Institute of Hydrology, Roorkee",
+          "Central Water Commission",
+          "Wadia Institute of Himalayan Geology"
+        ],
+        "answer": 1,
+        "explain": "The article states the project is run by the National Institute of Hydrology, Roorkee, with IIT Roorkee."
+      },
+      "tags": [
+        "Ganga",
+        "NMCG",
+        "glaciers",
+        "water"
       ]
     },
     {
       "id": "news-2026-12-16-19",
       "type": "news",
-      "category": "polity",
-      "headline": "Supreme Court presses Centre to block suicide-promoting online forums",
-      "body": "The Supreme Court pressed the Union government to swiftly block anonymous online forums that discuss and encourage suicide, hearing a plea by the court-appointed National Task Force on student suicides, which also sought curbs on harmful chemicals. The amicus curiae said five such websites had been identified and blocking applications moved, but new sites keep appearing, urging the Ministry of Education to set up an oversight mechanism. The Court suggested a dedicated cell to monitor such sites.",
-      "why_it_matters": "Online forums that encourage self-harm can put vulnerable young people at risk, so monitoring and blocking them is a public safety concern.",
-      "key_fact": "Supreme Court constituted National Task Force on student suicides",
-      "source_url": "https://www.thehindu.com/news/national/supreme-court-asks-centre-to-block-online-forums-that-encourage-suicide/article71815152.ece",
+      "category": "environment",
+      "headline": "Delhi AQI at 358; Ghazipur tops India's most polluted cities list",
+      "body": "Delhi's air quality was in the hazardous category on December 16 morning, with AQI at 358 at 7 am, PM2.5 at 248 µg/m³ and PM10 at 347 µg/m³, according to AQI.in. The platform said breathing the air was equivalent to smoking 9.3 cigarettes a day. Delhi had the highest AQI among eight major Indian metros, ahead of Pune at 226 and Kolkata at 205. Ghazipur in Uttar Pradesh topped the most polluted cities list.",
+      "why_it_matters": "Hazardous air quality affects the health of millions of people in the capital and other cities, especially children and the elderly.",
+      "key_fact": "Delhi AQI 358; Ghazipur ranked most polluted",
+      "source_url": "https://www.livemint.com/news/india/delhi-aqi-turns-hazardous-at-358-air-equals-9-3-cigarettes-a-day-as-ghazipur-tops-indias-pollution-chart-11797385923752.html",
       "date": "2026-12-16",
       "quiz": {
-        "q": "Which body approached the Supreme Court seeking blocking of suicide-promoting online forums?",
+        "q": "Which city topped AQI.in's list of India's 10 most polluted cities on December 16?",
         "options": [
-          "The National Task Force on student suicides",
-          "The Ministry of Education",
-          "The Ministry of Home Affairs",
-          "The National Human Rights Commission"
+          "Bulandshahr",
+          "Greater Noida",
+          "Ghazipur",
+          "Kanpur"
         ],
-        "answer": 0,
-        "explain": "The article states that the court-appointed National Task Force on student suicides filed the plea seeking blocking of such forums."
+        "answer": 2,
+        "explain": "Ghazipur in Uttar Pradesh ranked first, followed by Bulandshahr and Allahabad."
       },
       "tags": [
-        "Supreme Court",
-        "student suicides",
-        "online safety"
+        "Delhi",
+        "AQI",
+        "air pollution",
+        "PM2.5"
       ]
     },
     {
       "id": "news-2026-12-16-20",
       "type": "news",
-      "category": "economy",
-      "headline": "India and ADB sign $516.83 million loan agreements for Karnataka, Tripura",
-      "body": "The Union government and the Asian Development Bank signed two loan agreements totalling $516.83 million. A $341.33 million Karnataka Rural Road Improvement Project will upgrade over 5,000 km of rural roads across all 31 districts, improving all-weather connectivity to post-harvest centres, health facilities and schools. A $175.5 million Tripura programme will provide affordable clean power to low-income households through rooftop solar, grid modernisation and community-owned solar systems, supporting PM Surya Ghar.",
-      "why_it_matters": "Better rural roads and cheaper rooftop solar directly affect access to markets, health care, schools and household electricity bills.",
-      "key_fact": "$516.83 million in ADB loans for Karnataka and Tripura",
-      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349994",
+      "category": "science",
+      "headline": "ISRO tests new two-stage reefing main parachute for Gaganyaan",
+      "body": "ISRO on December 15, 2026, validated a new main parachute design for Gaganyaan in Sheopur, Madhya Pradesh. A test platform weighing about 5.25 tons, fitted with instrumented main parachutes, was dropped from an IAF IL-76 aircraft at 2.5 km. After a drogue parachute stabilised it, the main parachutes deployed at 1 km using a two-stage reefing process, used for the first time in India. ISRO, DRDO, the IAF and the Army jointly conducted the test.",
+      "why_it_matters": "Parachutes slow the crew module for a safe sea landing, so their qualification is a key step before Indians fly on Gaganyaan.",
+      "key_fact": "First two-stage reefing parachute test in India",
+      "source_url": "https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece",
       "date": "2026-12-16",
       "quiz": {
-        "q": "What is the total value of the two ADB loan agreements signed with the Union government?",
+        "q": "What new feature was tested in the Gaganyaan main parachute system?",
         "options": [
-          "$516.83 million",
-          "$341.33 million",
-          "$175.5 million",
-          "$500 million"
+          "A single-stage reefing process",
+          "A two-stage reefing process",
+          "A solar-powered deployment system",
+          "A reusable booster recovery mechanism"
         ],
-        "answer": 0,
-        "explain": "The two agreements — $341.33 million for Karnataka roads and $175.5 million for Tripura renewable energy — total $516.83 million."
+        "answer": 1,
+        "explain": "ISRO said this was the first time a two-stage reefing configuration was introduced and tested in a parachute system in India."
       },
       "tags": [
-        "ADB",
-        "rural roads",
-        "renewable energy"
+        "ISRO",
+        "Gaganyaan",
+        "parachute",
+        "space"
       ]
     }
   ]
