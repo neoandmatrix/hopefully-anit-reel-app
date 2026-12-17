@@ -1,0 +1,528 @@
+{
+  "date": "2026-12-17",
+  "cards": [
+    {
+      "id": "news-2026-12-17-01",
+      "type": "news",
+      "category": "economy",
+      "headline": "India and EU sign free trade agreement, 93% goods duty-free",
+      "body": "India and the European Union signed a free trade agreement on December 16 in Brussels, nearly 11 months after concluding negotiations. Once implemented, likely by mid-2027 after European Parliament approval, over 93% of Indian goods will get zero-duty access to the EU. The EU's average tariff on Indian goods, now about 3.8%, is expected to fall to roughly 0.1%. Sectors like textiles, marine products and gems will benefit.",
+      "why_it_matters": "The deal could lower prices for some European goods in India and boost exports and jobs in labour-intensive sectors like textiles and footwear.",
+      "key_fact": "Over 93% of Indian goods to get zero-duty EU access",
+      "source_url": "https://www.livemint.com/news/india/indiaeu-free-trade-agreement-signed-implementation-expected-by-mid2027-11797434444679.html",
+      "date": "2026-12-17",
+      "quiz": {
+        "q": "What share of Indian goods will receive zero-duty access to the EU under the FTA?",
+        "options": [
+          "50%",
+          "75%",
+          "93%",
+          "100%"
+        ],
+        "answer": 2,
+        "explain": "The agreement provides zero-duty access to the EU for more than 93% of Indian goods."
+      },
+      "tags": [
+        "India-EU FTA",
+        "trade",
+        "exports"
+      ]
+    },
+    {
+      "id": "news-2026-12-17-02",
+      "type": "news",
+      "category": "international",
+      "headline": "Modi calls India-EU FTA a historic turning point",
+      "body": "Prime Minister Narendra Modi described the India-EU Free Trade Agreement as a 'historic turning point' after signing it in Brussels on December 16, 2026. European Commission President Ursula von der Leyen called it the 'mother of all deals'. The pact covers about two billion people and a quarter of global GDP. Around 90.7% of the trade value of Indian exports to the EU will be tariff-free, with another 2.9% seeing phased tariff elimination.",
+      "why_it_matters": "The FTA links India with one of the world's largest markets, with tariff-free access covering most of India's export value to the EU.",
+      "key_fact": "90.7% of Indian export trade value to EU tariff-free",
+      "source_url": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece",
+      "date": "2026-12-17",
+      "quiz": {
+        "q": "What share of the trade value of Indian exports to the EU will be tariff-free under the FTA?",
+        "options": [
+          "90.7%",
+          "50%",
+          "75%",
+          "25%"
+        ],
+        "answer": 0,
+        "explain": "According to the government, about 90.7% of the trade value of Indian exports to the EU will be tariff-free."
+      },
+      "tags": [
+        "India-EU FTA",
+        "Modi",
+        "exports"
+      ]
+    },
+    {
+      "id": "news-2026-12-17-03",
+      "type": "news",
+      "category": "economy",
+      "headline": "India concludes trade pacts with Canada, US, EU in six days",
+      "body": "Commerce and Industry Minister Piyush Goyal said India concluded three major trade pacts with Canada, the United States and the European Union between December 12 and 16. The deals cover 30 nations accounting for about 50% of global GDP and nearly 2.5 billion people. Goyal said India will grow from a $4-trillion economy to a $30-35 trillion economy by 2047, when it marks 100 years of independence.",
+      "why_it_matters": "These agreements link India to major consumer markets and are expected to shape its trade and economic growth path toward 2047.",
+      "key_fact": "Three trade pacts covering 50% of global GDP",
+      "source_url": "https://www.livemint.com/economy/india-seals-3-trade-pacts-with-canada-us-eu-in-6-days-covering-50-of-global-gdp-eyes-30-trillion-economy-by-2047-11797471386650.html",
+      "date": "2026-12-17",
+      "quiz": {
+        "q": "According to Piyush Goyal, the three trade pacts cover how much of global GDP?",
+        "options": [
+          "25%",
+          "50%",
+          "75%",
+          "10%"
+        ],
+        "answer": 1,
+        "explain": "Goyal said the 30 countries covered by the three agreements account for nearly 50% of global GDP."
+      },
+      "tags": [
+        "trade pacts",
+        "Goyal",
+        "economy"
+      ]
+    },
+    {
+      "id": "news-2026-12-17-04",
+      "type": "news",
+      "category": "international",
+      "headline": "Trump says India agrees to spend $500 billion on US products",
+      "body": "US President Donald Trump said India has agreed to spend $500 billion on American products, including technology, aircraft and coal, as part of the interim trade deal under negotiation. India and the US announced the 'substantial conclusion' of negotiations on December 14, 2026, but no date has been set for signing. Trump said India has agreed to reduce or eliminate tariffs on all American industrial goods.",
+      "why_it_matters": "The interim deal could reshape India-US trade ties, affecting tariffs on industrial goods and India's purchases from the US.",
+      "key_fact": "$500 billion in purchases of American products",
+      "source_url": "https://www.thehindu.com/news/international/india-agrees-to-spend-500-billion-to-buy-american-products-says-trump/article71820808.ece",
+      "date": "2026-12-17",
+      "quiz": {
+        "q": "How much did President Trump say India has agreed to spend on American products?",
+        "options": [
+          "$50 billion",
+          "$100 billion",
+          "$500 billion",
+          "$1 trillion"
+        ],
+        "answer": 2,
+        "explain": "Trump said India would spend a minimum of $500 billion on American products, including technology, aircraft and coal."
+      },
+      "tags": [
+        "India-US trade",
+        "Trump",
+        "tariffs"
+      ]
+    },
+    {
+      "id": "news-2026-12-17-05",
+      "type": "news",
+      "category": "economy",
+      "headline": "India-US trade deal may bring $40 billion yearly spend on US AI chips",
+      "body": "Under a proposed India-US trade deal, Indian companies could spend up to $40 billion a year on American AI chips, including Nvidia GPUs, and data centre equipment. Semiconductors and networking gear are expected to make up $150-200 billion of India's $500 billion five-year commitment to buy US goods. The deal is non-binding, with details still awaited.",
+      "why_it_matters": "Reliable access to advanced US AI chips affects India's plans to build data centres, semiconductor manufacturing and domestic AI capability, and could reduce costs and supply uncertainty for Indian tech firms.",
+      "key_fact": "Up to $40 billion a year on US AI chips",
+      "source_url": "https://www.livemint.com/economy/indiaus-trade-deal-chip-math-indian-companies-could-spend-up-to-40-billion-a-year-on-nvidia-ai-chips-and-gear-11797432213350.html",
+      "date": "2026-12-17",
+      "quiz": {
+        "q": "How much could Indian companies spend annually on US-made AI chips under the proposed trade deal?",
+        "options": [
+          "Up to $4 billion",
+          "Up to $40 billion",
+          "Up to $150 billion",
+          "Up to $500 billion"
+        ],
+        "answer": 1,
+        "explain": "The article states Indian companies could spend up to $40 billion a year on US-made AI chips and related data centre equipment."
+      },
+      "tags": [
+        "India-US trade",
+        "AI chips",
+        "Nvidia",
+        "semiconductors"
+      ]
+    },
+    {
+      "id": "news-2026-12-17-06",
+      "type": "news",
+      "category": "polity",
+      "headline": "Hotels need separate copyright licence to play music on cable TV in rooms: SC",
+      "body": "The Supreme Court held that hotels playing music on cable TV in guest rooms need a separate public performance licence from a copyright society. Broadcaster licences exclude commercial premises such as hotels, so the hotel could not rely on them. The findings are provisional, and the trial court must decide the suit within a year.",
+      "why_it_matters": "The ruling clarifies how copyright law applies to music played in hotel rooms and public areas, affecting how hotels across India must licence copyrighted works.",
+      "key_fact": "Separate public performance licence needed for hotel rooms",
+      "source_url": "https://www.thehindu.com/news/national/hotels-need-separate-copyright-licence-to-play-music-on-cable-tv-in-rooms-sc-says/article71824668.ece",
+      "date": "2026-12-17",
+      "quiz": {
+        "q": "What licence does a hotel need to play copyrighted music on cable TV in its rooms?",
+        "options": [
+          "No licence is needed",
+          "The broadcaster's existing licence covers it",
+          "A separate public performance licence",
+          "A cable operator's licence"
+        ],
+        "answer": 2,
+        "explain": "The court relied on a clause in broadcaster licences that requires a separate public performance licence for commercial premises including hotel rooms."
+      },
+      "tags": [
+        "Supreme Court",
+        "copyright",
+        "hotels",
+        "IPRS"
+      ]
+    },
+    {
+      "id": "news-2026-12-17-07",
+      "type": "news",
+      "category": "polity",
+      "headline": "SC shields doctors giving consensual care to transgender persons from coercive action",
+      "body": "The Supreme Court issued an interim direction that medical professionals providing consensual treatment to transgender persons must not face coercive action while the challenge to the Transgender Persons (Protection of Rights) Amendment Act, 2026, is pending. Petitioners argue the amendment removes the statutory right to self-perceived gender identity recognised by the 2014 NALSA judgment and the 2019 Act.",
+      "why_it_matters": "It affects access to healthcare and legal recognition of gender identity for transgender people, and clarifies that the 2026 law's changes are still being tested against the Constitution.",
+      "key_fact": "Transgender Persons (Protection of Rights) Amendment Act, 2026",
+      "source_url": "https://www.thehindu.com/news/national/professionals-providing-consensual-healthcare-to-transgenders-must-not-face-coercive-action-sc/article71817055.ece",
+      "date": "2026-12-17",
+      "quiz": {
+        "q": "Which law is under challenge before the Supreme Court in this case?",
+        "options": [
+          "Transgender Persons (Protection of Rights) Act, 2019",
+          "Transgender Persons (Protection of Rights) Amendment Act, 2026",
+          "NALSA judgment, 2014",
+          "A 2026 amendment to the Census Act"
+        ],
+        "answer": 1,
+        "explain": "The petitioners are challenging the constitutional validity of the Transgender Persons (Protection of Rights) Amendment Act, 2026."
+      },
+      "tags": [
+        "Supreme Court",
+        "transgender rights",
+        "healthcare"
+      ]
+    },
+    {
+      "id": "news-2026-12-17-08",
+      "type": "news",
+      "category": "polity",
+      "headline": "SC to hear Umar Khalid, Sharjeel Imam bail pleas on January 11",
+      "body": "The Supreme Court said it will hear the bail pleas of former JNU scholar Umar Khalid and activist Sharjeel Imam in the 2020 Delhi riots larger conspiracy case on January 11, 2027, without waiting for a pending reference on whether prolonged incarceration can override UAPA bail curbs. It declined interim relief, with both having spent over six years in custody.",
+      "why_it_matters": "The case involves how UAPA's stringent bail provisions interact with personal liberty when an accused has spent years in custody without trial.",
+      "key_fact": "Bail pleas heard on January 11, 2027",
+      "source_url": "https://www.thehindu.com/news/national/2020-delhi-riots-sc-says-it-will-hear-bail-pleas-of-umar-khalid-sharjeel-imam-on-january-11-2027/article71821921.ece",
+      "date": "2026-12-17",
+      "quiz": {
+        "q": "On what date will the Supreme Court hear the bail pleas of Umar Khalid and Sharjeel Imam?",
+        "options": [
+          "January 5, 2027",
+          "January 11, 2027",
+          "January 17, 2027",
+          "January 11, 2026"
+        ],
+        "answer": 1,
+        "explain": "The court scheduled the hearing for January 11, 2027."
+      },
+      "tags": [
+        "Supreme Court",
+        "UAPA",
+        "bail",
+        "Delhi riots"
+      ]
+    },
+    {
+      "id": "news-2026-12-17-09",
+      "type": "news",
+      "category": "polity",
+      "headline": "SC extends Maharashtra local body election deadline to April 30, 2027",
+      "body": "The Supreme Court extended the deadline for completing Maharashtra local body elections to April 30, 2027, citing drought in 316 of 358 talukas, the Special Intensive Revision of electoral rolls, the census and school board exams. The court called it the final extension. Polls have been stalled since 2022 amid a dispute over OBC reservation.",
+      "why_it_matters": "Local body elections restore elected representatives to panchayati raj institutions and end bureaucratic administration, and they settle how OBC reservation applies within the 50% quota limit.",
+      "key_fact": "Local body election deadline: April 30, 2027",
+      "source_url": "https://www.thehindu.com/news/national/supreme-court-asks-maharashtra-to-complete-local-body-polls-by-april-30-next-year/article71823384.ece",
+      "date": "2026-12-17",
+      "quiz": {
+        "q": "What is the new deadline set by the Supreme Court for Maharashtra local body elections?",
+        "options": [
+          "March 31, 2027",
+          "April 30, 2027",
+          "June 30, 2027",
+          "January 31, 2027"
+        ],
+        "answer": 1,
+        "explain": "The court extended the deadline to April 30, 2027, and called it the final extension."
+      },
+      "tags": [
+        "Supreme Court",
+        "Maharashtra",
+        "local body elections",
+        "OBC reservation"
+      ]
+    },
+    {
+      "id": "news-2026-12-17-10",
+      "type": "news",
+      "category": "science",
+      "headline": "RBI expert panel sets 2029 deadline for post-quantum cryptography",
+      "body": "On December 9, the Reserve Bank of India released the report of its expert committee on the Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE), which asks banks to adopt post-quantum cryptography by 2029. A day earlier, the Controller of Certifying Authorities ordered longer keys for new digital signature certificates as an interim measure. Both steps address the risk that quantum computers could break current public-key cryptography used in digital payments and signatures.",
+      "why_it_matters": "Digital payments and signatures rely on cryptography that future quantum computers could break, so banks and regulators must upgrade systems to keep transactions secure.",
+      "key_fact": "RBI Q-SAFE committee: post-quantum cryptography by 2029",
+      "source_url": "https://www.thehindu.com/sci-tech/science/the-new-math-behind-rbi-panels-2029-post-quantum-deadline/article71824255.ece",
+      "date": "2026-12-17",
+      "quiz": {
+        "q": "By which year does the RBI expert committee ask banks to adopt post-quantum cryptography?",
+        "options": [
+          "2025",
+          "2027",
+          "2029",
+          "2035"
+        ],
+        "answer": 2,
+        "explain": "The Q-SAFE committee report asks banks to adopt post-quantum cryptography by 2029."
+      },
+      "tags": [
+        "RBI",
+        "cybersecurity",
+        "quantum computing",
+        "digital payments"
+      ]
+    },
+    {
+      "id": "news-2026-12-17-11",
+      "type": "news",
+      "category": "science",
+      "headline": "ISRO tests new Gaganyaan main parachute design in Madhya Pradesh",
+      "body": "ISRO on Tuesday carried out a test in Sheopur, Madhya Pradesh, to validate a new main parachute design for the Gaganyaan mission. A test platform weighing about 5.25 tons was dropped from an IAF IL-76 aircraft at 2.5 km altitude. After a drogue parachute stabilised it, main parachutes deployed at 1 km using a two-stage reefing process, the first such configuration tested in India. The test was a joint effort of ISRO, DRDO, IAF and the Army.",
+      "why_it_matters": "Parachutes slow the Gaganyaan crew module for a safe sea landing, so validating this design is a key step towards India's first human spaceflight.",
+      "key_fact": "First two-stage reefing parachute test in India for Gaganyaan",
+      "source_url": "https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece",
+      "date": "2026-12-17",
+      "quiz": {
+        "q": "What new feature was tested in the Gaganyaan main parachute system?",
+        "options": [
+          "Single-stage reefing",
+          "Two-stage reefing",
+          "No drogue parachute",
+          "Triple-stage reefing"
+        ],
+        "answer": 1,
+        "explain": "ISRO said this was the first time a two-stage reefing configuration was introduced and tested in a parachute system in India."
+      },
+      "tags": [
+        "ISRO",
+        "Gaganyaan",
+        "space",
+        "parachute"
+      ]
+    },
+    {
+      "id": "news-2026-12-17-12",
+      "type": "news",
+      "category": "science",
+      "headline": "India joins Horizon Europe for research collaboration",
+      "body": "India on Wednesday joined Horizon Europe, the world's largest publicly funded research and innovation programme. From January, Indian researchers can access funding directly and join collaborative projects, and the first EU-India innovation hub is expected to become operational early next year. India is the 25th country to join the fund, which has an indicative budget of €93.5 billion for 2021–2027. The move comes as China proposes restricting exports of technologies used in solar manufacturing.",
+      "why_it_matters": "Indian researchers and firms gain access to European research funding and infrastructure, which can help develop critical technologies such as EV charging and solar manufacturing.",
+      "key_fact": "India is the 25th country to join Horizon Europe",
+      "source_url": "https://www.livemint.com/news/india/india-eu-fta-horizon-europe-research-and-development-11797436372651.html",
+      "date": "2026-12-17",
+      "quiz": {
+        "q": "Which country is the 25th to join the Horizon Europe research programme?",
+        "options": [
+          "India",
+          "China",
+          "Japan",
+          "Brazil"
+        ],
+        "answer": 0,
+        "explain": "The article states that India is the 25th country to join the fund."
+      },
+      "tags": [
+        "Horizon Europe",
+        "research",
+        "India-EU",
+        "technology"
+      ]
+    },
+    {
+      "id": "news-2026-12-17-13",
+      "type": "news",
+      "category": "environment",
+      "headline": "New bat subspecies found in Tirunelveli named Nellai Golden Leaf-nosed Bat",
+      "body": "A research team from Sarah Tucker College, Tirunelveli, has spotted a new subspecies of leaf-nosed bat at Rajavallipuram. Named Hipposideros bicolor prabajemilarum, it is proposed to be called the Nellai Golden Leaf-nosed Bat. It differs from the nominate form in its golden-brown fur, ear ridges and nose-leaf. DNA barcoding confirms it belongs to the H. bicolor group, and it is the first DNA-supported record of the species from Tamil Nadu.",
+      "why_it_matters": "Bats are important insect-eaters, and documenting new subspecies in the poorly surveyed southern Western Ghats helps biodiversity conservation.",
+      "key_fact": "Hipposideros bicolor prabajemilarum, the Nellai Golden Leaf-nosed Bat",
+      "source_url": "https://www.thehindu.com/sci-tech/energy-and-environment/new-subspecies-of-bat-spotted-in-tirunelveli-christened-nellai-golden-leaf-nosed-bat/article71822523.ece",
+      "date": "2026-12-17",
+      "quiz": {
+        "q": "What is the proposed common name of the newly spotted bat subspecies?",
+        "options": [
+          "Nellai Golden Leaf-nosed Bat",
+          "Tirunelveli Fruit Bat",
+          "Sheopur Leaf-nosed Bat",
+          "Kaziranga Golden Bat"
+        ],
+        "answer": 0,
+        "explain": "The subspecies is proposed to be called the Nellai Golden Leaf-nosed Bat as it was first spotted in Tirunelveli."
+      },
+      "tags": [
+        "biodiversity",
+        "bats",
+        "Tamil Nadu",
+        "wildlife"
+      ]
+    },
+    {
+      "id": "news-2026-12-17-14",
+      "type": "news",
+      "category": "environment",
+      "headline": "NGT orders inspection of proposed luxury hotel near Kaziranga",
+      "body": "The National Green Tribunal's Kolkata bench has asked a six-member committee to inspect a proposed luxury hotel near Kaziranga National Park and Tiger Reserve. The petitioners allege the 106-room hotel is being built without mandatory environmental clearance, as its built-up area of 39,019 square metres exceeds the 20,000-square-metre threshold under the 2006 EIA notification. The committee must submit a factual report within six weeks.",
+      "why_it_matters": "Kaziranga is a critical tiger and elephant habitat, so the NGT's scrutiny of a hotel close to wildlife corridors matters for environmental protection.",
+      "key_fact": "NGT six-member committee to inspect Kaziranga hotel project",
+      "source_url": "https://www.thehindu.com/news/national/assam/ngt-asks-panel-to-inspect-kaziranga-hotel-project/article71823656.ece",
+      "date": "2026-12-17",
+      "quiz": {
+        "q": "Which tribunal has ordered an inspection of the proposed hotel near Kaziranga?",
+        "options": [
+          "Supreme Court",
+          "National Green Tribunal",
+          "National Tiger Conservation Authority",
+          "Environment Ministry"
+        ],
+        "answer": 1,
+        "explain": "The National Green Tribunal's Kolkata bench asked a six-member committee to inspect the site."
+      },
+      "tags": [
+        "NGT",
+        "Kaziranga",
+        "environment",
+        "hotel"
+      ]
+    },
+    {
+      "id": "news-2026-12-17-15",
+      "type": "news",
+      "category": "environment",
+      "headline": "GOBARdhan scheme clears 59 CBG plants with ₹5,000-crore investment",
+      "body": "The petroleum and natural gas ministry said 59 compressed biogas (CBG) plants have received in-principle approval for incentives under the GOBARdhan scheme launched on 1 October. The Centre will give ₹993.25 crore in financial assistance to projects with a combined capacity of 805.6 tonnes per day, spread across 13 states. About 80% of approved capacity is based on agricultural residue.",
+      "why_it_matters": "The scheme aims to turn farm and organic waste into fuel, giving farmers extra income and cutting India's dependence on imported fossil fuels.",
+      "key_fact": "GOBARdhan: ₹993.25 crore assistance for 59 CBG plants",
+      "source_url": "https://www.livemint.com/news/gobardhan-scheme-biogas-investment-plan-in-principle-nod-59-projects-5000-crore-stubble-burning-fossil-fuel-imports-11797419490705.html",
+      "date": "2026-12-17",
+      "quiz": {
+        "q": "Under which scheme have the 59 compressed biogas plants received in-principle approval for incentives?",
+        "options": [
+          "SATAT",
+          "GOBARdhan",
+          "PM-KUSUM",
+          "National Biofuel Policy 2018"
+        ],
+        "answer": 1,
+        "explain": "The GOBARdhan (Galvanizing Organic Bio-Agro Resources Dhan) scheme provides the incentives and financial assistance."
+      },
+      "tags": [
+        "GOBARdhan",
+        "biogas",
+        "renewable energy",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "news-2026-12-17-16",
+      "type": "news",
+      "category": "states",
+      "headline": "Water minister chairs NWDA and river-interlinking committee meetings",
+      "body": "Union Water Power Minister C.R. Patil chaired the 40th annual general meeting of the NWDA Society and the 26th meeting of the Special Committee on Interlinking of Rivers (SCILR) in New Delhi on 16 December 2026. Water resources ministers from several states attended. The DG of the National Water Development Agency presented status, pending issues and upcoming hurdles in inter-state and intra-state river link projects.",
+      "why_it_matters": "River interlinking is a long-running national programme to improve water security and irrigation, so decisions by this committee affect water sharing across states.",
+      "key_fact": "SCILR: Special Committee on Interlinking of Rivers",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350733",
+      "date": "2026-12-17",
+      "quiz": {
+        "q": "Which body's 26th meeting on river interlinking was chaired by C.R. Patil?",
+        "options": [
+          "National Water Development Agency",
+          "Central Water Commission",
+          "Special Committee on Interlinking of Rivers (SCILR)",
+          "NITI Aayog"
+        ],
+        "answer": 2,
+        "explain": "The meeting was of the Special Committee on Interlinking of Rivers (SCILR), along with the 40th NWDA Society AGM."
+      },
+      "tags": [
+        "river interlinking",
+        "water resources",
+        "NWDA"
+      ]
+    },
+    {
+      "id": "news-2026-12-17-17",
+      "type": "news",
+      "category": "states",
+      "headline": "Ministry marks India's poverty decline of about 50 crore people",
+      "body": "The Ministry of Development of North Eastern Region held an event to mark India lifting about 50 crore citizens out of poverty. Citing a World Bank report published in October 2026, it said around 49.6 crore people rose above the lower-middle-income poverty line between 2011 and 2023. The share below $4.20 a day fell from 57.7% to 16.1%, and extreme poverty ($3 a day) fell from 27.1% to 2.6%.",
+      "why_it_matters": "This is a widely cited measure of India's progress in reducing poverty, which shapes how welfare schemes and development spending are judged.",
+      "key_fact": "About 49.6 crore people rose above poverty line, 2011-2023",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350744",
+      "date": "2026-12-17",
+      "quiz": {
+        "q": "According to the World Bank report cited, what was the share of India's population below the $4.20/day poverty line in 2023?",
+        "options": [
+          "16.1%",
+          "27.1%",
+          "57.7%",
+          "2.6%"
+        ],
+        "answer": 0,
+        "explain": "The share fell from 57.7% in 2011 to 16.1% in 2023."
+      },
+      "tags": [
+        "poverty",
+        "World Bank",
+        "economy"
+      ]
+    },
+    {
+      "id": "news-2026-12-17-18",
+      "type": "news",
+      "category": "states",
+      "headline": "J&K LG nominates five members, including Kashmiri migrants and PoK displaced",
+      "body": "J&K Lieutenant Governor Manoj Sinha on 15 December 2026 nominated five members to the Assembly, including two Kashmiri migrants, two women and one person displaced from Pakistan-occupied J&K. Four are militancy-affected victims. Rechata Tikko, whose mother was abducted and killed in 1990, called it a sense of justice after 36 years. Rajinder Kaul Premi said it honoured the displaced Pandit community.",
+      "why_it_matters": "The nominations give a formal voice in the Assembly to Kashmiri migrants and families displaced since Partition, groups that often lack elected representation.",
+      "key_fact": "LG Manoj Sinha nominated five members to J&K Assembly",
+      "source_url": "https://www.thehindu.com/news/national/jammu-and-kashmir/4-militancy-victims-one-partitionsufferer-nominated-to-jk-assembly/article71823319.ece",
+      "date": "2026-12-17",
+      "quiz": {
+        "q": "Who nominated five members to the Jammu and Kashmir Assembly on 15 December 2026?",
+        "options": [
+          "Chief Minister Omar Abdullah",
+          "Home Minister Amit Shah",
+          "Lieutenant Governor Manoj Sinha",
+          "The Election Commission of India"
+        ],
+        "answer": 2,
+        "explain": "The Lieutenant Governor, Manoj Sinha, issued three separate notices to fill the nominated seats."
+      },
+      "tags": [
+        "Jammu and Kashmir",
+        "Kashmiri migrants",
+        "Assembly"
+      ]
+    },
+    {
+      "id": "news-2026-12-17-19",
+      "type": "news",
+      "category": "polity",
+      "headline": "J&K Assembly strength rises to 95 after LG nominates five members",
+      "body": "J&K Lieutenant Governor Manoj Sinha on 15 December nominated five members to the 90-member Assembly, raising its strength to 95. Three notices covered two women, two Kashmiri migrants and one displaced person from Pakistan-occupied J&K. The Jammu and Kashmir Reorganisation Act, 2019 created the Union Territory, and Section 15 was amended in 2024 to give the L-G this nomination power.",
+      "why_it_matters": "Nominations by the L-G can shift the effective balance in a 90-seat Assembly, so understanding the legal basis matters for anyone following J&K politics.",
+      "key_fact": "Section 15, J&K Reorganisation Act, 2019",
+      "source_url": "https://www.thehindu.com/news/national/jammu-and-kashmir/how-jk-lieutenant-governors-nomination-of-five-members-impacts-balance-of-seats-in-assembly-explained/article71825539.ece",
+      "date": "2026-12-17",
+      "quiz": {
+        "q": "Which law's amended Section 15 gives the J&K Lieutenant Governor power to nominate five Assembly members?",
+        "options": [
+          "Jammu and Kashmir Reorganisation Act, 2019",
+          "Representation of the People Act, 1951",
+          "Jammu and Kashmir Constitution, 1957",
+          "Union Territories Act, 1963"
+        ],
+        "answer": 0,
+        "explain": "Section 15 of the Jammu and Kashmir Reorganisation Act, 2019 was amended in 2024 to grant this nomination power."
+      },
+      "tags": [
+        "J&K Assembly",
+        "Reorganisation Act",
+        "Union Territory"
+      ]
+    }
+  ]
+}
