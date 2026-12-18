@@ -1,0 +1,537 @@
+{
+  "date": "2026-12-18",
+  "cards": [
+    {
+      "id": "news-2026-12-18-01",
+      "type": "news",
+      "category": "international",
+      "headline": "India and EU sign Free Trade Agreement in Brussels",
+      "body": "Nearly two decades after trade talks began, India and the European Union signed a Free Trade Agreement in Brussels during Prime Minister Narendra Modi's visit on December 16, 2026. The deal covers about two billion people and a quarter of global GDP. Around 90.7% of Indian exports to the EU will be tariff-free, with another 2.9% facing phased tariff removal.",
+      "why_it_matters": "An FTA with the EU, India's largest trading partner bloc by value, could lower prices and open export markets for Indian goods and services.",
+      "key_fact": "India-EU FTA; 90.7% of Indian exports tariff-free",
+      "source_url": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece",
+      "date": "2026-12-18",
+      "quiz": {
+        "q": "Under the India-EU FTA, what share of Indian exports' trade value will be tariff-free?",
+        "options": [
+          "50%",
+          "75.5%",
+          "90.7%",
+          "100%"
+        ],
+        "answer": 2,
+        "explain": "The government said about 90.7% of the trade value of Indian exports to the EU would be tariff-free, with another 2.9% seeing phased elimination."
+      },
+      "tags": [
+        "India-EU",
+        "FTA",
+        "trade",
+        "diplomacy"
+      ]
+    },
+    {
+      "id": "news-2026-12-18-02",
+      "type": "news",
+      "category": "polity",
+      "headline": "Winter session lists six new Bills, including anti-doping law",
+      "body": "The Winter session of Parliament begins on December 21 with six new Bills listed by the government. These include the National Anti-Doping (Amendment) Bill, 2026, which seeks to criminalise the trafficking and distribution of prohibited substances to athletes, with up to five years' jail for suppliers. Three GST amendment Bills will give effect to the GST Council's 57th meeting decisions.",
+      "why_it_matters": "The anti-doping amendment brings India closer to the revised World Anti-Doping Code and lets the state penalise those who supply doping substances to sportspersons.",
+      "key_fact": "National Anti-Doping (Amendment) Bill, 2026",
+      "source_url": "https://www.thehindu.com/news/national/winter-session-of-parliament-government-lists-six-new-bills-including-stricter-anti-doping-law/article71829870.ece",
+      "date": "2026-12-18",
+      "quiz": {
+        "q": "What jail term does the National Anti-Doping (Amendment) Bill, 2026 propose for suppliers of prohibited substances?",
+        "options": [
+          "Up to one year",
+          "Up to three years",
+          "Up to five years",
+          "Up to ten years"
+        ],
+        "answer": 2,
+        "explain": "The Bill seeks to criminalise trafficking and distribution of prohibited substances to athletes with a jail term of up to five years for suppliers."
+      },
+      "tags": [
+        "Parliament",
+        "anti-doping",
+        "GST",
+        "Bills"
+      ]
+    },
+    {
+      "id": "news-2026-12-18-03",
+      "type": "news",
+      "category": "environment",
+      "headline": "Supreme Court bars construction on Ganga floodplains",
+      "body": "The Supreme Court has barred construction across the entire 100-year floodplain of the Ganga and its tributaries, and ordered removal of structures built there without valid permission or a sanctioned plan. It also ordered continuous real-time satellite surveillance to detect encroachments and asked the 11 Ganga basin States to scientifically demarcate floodplain zones on priority.",
+      "why_it_matters": "Floodplain protection matters for the safety of millions living along the Ganga and for keeping the river's ecology intact during floods.",
+      "key_fact": "100-year floodplain: 1% annual flood probability",
+      "source_url": "https://www.thehindu.com/sci-tech/energy-and-environment/supreme-court-bans-construction-in-entire-100-year-floodplain-zone-of-ganga-directs-satellite-surveillance/article71826951.ece",
+      "date": "2026-12-18",
+      "quiz": {
+        "q": "What does the '100-year floodplain' mean in the Supreme Court's order?",
+        "options": [
+          "Land flooded once every 100 years on average",
+          "Land with a 1% chance of flooding in any given year",
+          "Land within 100 metres of the river",
+          "Land that has flooded 100 times historically"
+        ],
+        "answer": 1,
+        "explain": "The order described the 100-year floodplain as the area facing a one per cent chance of being flooded in any given year."
+      },
+      "tags": [
+        "Supreme Court",
+        "Ganga",
+        "floodplains",
+        "environment"
+      ]
+    },
+    {
+      "id": "news-2026-12-18-04",
+      "type": "news",
+      "category": "economy",
+      "headline": "Finance Ministry releases India's climate finance classification framework",
+      "body": "The Department of Economic Affairs in the Finance Ministry released a framework for India's climate finance classification, as announced in Budget 2024-25. It identifies economic activities aligned with India's climate goals and development priorities for climate adaptation and mitigation. The framework is voluntary and evolving, and aligns with India's Nationally Determined Contributions, the 2070 net-zero target, and the 'Viksit Bharat 2047' vision.",
+      "why_it_matters": "A common classification helps Indian financial institutions, investors and regulators identify genuinely climate-aligned projects and channel capital towards them.",
+      "key_fact": "Net-zero by 2070; framework under Budget 2024-25",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351245",
+      "date": "2026-12-18",
+      "quiz": {
+        "q": "By which year does India aim to achieve net zero, as referenced in the climate finance framework?",
+        "options": [
+          "2047",
+          "2050",
+          "2060",
+          "2070"
+        ],
+        "answer": 3,
+        "explain": "The framework aligns with India's long-term goal of achieving net zero by 2070."
+      },
+      "tags": [
+        "climate finance",
+        "Finance Ministry",
+        "net zero",
+        "NDC"
+      ]
+    },
+    {
+      "id": "news-2026-12-18-05",
+      "type": "news",
+      "category": "polity",
+      "headline": "Supreme Court asks BCI to consider menstrual leave for law students",
+      "body": "The Supreme Court asked the Bar Council of India to examine the feasibility of a menstrual leave policy for law students, in consultation with the Consortium of National Law Universities and other stakeholders. The Bench observed that uniform attendance rules may not account for the difficulties women students face during menstruation, invoking Article 15(3) and substantive equality.",
+      "why_it_matters": "Law students, like students of other professional courses, must meet strict attendance rules; a policy recognising menstrual health could prevent deserving students from being barred from exams.",
+      "key_fact": "Article 15(3): special provisions for women and children",
+      "source_url": "https://www.thehindu.com/news/national/supreme-court-asks-bar-council-of-india-to-consider-menstrual-leave-policy-for-law-students/article71828079.ece",
+      "date": "2026-12-18",
+      "quiz": {
+        "q": "Which constitutional provision did the Supreme Court invoke while asking BCI to examine a menstrual leave policy?",
+        "options": [
+          "Article 14",
+          "Article 15(3)",
+          "Article 19",
+          "Article 21A"
+        ],
+        "answer": 1,
+        "explain": "The Bench invoked Article 15(3), which enables the State to make special provisions for women and children."
+      },
+      "tags": [
+        "Supreme Court",
+        "Bar Council of India",
+        "menstrual leave",
+        "law students"
+      ]
+    },
+    {
+      "id": "news-2026-12-18-06",
+      "type": "news",
+      "category": "environment",
+      "headline": "Centre orders safety audit of all coal mines after Chinakuri blast",
+      "body": "Coal and Mines Minister G. Kishan Reddy announced a comprehensive safety audit of all coal mines in the country, covering both PSU and private mines, to be conducted by the Director General of Mine Safety. The decision followed a blast at the Chinakuri mine in West Bengal's Paschim Bardhaman district. Bodies of 18 miners were found on December 17, taking the toll to 36.",
+      "why_it_matters": "Coal mining remains a hazardous livelihood for lakhs of workers, and a nationwide audit signals how the government intends to enforce mine safety standards after a major accident.",
+      "key_fact": "Safety audit of all coal mines by DG of Mine Safety",
+      "source_url": "https://www.thehindu.com/news/national/west-bengal/union-government-to-conduct-safety-audit-of-all-coal-mines-says-coal-minister-g-kishan-reddy/article71828212.ece",
+      "date": "2026-12-18",
+      "quiz": {
+        "q": "Which authority will conduct the safety audit of all coal mines announced by the Union government?",
+        "options": [
+          "Director General of Mine Safety",
+          "Coal India Limited",
+          "Eastern Coalfields Limited",
+          "National Green Tribunal"
+        ],
+        "answer": 0,
+        "explain": "Minister G. Kishan Reddy said the audit of all PSU and private mines will be conducted by the Director General of Mine Safety."
+      },
+      "tags": [
+        "coal mines",
+        "safety audit",
+        "Chinakuri",
+        "West Bengal"
+      ]
+    },
+    {
+      "id": "news-2026-12-18-07",
+      "type": "news",
+      "category": "science",
+      "headline": "Coast Guard inducts second indigenous pollution control vessel Samudra Prachet",
+      "body": "The Indian Coast Guard inducted its second indigenous pollution control vessel, Samudra Prachet, at Goa Shipyard Limited on December 17. The vessel will be based in Chennai and has over 70% indigenous content. It is equipped with a retractable stern thruster, dynamic positioning system, flush-type side-sweeping arms and an advanced pollution control laboratory, strengthening marine pollution response along the eastern seaboard.",
+      "why_it_matters": "Indigenous specialised vessels strengthen India's ability to contain oil spills and marine pollution while advancing the Atmanirbhar Bharat goal in shipbuilding.",
+      "key_fact": "Samudra Prachet: second indigenous pollution control vessel, over 70% indigenous",
+      "source_url": "https://www.thehindu.com/news/national/indian-coast-guard-inducts-second-indigenous-pollution-control-vessel-samudra-prachet/article71829738.ece",
+      "date": "2026-12-18",
+      "quiz": {
+        "q": "What is the indigenous content of the pollution control vessel Samudra Prachet?",
+        "options": [
+          "Over 50%",
+          "Over 60%",
+          "Over 70%",
+          "Over 90%"
+        ],
+        "answer": 2,
+        "explain": "Officials stated the vessel has over 70% indigenous content, built at Goa Shipyard Limited."
+      },
+      "tags": [
+        "Indian Coast Guard",
+        "Samudra Prachet",
+        "Atmanirbhar Bharat",
+        "marine pollution"
+      ]
+    },
+    {
+      "id": "news-2026-12-18-08",
+      "type": "news",
+      "category": "economy",
+      "headline": "Atal Pension Yojana crosses 100 million enrolments, says PFRDA",
+      "body": "Atal Pension Yojana, the Centre's flagship pension scheme for unorganised sector workers, has crossed 100 million enrolments, the Pension Fund Regulatory and Development Authority said. The scheme recorded its fastest-ever addition of 10 million enrolments in a fiscal year in 2026-27. Women accounted for 55.35% of gross enrolments this fiscal. The scheme is open to Indian citizens aged 18 to 40 who are not income-tax payers.",
+      "why_it_matters": "APY gives informal sector workers a government-backed route to old-age income security, and its scale shows how pension coverage is expanding beyond the organised workforce.",
+      "key_fact": "APY crosses 100 million enrolments",
+      "source_url": "https://www.livemint.com/news/atal-pension-yojana-crosses-100-million-enrolments-11797517049276.html",
+      "date": "2026-12-18",
+      "quiz": {
+        "q": "How many enrolments has Atal Pension Yojana crossed, according to PFRDA?",
+        "options": [
+          "10 million",
+          "50 million",
+          "100 million",
+          "200 million"
+        ],
+        "answer": 2,
+        "explain": "PFRDA said APY has crossed 100 million enrolments, with 10 million added in 2026-27 alone."
+      },
+      "tags": [
+        "Atal Pension Yojana",
+        "PFRDA",
+        "pension",
+        "unorganised sector"
+      ]
+    },
+    {
+      "id": "news-2026-12-18-09",
+      "type": "news",
+      "category": "international",
+      "headline": "Modi meets Zelenskyy in Brussels, reiterates dialogue and diplomacy",
+      "body": "Prime Minister Narendra Modi met Ukrainian President Volodymyr Zelenskyy in Brussels, where he had signed the India-EU Free Trade Agreement a day earlier. Modi reiterated India's commitment to ending the Ukraine conflict through dialogue and diplomacy. Zelenskyy conveyed condolences on the West Bengal mine accident and said Ukraine is ready for de-escalation and appropriate reciprocal steps, including in the Black Sea.",
+      "why_it_matters": "India's stated position of dialogue and diplomacy matters for global food, fuel and shipping stability, including the Black Sea routes where Indian seafarers have come under attack.",
+      "key_fact": "India-EU Free Trade Agreement signed in Brussels",
+      "source_url": "https://www.thehindu.com/news/national/pm-modi-ukrainian-president-zelenskyy-meet-in-brussels-updates/article71826799.ece",
+      "date": "2026-12-18",
+      "quiz": {
+        "q": "What agreement had PM Modi sealed in Brussels a day before meeting Zelenskyy?",
+        "options": [
+          "India-EU Free Trade Agreement",
+          "India-EU Defence Pact",
+          "India-Ukraine Trade Treaty",
+          "India-EU Climate Accord"
+        ],
+        "answer": 0,
+        "explain": "The article states PM Modi had sealed the India-EU Free Trade Agreement a day earlier in Brussels."
+      },
+      "tags": [
+        "Ukraine",
+        "Modi",
+        "Zelenskyy",
+        "India-EU FTA"
+      ]
+    },
+    {
+      "id": "news-2026-12-18-10",
+      "type": "news",
+      "category": "states",
+      "headline": "Chinakuri mine explosion toll rises to 42, safety audit ordered",
+      "body": "An explosion at the Chinakuri No. 3 Colliery near Asansol, West Bengal, on December 13 left about 60 workers missing. By December 17, the death toll reached 36, and six more bodies were found the next morning, taking it to 42. The NDRF is conducting search and rescue. Union Coal and Mines Minister G. Kishan Reddy announced a comprehensive safety audit of all mines. Prime Minister Narendra Modi reviewed rescue efforts and directed dignified recovery of bodies.",
+      "why_it_matters": "Mine safety affects thousands of workers, and a nationwide audit could lead to stricter enforcement of safety norms in the coal sector.",
+      "key_fact": "Chinakuri No. 3 Colliery, West Bengal",
+      "source_url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-18-2026/article71829643.ece",
+      "date": "2026-12-18",
+      "quiz": {
+        "q": "Where did the coal mine explosion that prompted a nationwide safety audit take place?",
+        "options": [
+          "Jharia, Jharkhand",
+          "Chinakuri, West Bengal",
+          "Singareni, Telangana",
+          "Korba, Chhattisgarh"
+        ],
+        "answer": 1,
+        "explain": "The explosion occurred at the Chinakuri No. 3 Colliery near Asansol in West Bengal's Paschim Bardhaman district."
+      },
+      "tags": [
+        "mining accident",
+        "West Bengal",
+        "safety audit",
+        "NDRF"
+      ]
+    },
+    {
+      "id": "news-2026-12-18-11",
+      "type": "news",
+      "category": "polity",
+      "headline": "Supreme Court bars routine stem cell therapy for autism",
+      "body": "The Supreme Court, in a January 30, 2026 judgment, held that doctors cannot offer experimental interventions as routine clinical services without credible evidence of safety and effectiveness. The case, Yash Charitable Trust and Others vs. Union of India, challenged clinics promoting stem cell therapy for autism spectrum disorder. There is no established stem cell treatment for autism; the National Medical Commission's Ethics and Medical Registration Board had earlier said such therapy should not be used in clinical practice.",
+      "why_it_matters": "It protects patients and families from unproven and potentially harmful treatments being marketed as routine care.",
+      "key_fact": "NMC Ethics Board: no stem cell therapy for autism",
+      "source_url": "https://www.thehindu.com/sci-tech/health/stem-cell-therapy-for-autism-what-the-supreme-court-wants-the-government-to-stop-and-why-explained/article71829772.ece",
+      "date": "2026-12-18",
+      "quiz": {
+        "q": "Which body had earlier concluded that stem cell therapy should not be used to treat autism in clinical practice?",
+        "options": [
+          "Indian Council of Medical Research",
+          "National Medical Commission's Ethics and Medical Registration Board",
+          "Drugs Controller General of India",
+          "National Health Authority"
+        ],
+        "answer": 1,
+        "explain": "The NMC's Ethics and Medical Registration Board examined the issue and warned that promoting or advertising the treatment could amount to professional misconduct."
+      },
+      "tags": [
+        "Supreme Court",
+        "autism",
+        "stem cell therapy",
+        "NMC"
+      ]
+    },
+    {
+      "id": "news-2026-12-18-12",
+      "type": "news",
+      "category": "science",
+      "headline": "Navy to commission indigenous vessels Amini and DSC A22",
+      "body": "The Indian Navy will commission two indigenously built vessels at Visakhapatnam on December 18, 2026: the anti-submarine shallow water craft Ammini (P75) and the diving support craft DSC A22. Ammini, built by Garden Reach Shipbuilders and Engineers at Larsen & Toubro's Kattupalli yard, was delivered on November 5, 2026. DSC A22, built by Titagarh Rail Systems, was delivered on December 15. The commissioning is chaired by Vice Admiral Sanjay Bhalla.",
+      "why_it_matters": "Indigenous warship construction strengthens the Navy's coastal defence and underwater operations while advancing self-reliance in defence manufacturing.",
+      "key_fact": "Amini (P75) and DSC A22 commissioned at Visakhapatnam",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351145",
+      "date": "2026-12-18",
+      "quiz": {
+        "q": "What type of vessel is Ammini (P75)?",
+        "options": [
+          "Anti-submarine shallow water craft",
+          "Diving support craft",
+          "Aircraft carrier",
+          "Frigate"
+        ],
+        "answer": 0,
+        "explain": "Amini is an anti-submarine shallow water craft, while DSC A22 is a diving support craft."
+      },
+      "tags": [
+        "Indian Navy",
+        "Visakhapatnam",
+        "indigenous defence",
+        "shipbuilding"
+      ]
+    },
+    {
+      "id": "news-2026-12-18-13",
+      "type": "news",
+      "category": "polity",
+      "headline": "Centre abolishes 32 Fast Track Courts in Kerala for rape, POCSO cases",
+      "body": "The Union Ministry of Law and Justice has abolished 32 Fast Track Courts in Kerala that were set up in 2019 to speed up trials of rape and POCSO Act cases. The courts were allocated at one per 100 pending cases; the Ministry has now revised the ratio to one per 600 pending cases. Kerala's pendency had fallen from 9,370 in 2018 to 6,352 in March 2026. The revised guidelines take effect on January 1, 2027.",
+      "why_it_matters": "Fast Track Courts are meant to deliver timely justice in sexual offence cases, and their reduction could slow trials and affect survivors.",
+      "key_fact": "32 Fast Track Courts abolished in Kerala",
+      "source_url": "https://www.thehindu.com/news/national/kerala/centre-abolishes-32-fast-track-courts-trying-rape-and-pocso-cases-in-keralam/article71827099.ece",
+      "date": "2026-12-18",
+      "quiz": {
+        "q": "What is the revised ratio of Fast Track Courts to pending cases fixed by the Union Ministry of Law and Justice?",
+        "options": [
+          "One court per 100 pending cases",
+          "One court per 300 pending cases",
+          "One court per 600 pending cases",
+          "One court per 1,000 pending cases"
+        ],
+        "answer": 2,
+        "explain": "The Ministry revised the ratio from one court per 100 pending cases to one court per 600 pending cases."
+      },
+      "tags": [
+        "Fast Track Courts",
+        "Kerala",
+        "POCSO",
+        "Law and Justice Ministry"
+      ]
+    },
+    {
+      "id": "news-2026-12-18-14",
+      "type": "news",
+      "category": "economy",
+      "headline": "Windfall tax on diesel exports cut to 50 paise, ATF levy scrapped",
+      "body": "The Finance Ministry on Thursday cut the windfall tax on diesel exports to 50 paise per litre and scrapped the levy on aviation turbine fuel, citing easing global oil prices. The Special Additional Excise Duty had been ₹8 per litre on diesel and ₹7.5 per litre on ATF. SAED is reviewed every fortnight. India imports about $123 billion of crude oil annually and exports around $45 billion of petroleum products, including petrol, diesel and jet fuel.",
+      "why_it_matters": "Export duties influence domestic fuel availability and prices, so changes can affect consumers, airlines and refiners.",
+      "key_fact": "Diesel export windfall tax cut to 50 paise per litre",
+      "source_url": "https://www.livemint.com/news/govt-cuts-windfall-tax-diesel-exports-50-paise-scraps-atf-levy-11797522074093.html",
+      "date": "2026-12-18",
+      "quiz": {
+        "q": "What is the windfall tax officially known as?",
+        "options": [
+          "Goods and Services Tax",
+          "Special Additional Excise Duty",
+          "Basic Customs Duty",
+          "Central Excise Duty"
+        ],
+        "answer": 1,
+        "explain": "The windfall tax is the Special Additional Excise Duty (SAED), which is reviewed every fortnight."
+      },
+      "tags": [
+        "windfall tax",
+        "petroleum exports",
+        "Finance Ministry",
+        "ATF"
+      ]
+    },
+    {
+      "id": "news-2026-12-18-15",
+      "type": "news",
+      "category": "economy",
+      "headline": "India seals trade deals with Canada, US and EU in six days",
+      "body": "Commerce and Industry Minister Piyush Goyal said India concluded three free trade agreements in six days, from December 12 to 16: substantial completion of FTA talks with Canada on the 12th, the first tranche of a bilateral trade agreement with the US on the 14th, and definitive legal documents for the India-EU FTA on the 16th. Together these 30 countries cover half of global GDP.",
+      "why_it_matters": "These agreements link India to major consumer markets, shaping access for Indian exporters, while Goyal's growth projections point to India's economic ambitions for 2047.",
+      "key_fact": "Three trade pacts covering 30 countries and 50% of global GDP",
+      "source_url": "https://www.livemint.com/economy/india-seals-3-trade-pacts-with-canada-us-eu-in-6-days-covering-50-of-global-gdp-eyes-30-trillion-economy-by-2047-11797471386650.html",
+      "date": "2026-12-18",
+      "quiz": {
+        "q": "Which countries or blocs did India conclude trade agreements with over the six days mentioned?",
+        "options": [
+          "Canada, the United States and the European Union",
+          "Japan, Australia and ASEAN",
+          "United Kingdom, UAE and Canada",
+          "Russia, Brazil and South Africa"
+        ],
+        "answer": 0,
+        "explain": "Goyal said India concluded pacts with Canada, the United States and the EU between December 12 and 16, covering 30 nations collectively."
+      },
+      "tags": [
+        "Trade",
+        "Economy",
+        "Piyush Goyal",
+        "Free Trade Agreement"
+      ]
+    },
+    {
+      "id": "news-2026-12-18-16",
+      "type": "news",
+      "category": "environment",
+      "headline": "Delhi High Court orders removal of Yamuna floodplain encroachments in Zone O",
+      "body": "The Delhi High Court directed authorities to remove all encroachments and structures from the active floodplain area of Zone O along the Yamuna, citing the Delhi Master Plan 2047 and a Supreme Court order. The court sought a report on the action and proposals to turn the active floodplain into a Green Zone. The DDA said Zone O covers 9,700 hectares.",
+      "why_it_matters": "Zone O floodplains are designated no-construction zones under the Master Plan 2047, so clearing them protects the Yamuna's natural flood buffer in the capital.",
+      "key_fact": "Zone O floodplain area of 9,700 hectares under Master Plan 2047",
+      "source_url": "https://www.thehindu.com/news/cities/Delhi/delhi-high-court-directs-removal-of-encroachments-from-zone-o-along-yamuna-river/article71827731.ece",
+      "date": "2026-12-18",
+      "quiz": {
+        "q": "Under the Delhi Master Plan 2047, the active floodplain in Zone O along the Yamuna is treated as what?",
+        "options": [
+          "A no-construction zone usable only for recreational purposes",
+          "A high-density residential zone",
+          "An industrial development zone",
+          "An agricultural buffer zone"
+        ],
+        "answer": 0,
+        "explain": "The court noted that the Master Plan 2047 treats active floodplains in Zone O as no-construction zones meant only for recreational use."
+      },
+      "tags": [
+        "Delhi",
+        "Yamuna",
+        "Delhi High Court",
+        "Environment"
+      ]
+    },
+    {
+      "id": "news-2026-12-18-17",
+      "type": "news",
+      "category": "geography",
+      "headline": "4.3 magnitude earthquake strikes Leh, Ladakh; no damage reported",
+      "body": "A 4.3-magnitude earthquake hit Ladakh on Monday, December 18, 2026, at 4:06 a.m., the National Centre for Seismology said. The epicentre was at latitude 36.043 North and longitude 73.774 East in Leh, at a depth of 119 kilometres. Officials said there were no immediate reports of loss of life or damage to property.",
+      "why_it_matters": "Ladakh lies in a seismically active Himalayan zone, so monitoring such tremors is routine for disaster preparedness in hill regions.",
+      "key_fact": "4.3 magnitude, Leh, depth 119 kilometres",
+      "source_url": "https://www.thehindu.com/news/national/ladakh/earthquake-hits-union-territory-of-ladakh/article71829846.ece",
+      "date": "2026-12-18",
+      "quiz": {
+        "q": "Which organisation reported the 4.3 magnitude earthquake in Ladakh?",
+        "options": [
+          "National Centre for Seismology",
+          "Indian Meteorological Department",
+          "Geological Survey of India",
+          "National Disaster Management Authority"
+        ],
+        "answer": 0,
+        "explain": "The article states that the National Centre for Seismology reported the earthquake and its details."
+      },
+      "tags": [
+        "Ladakh",
+        "Earthquake",
+        "NCS",
+        "Disaster"
+      ]
+    },
+    {
+      "id": "news-2026-12-18-18",
+      "type": "news",
+      "category": "international",
+      "headline": "Pakistan extends airspace ban on Indian aircraft till January 24, 2027",
+      "body": "Pakistan extended its ban on Indian-registered aircraft using its airspace for another month, until 04:59 a.m. PST on January 24, 2027, according to a Notice to Airmen issued by the Pakistan Airports Authority. The restriction covers Karachi and Lahore flight information regions. Indian airlines have had to reroute long-haul flights, increasing distance, fuel use and journey times.",
+      "why_it_matters": "Longer routes raise costs for Indian carriers, which eventually affects airfares and travel times for passengers on international routes.",
+      "key_fact": "Pakistani airspace ban extended until January 24, 2027",
+      "source_url": "https://www.thehindu.com/news/international/pakistan-extends-airspace-ban-on-indian-aircraft-till-january-24-2027/article71826890.ece",
+      "date": "2026-12-18",
+      "quiz": {
+        "q": "Until which date did Pakistan extend its airspace ban on Indian aircraft?",
+        "options": [
+          "January 24, 2027",
+          "December 17, 2026",
+          "February 24, 2027",
+          "April 30, 2027"
+        ],
+        "answer": 0,
+        "explain": "The Notice to Airmen said the restriction remains effective until 04:59 a.m. PST on January 24, 2027."
+      },
+      "tags": [
+        "Pakistan",
+        "Aviation",
+        "Airspace",
+        "India"
+      ]
+    },
+    {
+      "id": "news-2026-12-18-19",
+      "type": "news",
+      "category": "polity",
+      "headline": "Supreme Court grants interim protection to journalists in SC/ST Act case",
+      "body": "The Supreme Court granted ad-interim protection to journalists Rosy and Gajendra Singh against coercive action in an SC/ST (Prevention of Atrocities) Act case filed after alleged casteist remarks during an October 3 protest near Jantar Mantar. The bench, headed by Chief Justice Surya Kant, asked the Delhi High Court to hear their plea urgently on January 4, subject to joining the investigation.",
+      "why_it_matters": "The order keeps the journalists out of custody while the case, which involves counter-allegations against a police officer, is examined by the High Court.",
+      "key_fact": "SC/ST (Prevention of Atrocities) Act case, Delhi High Court hearing on January 4",
+      "source_url": "https://www.thehindu.com/news/national/sc-grants-interim-protection-to-journalists-in-scst-act-case-lodged-by-delhi-police/article71828501.ece",
+      "date": "2026-12-18",
+      "quiz": {
+        "q": "Under which Act was the case against journalist Rosy registered?",
+        "options": [
+          "SC/ST (Prevention of Atrocities) Act",
+          "Protection of Human Rights Act",
+          "Code of Criminal Procedure",
+          "Right to Information Act"
+        ],
+        "answer": 0,
+        "explain": "The article says the case was registered under the SC/ST (Prevention of Atrocities) Act and the BNS."
+      },
+      "tags": [
+        "Supreme Court",
+        "Journalists",
+        "SC/ST Act",
+        "Delhi"
+      ]
+    }
+  ]
+}
