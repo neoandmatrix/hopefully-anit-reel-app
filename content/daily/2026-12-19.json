@@ -1,0 +1,531 @@
+{
+  "date": "2026-12-19",
+  "cards": [
+    {
+      "id": "news-2026-12-19-01",
+      "type": "news",
+      "category": "science",
+      "headline": "Vaishnaw launches Pillar 1 design guidelines under Semicon 2.0",
+      "body": "Union IT Minister Ashwini Vaishnaw released the Pillar 1 (Design) guidelines of Semicon India Programme 2.0, opening applications for Design Infrastructure Support. Three categories are covered: chips and SoCs for national strategic needs, commercial chip design, and deployment-linked incentives. Cabinet approved Semicon 2.0 with a ₹1,27,500 crore outlay. Under Semicon 1.0, 12 projects in six states were approved with ₹1.64 lakh crore in investment; five are in commercial production.",
+      "why_it_matters": "Chip design is the first step to reducing India's dependence on imported semiconductors, and these incentives decide how many Indian startups can build chips here.",
+      "key_fact": "Semicon 2.0 outlay: ₹1,27,500 crore",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351767",
+      "date": "2026-12-19",
+      "quiz": {
+        "q": "What is the approved financial outlay for the Semicon India Programme 2.0?",
+        "options": [
+          "₹1,27,500 crore",
+          "₹1,64,000 crore",
+          "₹24,000 crore",
+          "₹76,000 crore"
+        ],
+        "answer": 0,
+        "explain": "The Cabinet approved Semicon 2.0 under ISM with a financial outlay of ₹1,27,500 crore."
+      },
+      "tags": [
+        "semiconductors",
+        "Semicon 2.0",
+        "MeitY",
+        "chip design"
+      ]
+    },
+    {
+      "id": "news-2026-12-19-02",
+      "type": "news",
+      "category": "science",
+      "headline": "MeitY plans up to ₹24,000 crore in chip design incentives",
+      "body": "MeitY plans incentives worth up to ₹24,000 crore over five years for about 200 chip design startups — more than 24 times the first round's support. Each startup may get a grant of up to ₹15 crore plus deployment-linked incentives of up to 9% of net sales, capped at ₹30 crore per chip and ₹120 crore per company. This is separate from a proposed equity co-investment plan.",
+      "why_it_matters": "Fabrication eats over a third of chip cost, so design subsidies can help young Indian firms turn designs into finished chips and collect homegrown patents.",
+      "key_fact": "₹24,000 crore over five years for 200 chip design startups",
+      "source_url": "https://www.livemint.com/news/indias-startup-chip-incentives-to-exceed-24000-crore-11797601747748.html",
+      "date": "2026-12-19",
+      "quiz": {
+        "q": "How many chip design startups does MeitY plan to support under this incentive structure?",
+        "options": [
+          "50",
+          "100",
+          "200",
+          "500"
+        ],
+        "answer": 2,
+        "explain": "Union Minister Ashwini Vaishnaw said MeitY will back 200 startups working on indigenous chip designs."
+      },
+      "tags": [
+        "semiconductors",
+        "chip design",
+        "startups",
+        "MeitY"
+      ]
+    },
+    {
+      "id": "news-2026-12-19-03",
+      "type": "news",
+      "category": "international",
+      "headline": "Japan commits ₹6,624 crore ODA loan for Delhi Metro Phase 5A",
+      "body": "Japan has committed an Official Development Assistance loan of 111,949 million yen (about ₹6,624.22 crore) for Delhi Mass Rapid Transport System Phase 5A (one). The loan agreement with JICA was signed between India's Finance Ministry and the Japanese envoy. The phase covers three corridors totalling 16.076 km with 13 stations, and has an estimated cost of ₹12,014.91 crore. Central Secretariat will become a triple interchange.",
+      "why_it_matters": "Central Vista and airport passengers will gain direct underground metro access, while the new corridors link Blue, Magenta, Airport Express and Violet line networks.",
+      "key_fact": "Japan's ODA loan: about ₹6,624.22 crore for Delhi Metro Phase 5A",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351773",
+      "date": "2026-12-19",
+      "quiz": {
+        "q": "Which country is providing the ODA loan for Delhi Metro Phase 5A?",
+        "options": [
+          "France",
+          "Japan",
+          "Germany",
+          "United States"
+        ],
+        "answer": 1,
+        "explain": "The Japanese government committed 111,949 million yen through JICA for the phase, with the loan agreement signed accordingly."
+      },
+      "tags": [
+        "Delhi Metro",
+        "Japan",
+        "ODA",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "news-2026-12-19-04",
+      "type": "news",
+      "category": "economy",
+      "headline": "India to allow 15 EU bank branches over four years under FTA",
+      "body": "Under the free trade agreement signed on December 16, India will allow 15 branches of European Union banks to open in the country over four years. Currently five EU banks operate 33 branches in India, and 17 more maintain representative offices. In return, Indian payment firms can enter Europe, building on UPI. India already permits 100% foreign investment in insurance and 74% in banking.",
+      "why_it_matters": "More EU bank branches mean wider access to foreign capital and cross-border banking, while UPI firms get a route into European markets.",
+      "key_fact": "15 EU bank branches over four years under India-EU FTA",
+      "source_url": "https://www.thehindu.com/business/Economy/india-to-allow-15-eu-bank-branches-over-four-years-under-fta/article71832614.ece",
+      "date": "2026-12-19",
+      "quiz": {
+        "q": "How many European Union bank branches can open in India over four years under the FTA?",
+        "options": [
+          "5",
+          "15",
+          "33",
+          "74"
+        ],
+        "answer": 1,
+        "explain": "The India-EU FTA FAQs state that 15 EU bank branches can open in India over four years."
+      },
+      "tags": [
+        "India-EU FTA",
+        "banking",
+        "UPI",
+        "trade"
+      ]
+    },
+    {
+      "id": "news-2026-12-19-05",
+      "type": "news",
+      "category": "economy",
+      "headline": "Government to table Bill raising FDI limit in public sector banks",
+      "body": "The government plans to introduce seven Bills in the Winter Session of Parliament, including one raising the FDI limit in public sector banks from 20% to 49%. The Banking Corporate Governance Reforms Bill, 2026 aims to strengthen governance of public sector banks. Congress opposes the banking Bill, calling it a prelude to privatisation. The session runs from December 21 to 30.",
+      "why_it_matters": "A higher FDI cap in state-run banks could bring much-needed foreign capital into public banking, while opposition signals a sharp parliamentary debate over privatisation.",
+      "key_fact": "FDI limit in public sector banks proposed at 49% from 20%",
+      "source_url": "https://www.thehindu.com/business/Economy/govt-to-bring-bill-to-raise-fdi-limit-in-public-sector-banks/article71831540.ece",
+      "date": "2026-12-19",
+      "quiz": {
+        "q": "What is the proposed new FDI limit in public sector banks, up from 20%?",
+        "options": [
+          "26%",
+          "49%",
+          "74%",
+          "100%"
+        ],
+        "answer": 1,
+        "explain": "The government Bill proposes to raise the FDI limit in public sector banks from 20% to 49%."
+      },
+      "tags": [
+        "public sector banks",
+        "FDI",
+        "Parliament",
+        "banking reform"
+      ]
+    },
+    {
+      "id": "news-2026-12-19-06",
+      "type": "news",
+      "category": "economy",
+      "headline": "PSU bank stocks rise on reports of proposed FDI limit hike to 49%",
+      "body": "Shares of public sector banks rose as much as 3.5% on Friday (18 December 2026) after reports that the Centre may raise the FDI limit in state-run banks to 49% from the current 20% under a proposed Banking Corporate Governance Reforms Bill. The Bill is expected in the Winter Session of Parliament, which begins on 21 December. The Nifty PSU Bank index was up 1.6% in afternoon trade, with Punjab National Bank the biggest gainer.",
+      "why_it_matters": "A higher FDI ceiling in state-run banks would affect how much foreign capital can flow into public sector lenders that millions of Indians bank with.",
+      "key_fact": "Proposed FDI limit in PSU banks: 49%, up from 20%",
+      "source_url": "https://www.thehindu.com/business/psu-bank-stocks-rally-up-to-35-on-reports-of-proposed-fdi-limit-hike-to-49/article71830486.ece",
+      "date": "2026-12-19",
+      "quiz": {
+        "q": "Under the proposed Banking Corporate Governance Reforms Bill, what is the likely new FDI limit in public sector banks?",
+        "options": [
+          "20%",
+          "26%",
+          "49%",
+          "74%"
+        ],
+        "answer": 2,
+        "explain": "Reports say the Bill proposes raising the FDI limit in state-run banks to 49% from the current 20%."
+      },
+      "tags": [
+        "PSU banks",
+        "FDI",
+        "Banking Bill",
+        "Parliament"
+      ]
+    },
+    {
+      "id": "news-2026-12-19-07",
+      "type": "news",
+      "category": "economy",
+      "headline": "Net direct tax collections rise 12.16% to ₹19.07 trillion by 17 December",
+      "body": "Provisional Income Tax Department data show net direct tax collections rose 12.16% year-on-year to ₹19.07 trillion as of 17 December in FY27. Net corporate tax grew 14.03% to ₹9.32 trillion, outpacing non-corporate collections, which rose 8.35% to ₹9.14 trillion. Gross collections rose 13.91% to ₹22.80 trillion, but higher refunds of ₹3.73 trillion, up 23.80%, moderated net growth. Gross collections equal about 84.5% of the full-year budget target.",
+      "why_it_matters": "Direct taxes fund a large share of central government spending on schemes and infrastructure, so their trend indicates the government's fiscal room.",
+      "key_fact": "Net direct tax collections: ₹19.07 trillion as of 17 December",
+      "source_url": "https://www.livemint.com/news/corporate-tax-growth-pushes-net-direct-tax-collections-up-12-2-to-rs-19-07-trillion-11797588494493.html",
+      "date": "2026-12-19",
+      "quiz": {
+        "q": "What were India's net direct tax collections as of 17 December in FY27?",
+        "options": [
+          "₹9.32 trillion",
+          "₹19.07 trillion",
+          "₹22.80 trillion",
+          "₹26.97 trillion"
+        ],
+        "answer": 1,
+        "explain": "Net direct tax collections stood at ₹19.07 trillion, up 12.16% year-on-year, while ₹22.80 trillion was the gross figure."
+      },
+      "tags": [
+        "direct taxes",
+        "corporate tax",
+        "Income Tax Department"
+      ]
+    },
+    {
+      "id": "news-2026-12-19-08",
+      "type": "news",
+      "category": "economy",
+      "headline": "RBI minutes show Governor Malhotra sought sharper 50 bps repo rate hike",
+      "body": "Minutes of the RBI's December Monetary Policy Committee meeting, released on Friday, show members agreed on the need for decisive tightening but differed on how much. Governor Sanjay Malhotra made the strongest case, voting for a 50 basis point repo rate hike to 6% to contain retail inflation that rose to 6.09% in October, above the 6% upper tolerance limit. Nagesh Kumar favoured a 25 bps hike, while Ram Singh dissented on stance.",
+      "why_it_matters": "The repo rate is the rate at which the RBI lends to banks, and it directly influences home, auto and business loan EMIs.",
+      "key_fact": "Repo rate raised by 50 bps to 6%",
+      "source_url": "https://www.livemint.com/economy/rbi-minutes-show-governor-malhotra-made-strongest-case-for-sharper-rate-hike-monetary-policy-committee-mpc-11797598155451.html",
+      "date": "2026-12-19",
+      "quiz": {
+        "q": "To what level did the RBI's Monetary Policy Committee raise the repo rate on 4 December?",
+        "options": [
+          "5.5%",
+          "5.75%",
+          "6%",
+          "6.5%"
+        ],
+        "answer": 2,
+        "explain": "The MPC raised the repo rate by 50 basis points to 6%, with five of six members supporting the magnitude."
+      },
+      "tags": [
+        "RBI",
+        "repo rate",
+        "inflation",
+        "MPC"
+      ]
+    },
+    {
+      "id": "news-2026-12-19-09",
+      "type": "news",
+      "category": "economy",
+      "headline": "Bank of Japan raises benchmark rate to 1.5%, highest since 1995",
+      "body": "The Bank of Japan raised its benchmark policy rate by 25 basis points to 1.5%, the highest since 1995, marking its third rate hike in 2026 and the first time in 37 years it has raised borrowing costs three times in a single year. Japan's key inflation gauge rose to 2.6% in November, while a weak yen beyond 160 per dollar and record oil import costs have added to price pressures.",
+      "why_it_matters": "Japan is a major global lender and trading partner, so its rate decisions affect currency markets and borrowing costs worldwide, including in India.",
+      "key_fact": "BOJ policy rate: 1.5%, highest since 1995",
+      "source_url": "https://www.livemint.com/economy/boj-raises-rates-to-30-year-high-third-hike-this-year-why-japan-is-struggling-to-control-inflation-11797565505221.html",
+      "date": "2026-12-19",
+      "quiz": {
+        "q": "What is the Bank of Japan's benchmark policy rate after its latest hike?",
+        "options": [
+          "0.5%",
+          "1%",
+          "1.25%",
+          "1.5%"
+        ],
+        "answer": 3,
+        "explain": "The BOJ raised the rate by 25 basis points to 1.5%, the highest level since 1995."
+      },
+      "tags": [
+        "Bank of Japan",
+        "inflation",
+        "interest rates",
+        "yen"
+      ]
+    },
+    {
+      "id": "news-2026-12-19-10",
+      "type": "news",
+      "category": "economy",
+      "headline": "Government mobilises over ₹1.03 trillion of ₹1.5 trillion target this fiscal",
+      "body": "DIPAM secretary Arunish Chawla said on Friday that the government has mobilised more than ₹1.03 trillion this fiscal through disinvestment, dividends and asset monetisation, including ₹60,261.85 crore from disinvestment, ₹37,024.71 crore in CPSE dividends and ₹6,366.93 crore from asset monetisation. The 6.5% LIC offer for sale raised ₹31,514.89 crore, cutting the government's stake from 96.5% to 90%. Officials expect the ₹1.5 trillion target to be met despite a likely oil-sector dividend shortfall.",
+      "why_it_matters": "Disinvestment and asset monetisation receipts help the government fund the fiscal deficit without additional borrowing, which affects interest rates and taxpayers.",
+      "key_fact": "LIC OFS raised ₹31,514.89 crore, India's largest public offering",
+      "source_url": "https://www.livemint.com/news/dipam-sees-rs-1-5-trillion-mobilisation-target-within-reach-despite-oil-sector-headwinds-11797592928596.html",
+      "date": "2026-12-19",
+      "quiz": {
+        "q": "How much did the government's 6.5% stake sale in LIC raise?",
+        "options": [
+          "₹9,000 crore",
+          "₹16,886 crore",
+          "₹31,514.89 crore",
+          "₹60,261.85 crore"
+        ],
+        "answer": 2,
+        "explain": "The LIC offer for sale fetched ₹31,514.89 crore, described as India's largest public offering, and reduced the government's stake from 96.5% to 90%."
+      },
+      "tags": [
+        "disinvestment",
+        "LIC",
+        "DIPAM",
+        "asset monetisation"
+      ]
+    },
+    {
+      "id": "news-2026-12-19-11",
+      "type": "news",
+      "category": "economy",
+      "headline": "India to keep lower US tariff than rivals under interim trade deal",
+      "body": "Commerce and Industry Minister Piyush Goyal said India will retain a lower tariff rate than competing nations in the US market even if Washington changes its rates. The US Trade Representative proposed a 25% tariff on India, reducible to 17% if a trade deal is reached. Under the deal, nearly half of India's exports, including smartphones and generic pharmaceuticals, would enter the US at zero duty.",
+      "why_it_matters": "The US is India's largest export market, so lower tariffs than rivals like Vietnam and Bangladesh directly affect the competitiveness of Indian exporters.",
+      "key_fact": "17% deal tariff rate for India in the US market",
+      "source_url": "https://www.livemint.com/economy/india-to-have-lower-duty-access-to-us-market-than-peers-at-all-times-goyal-11797602922459.html",
+      "date": "2026-12-19",
+      "quiz": {
+        "q": "What tariff rate has India secured from the US under the proposed trade deal?",
+        "options": [
+          "12%",
+          "17%",
+          "20%",
+          "25%"
+        ],
+        "answer": 1,
+        "explain": "The USTR proposed a 25% tariff on India that can be reduced to 17% if a trade deal is reached."
+      },
+      "tags": [
+        "Trade",
+        "US tariffs",
+        "Exports"
+      ]
+    },
+    {
+      "id": "news-2026-12-19-12",
+      "type": "news",
+      "category": "polity",
+      "headline": "UIDAI deactivates over 3 crore Aadhaar numbers of deceased persons",
+      "body": "The Unique Identification Authority of India has deactivated more than 3 crore Aadhaar numbers belonging to deceased individuals, using data from sources such as the Registrar General of India, state governments, the PDS, banks and the National Social Assistance Programme. The numbers will never be reassigned. UIDAI has also enabled death reporting on the myAadhaar portal, where an authenticated family member can report a death online.",
+      "why_it_matters": "Deactivating Aadhaar numbers of the deceased prevents identity fraud and misuse of welfare benefits, and the online portal makes reporting simpler for families.",
+      "key_fact": "Over 3 crore deceased Aadhaar numbers deactivated",
+      "source_url": "https://www.thehindu.com/news/national/uidai-deactivates-over-3-crore-aadhaar-numbers-of-deceased-persons/article71834136.ece",
+      "date": "2026-12-19",
+      "quiz": {
+        "q": "How many Aadhaar numbers of deceased persons has UIDAI deactivated?",
+        "options": [
+          "More than 1 crore",
+          "More than 2 crore",
+          "More than 3 crore",
+          "More than 5 crore"
+        ],
+        "answer": 2,
+        "explain": "UIDAI said it has deactivated more than 3 crore Aadhaar numbers belonging to deceased individuals."
+      },
+      "tags": [
+        "Aadhaar",
+        "UIDAI",
+        "Identity fraud"
+      ]
+    },
+    {
+      "id": "news-2026-12-19-13",
+      "type": "news",
+      "category": "polity",
+      "headline": "Parliament Winter Session from December 21; key bills on the agenda",
+      "body": "The 272nd Parliament Winter Session is expected to run from December 21 to December 30. The Rajya Sabha may take up six new bills, including one to extend the Delhi Laws (Special Provisions) Act by four years, an amendment to the Anti-Doping Act, 2022, a bill to amend public sector bank governance laws, and three GST amendment bills giving effect to the GST Council's 57th meeting recommendations.",
+      "why_it_matters": "These bills cover GST changes, public sector bank governance and anti-doping rules, all of which affect ordinary taxpayers, bank customers and athletes.",
+      "key_fact": "272nd Parliament Winter Session, December 21 to 30",
+      "source_url": "https://www.livemint.com/news/india/parliaments-winter-session-begins-on-december-21-what-to-expect-list-of-bills-likely-to-be-tabled-11797583399938.html",
+      "date": "2026-12-19",
+      "quiz": {
+        "q": "Which session of Parliament is expected to begin on December 21?",
+        "options": [
+          "270th Winter Session",
+          "271st Winter Session",
+          "272nd Winter Session",
+          "273rd Winter Session"
+        ],
+        "answer": 2,
+        "explain": "The article refers to the 272nd Winter Session, expected to run from December 21 to December 30."
+      },
+      "tags": [
+        "Parliament",
+        "Winter Session",
+        "Bills"
+      ]
+    },
+    {
+      "id": "news-2026-12-19-14",
+      "type": "news",
+      "category": "polity",
+      "headline": "Supreme Court asks Bar Council of India to consider menstrual leave policy",
+      "body": "The Supreme Court asked the Bar Council of India to examine the feasibility of a menstrual leave policy for law students, in consultation with the Consortium of National Law Universities and other stakeholders. The Bench was hearing an appeal by an LL.M. student barred from her end-semester exam for having 51% attendance against the required 75%, citing menstrual health difficulties.",
+      "why_it_matters": "Uniform attendance rules can disadvantage women students, and any policy would be guided by dignity, privacy, non-discrimination and academic fairness.",
+      "key_fact": "Bar Council of India asked to consider menstrual leave policy",
+      "source_url": "https://www.thehindu.com/news/national/supreme-court-asks-bar-council-of-india-to-consider-menstrual-leave-policy-for-law-students/article71828079.ece",
+      "date": "2026-12-19",
+      "quiz": {
+        "q": "Which body has the Supreme Court asked to examine a menstrual leave policy for law students?",
+        "options": [
+          "University Grants Commission",
+          "Bar Council of India",
+          "National Medical Commission",
+          "All India Council for Technical Education"
+        ],
+        "answer": 1,
+        "explain": "The Supreme Court asked the Bar Council of India to examine the feasibility of a menstrual leave policy for law students."
+      },
+      "tags": [
+        "Supreme Court",
+        "Menstrual leave",
+        "Law students"
+      ]
+    },
+    {
+      "id": "news-2026-12-19-15",
+      "type": "news",
+      "category": "polity",
+      "headline": "SC Collegium recommends ASG KM Nataraj for elevation as apex court judge",
+      "body": "The Supreme Court Collegium, led by Chief Justice of India Surya Kant, recommended Additional Solicitor General KM Nataraj for appointment as a Supreme Court judge at its meeting on December 18, 2026. The proposal has been sent to the central government. If approved, Nataraj would enter the apex court directly from the Bar without having served as a High Court judge.",
+      "why_it_matters": "The recommendation is part of the Collegium process for filling vacant Supreme Court positions, and Nataraj would be a direct appointment from the Bar.",
+      "key_fact": "KM Nataraj recommended for Supreme Court judge",
+      "source_url": "https://www.livemint.com/news/india/who-is-km-nataraj-sc-collegium-recommends-additional-solicitor-general-for-elevation-as-apex-court-judge-11797606115313.html",
+      "date": "2026-12-19",
+      "quiz": {
+        "q": "What position did KM Nataraj hold when recommended for the Supreme Court?",
+        "options": [
+          "High Court Chief Justice",
+          "Additional Solicitor General",
+          "Attorney General",
+          "Law Commission Chairman"
+        ],
+        "answer": 1,
+        "explain": "The Collegium recommended KM Nataraj, Senior Advocate and Additional Solicitor General of India, as a Supreme Court judge."
+      },
+      "tags": [
+        "Judiciary",
+        "Supreme Court",
+        "Collegium"
+      ]
+    },
+    {
+      "id": "news-2026-12-19-16",
+      "type": "news",
+      "category": "polity",
+      "headline": "NCPCR drafts child-safety rules for social media and gaming",
+      "body": "The National Commission for Protection of Child Rights (NCPCR) released draft guidelines on the safe and age-appropriate use of social media and gaming platforms by children. The proposals include age-based defaults for 13-15 and 16-17 age groups, verifiable parental consent for children below 13, private-by-default accounts, multi-signal age checks, and muted notifications from 10 pm to 7 am and during school hours. Suggestions are open until January 20, 2027.",
+      "why_it_matters": "These draft rules would change how millions of Indian children use social media and gaming apps, limiting addictive features and protecting their personal data.",
+      "key_fact": "Children below 13 need verifiable parental consent",
+      "source_url": "https://www.livemint.com/news/india/no-autoplay-infinite-scroll-or-algorithmic-feeds-what-ncpcr-proposes-for-childrens-social-media-accounts-11797614036655.html",
+      "date": "2026-12-19",
+      "quiz": {
+        "q": "Under the NCPCR draft guidelines, who can create social media accounts for children below 13?",
+        "options": [
+          "Any child with a verified phone number",
+          "Only platforms after verifiable parental consent",
+          "The District Magistrate",
+          "The school principal"
+        ],
+        "answer": 1,
+        "explain": "Platforms may open accounts for under-13 users only after obtaining verifiable parental consent, and such accounts remain under parent control."
+      },
+      "tags": [
+        "NCPCR",
+        "child safety",
+        "social media",
+        "gaming"
+      ]
+    },
+    {
+      "id": "news-2026-12-19-17",
+      "type": "news",
+      "category": "polity",
+      "headline": "India opens talks on limiting features that hook children online",
+      "body": "India has not proposed a blanket ban on social media for under-18s. Instead, the NCPCR draft guidelines would switch off infinite scroll, autoplay, live streaming and in-app purchases by default for accounts of users who are 13-15 or whose age is unconfirmed. Under-16 accounts would be private, require parental approval for new contacts, and carry default quiet hours. Experts note the guidelines are advisory and lack penalties for non-compliance.",
+      "why_it_matters": "Because NCPCR's role is largely advisory, whether these protections become real for Indian children depends on platform compliance and future binding law.",
+      "key_fact": "Guidelines are advisory, with no penalties",
+      "source_url": "https://www.livemint.com/news/india-children-social-media-use-consultation-ncpcr-11797598743568.html",
+      "date": "2026-12-19",
+      "quiz": {
+        "q": "What is NCPCR's official role regarding the proposed child social media guidelines?",
+        "options": [
+          "Enforcing fines on platforms",
+          "Mostly advisory",
+          "Regulating telecom tariffs",
+          "Conducting State elections"
+        ],
+        "answer": 1,
+        "explain": "The article notes NCPCR's official role is mostly advisory, and the draft does not include penalties for non-compliance."
+      },
+      "tags": [
+        "NCPCR",
+        "regulation",
+        "children",
+        "social media"
+      ]
+    },
+    {
+      "id": "news-2026-12-19-18",
+      "type": "news",
+      "category": "sports",
+      "headline": "SC extends tenure of BCCI office-bearers until further orders",
+      "body": "The Supreme Court directed that the tenure of BCCI office-bearers, including vice-president Rajiv Shukla, will continue till further orders rather than ending under the Justice R.M. Lodha Committee recommendations. A Bench led by Chief Justice of India Surya Kant asked the BCCI and State cricket associations to file affidavits on the National Sports Governance Act, 2025, and posted the matter for hearing after three to four weeks.",
+      "why_it_matters": "The order keeps India's cricket administration in place while the Court decides how the new sports governance law applies to the BCCI and State associations.",
+      "key_fact": "Lodha Committee recommendations govern BCCI tenure",
+      "source_url": "https://www.thehindu.com/sport/cricket/sc-extends-tenure-of-bcci-office-bearers-whose-terms-are-expiring/article71830902.ece",
+      "date": "2026-12-19",
+      "quiz": {
+        "q": "Which committee's recommendations govern the tenure of BCCI office-bearers in this case?",
+        "options": [
+          "Justice R.M. Lodha Committee",
+          "Justice B.N. Srikrishna Committee",
+          "Justice Mukul Mudgal Committee",
+          "Justice K.S. Puttaswamy Committee"
+        ],
+        "answer": 0,
+        "explain": "The Supreme Court has been dealing with the BCCI plea since 2014, and the Lodha Committee's recommendations set the tenure rules under question."
+      },
+      "tags": [
+        "BCCI",
+        "Supreme Court",
+        "cricket",
+        "governance"
+      ]
+    },
+    {
+      "id": "news-2026-12-19-19",
+      "type": "news",
+      "category": "sports",
+      "headline": "Netflix wins U.S. broadcast rights for 2030 and 2034 World Cups",
+      "body": "FIFA announced that Netflix has won the U.S. English- and Spanish-language streaming rights to the 2030 and 2034 men's World Cups. Reports say Netflix's bid was valued between $3.75 billion and $4 billion, nearly $700 million more than rival offers. The 2030 tournament will be co-hosted by Morocco, Portugal and Spain, with special matches in Argentina, Paraguay and Uruguay; the 2034 edition will be held in Saudi Arabia.",
+      "why_it_matters": "It shows a streaming platform taking over a flagship football event from traditional TV, signalling how major sports viewing is shifting online.",
+      "key_fact": "Netflix bid valued at $3.75–4 billion",
+      "source_url": "https://www.thehindu.com/sport/football/fifa-announces-netflix-wins-us-broadcast-rights-to-the-2030-and-2034-mens-world-cups/article71829894.ece",
+      "date": "2026-12-19",
+      "quiz": {
+        "q": "Which streaming platform won the U.S. rights to the 2030 and 2034 men's World Cups?",
+        "options": [
+          "Amazon Prime Video",
+          "Disney+",
+          "Netflix",
+          "Fox Sports"
+        ],
+        "answer": 2,
+        "explain": "FIFA officially announced that Netflix secured the U.S. English- and Spanish-language streaming rights for both tournaments."
+      },
+      "tags": [
+        "FIFA",
+        "Netflix",
+        "World Cup",
+        "sports rights"
+      ]
+    }
+  ]
+}
