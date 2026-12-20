@@ -1,0 +1,564 @@
+{
+  "date": "2026-12-20",
+  "cards": [
+    {
+      "id": "news-2026-12-20-01",
+      "type": "news",
+      "category": "states",
+      "headline": "Coal ministry forms committee to probe Chinakuri mine explosion",
+      "body": "The Union coal ministry has set up a high-level committee to investigate the underground explosion at Eastern Coalfields Ltd's Chinakuri No. 3 colliery in West Bengal's Paschim Bardhaman district, in which 42 people have reportedly died and around 19 workers remain trapped. The committee will examine the cause, safety compliance, gas monitoring and rescue response, and report within 15 days.",
+      "why_it_matters": "Mine safety rules protect lakhs of workers in India's coal belt, so a clear probe into a deadly gas explosion matters for accountability and future safety standards.",
+      "key_fact": "42 deaths reported in Chinakuri mine explosion",
+      "source_url": "https://www.livemint.com/news/chinakuri-mine-explosion-eastern-coalfields-coal-ministry-west-bengal-underground-mine-blast-mining-safety-11797605568482.html",
+      "date": "2026-12-20",
+      "quiz": {
+        "q": "How many deaths have reportedly been recorded in the Chinakuri mine explosion?",
+        "options": [
+          "19",
+          "42",
+          "33",
+          "66"
+        ],
+        "answer": 1,
+        "explain": "The article states that 42 people have reportedly died, while around 19 workers were still trapped."
+      },
+      "tags": [
+        "coal",
+        "mine safety",
+        "West Bengal",
+        "Eastern Coalfields"
+      ]
+    },
+    {
+      "id": "news-2026-12-20-02",
+      "type": "news",
+      "category": "economy",
+      "headline": "Government plans Bill to raise FDI limit in public sector banks to 49%",
+      "body": "The government plans to introduce seven Bills in the Winter Session of Parliament from December 21 to 30, including the Banking Corporate Governance Reforms Bill, 2026, which proposes raising the FDI limit in public sector banks from 20% to 49%. The Congress said it will oppose the Bill, calling it a prelude to privatisation of public sector banks.",
+      "why_it_matters": "Higher foreign investment limits in state-run banks can change how public sector lenders raise capital and compete, so ordinary savers and bank employees have a stake in the debate.",
+      "key_fact": "FDI limit in public sector banks proposed at 49%",
+      "source_url": "https://www.thehindu.com/business/Economy/govt-to-bring-bill-to-raise-fdi-limit-in-public-sector-banks/article71831540.ece",
+      "date": "2026-12-20",
+      "quiz": {
+        "q": "Under the proposed Bill, to what level is the FDI limit in public sector banks to be raised?",
+        "options": [
+          "20%",
+          "33%",
+          "49%",
+          "74%"
+        ],
+        "answer": 2,
+        "explain": "The government plans to raise the limit from 20% to 49% under the Banking Corporate Governance Reforms Bill, 2026."
+      },
+      "tags": [
+        "banking",
+        "FDI",
+        "Parliament",
+        "public sector banks"
+      ]
+    },
+    {
+      "id": "news-2026-12-20-03",
+      "type": "news",
+      "category": "economy",
+      "headline": "RBI MPC minutes show 5-1 vote for 50-bps repo rate hike",
+      "body": "The minutes of the RBI's Monetary Policy Committee meeting revealed a 5-1 vote to raise the benchmark repo rate by 50 basis points to 6%, with external member Dr. Nagesh Kumar favouring a 25-bps hike. Governor Sanjay Malhotra called for a firm and forceful response to inflation, which breached the RBI's upper tolerance limit of 6%.",
+      "why_it_matters": "The repo rate is the rate at which the RBI lends to banks and influences home, car and business loan EMIs, so a 50-bps hike directly raises borrowing costs for ordinary Indians.",
+      "key_fact": "Repo rate raised to 6% by 50 bps",
+      "source_url": "https://www.thehindu.com/business/Economy/rbi-governor-calls-for-firm-and-forceful-response-to-inflation-mpc-minutes-reveal-5-1-vote-for-50-bps-hike/article71834470.ece",
+      "date": "2026-12-20",
+      "quiz": {
+        "q": "What repo rate did the RBI's Monetary Policy Committee raise the benchmark to?",
+        "options": [
+          "5.5%",
+          "6%",
+          "6.5%",
+          "7%"
+        ],
+        "answer": 1,
+        "explain": "The committee raised the repo rate by 50 basis points to 6% at its December 4-6 meeting."
+      },
+      "tags": [
+        "RBI",
+        "repo rate",
+        "inflation",
+        "monetary policy"
+      ]
+    },
+    {
+      "id": "news-2026-12-20-04",
+      "type": "news",
+      "category": "international",
+      "headline": "India to allow 15 EU bank branches over four years under FTA",
+      "body": "Under the free trade agreement signed on December 16, India will allow 15 branches of European Union banks to open over four years. Currently five EU banks operate 33 branches in India and 17 maintain representative offices, while three Indian banks have five branches in the EU. In return, Indian payment firms can enter Europe, building on UPI.",
+      "why_it_matters": "More foreign bank branches can deepen competition and credit access in Indian banking, while easier entry for Indian payment firms in Europe supports the global reach of UPI.",
+      "key_fact": "15 EU bank branches allowed in India over four years",
+      "source_url": "https://www.thehindu.com/business/Economy/india-to-allow-15-eu-bank-branches-over-four-years-under-fta/article71832614.ece",
+      "date": "2026-12-20",
+      "quiz": {
+        "q": "How many EU bank branches will India allow to open over four years under the FTA?",
+        "options": [
+          "5",
+          "10",
+          "15",
+          "33"
+        ],
+        "answer": 2,
+        "explain": "The India-EU FTA FAQs state that 15 EU bank branches can open in India over four years."
+      },
+      "tags": [
+        "India-EU FTA",
+        "banking",
+        "UPI",
+        "trade"
+      ]
+    },
+    {
+      "id": "news-2026-12-20-05",
+      "type": "news",
+      "category": "science",
+      "headline": "Government plans ₹24,000 crore incentives for chip design startups",
+      "body": "The government plans incentives worth up to ₹24,000 crore over five years for chip design startups under Semicon 2.0, with Meity backing 200 startups working on indigenous chip designs. Each startup can get a starting grant of up to ₹15 crore and deployment-linked incentives of up to 9% of net sales, capped at ₹120 crore per company.",
+      "why_it_matters": "Chip design is the high-value part of semiconductors, so building homegrown design firms can reduce India's reliance on imported technology and create skilled jobs.",
+      "key_fact": "₹24,000 crore chip design incentives over five years",
+      "source_url": "https://www.livemint.com/news/indias-startup-chip-incentives-to-exceed-24000-crore-11797601747748.html",
+      "date": "2026-12-20",
+      "quiz": {
+        "q": "What is the total proposed incentive outlay for chip design startups over five years?",
+        "options": [
+          "₹1,280 crore",
+          "₹24,000 crore",
+          "₹15 crore",
+          "₹1.28 lakh crore"
+        ],
+        "answer": 1,
+        "explain": "The article says incentives worth up to ₹24,000 crore over five years are planned, separate from the broader Semicon 2.0 outlay of ₹1.28 lakh crore."
+      },
+      "tags": [
+        "semiconductors",
+        "chips",
+        "Meity",
+        "startups"
+      ]
+    },
+    {
+      "id": "news-2026-12-20-06",
+      "type": "news",
+      "category": "economy",
+      "headline": "Centre may double PM Internship Scheme outlay to ₹10,000 crore",
+      "body": "The government is considering raising the Prime Minister's Internship Scheme outlay to about ₹10,000 crore in the 2027-28 Union Budget, up from ₹4,788 crore this fiscal year. The scheme offers six- to nine-month paid internships at large companies and does not guarantee jobs. Around 60,000 candidates joined the third pilot round, compared with 16,060 in the first two rounds. Finance Minister Nirmala Sitharaman met youth representatives ahead of the Budget.",
+      "why_it_matters": "It signals a larger push to make young graduates more employable, a concern as millions enter the workforce each year.",
+      "key_fact": "Prime Minister's Internship Scheme outlay may rise to about ₹10,000 crore",
+      "source_url": "https://www.livemint.com/economy/union-budget-fy28-internship-scheme-jobs-scheme-india-employment-scheme-11797590952341.html",
+      "date": "2026-12-20",
+      "quiz": {
+        "q": "Which central scheme is the government reportedly planning to expand to about ₹10,000 crore?",
+        "options": [
+          "Prime Minister's Internship Scheme",
+          "Pradhan Mantri Kaushal Vikas Yojana",
+          "Atal Innovation Mission",
+          "Startup India Seed Fund"
+        ],
+        "answer": 0,
+        "explain": "The article says the Prime Minister's Internship Scheme, currently funded at ₹4,788 crore, may get a much larger outlay."
+      },
+      "tags": [
+        "internship",
+        "employment",
+        "budget",
+        "skills"
+      ]
+    },
+    {
+      "id": "news-2026-12-20-07",
+      "type": "news",
+      "category": "polity",
+      "headline": "All-party meeting held ahead of Winter Session of Parliament",
+      "body": "An all-party meeting chaired by Defence Minister Rajnath Singh, convened by Parliamentary Affairs Minister Kiren Rijiju, was held in New Delhi on December 20, 2026, ahead of the Winter Session. The Opposition is expected to raise electoral roll revision, tribal rights and proposed banking reforms. The session runs December 21-30 with seven sittings. The government has listed six new Bills, including three GST amendment Bills and a Banking Corporate Governance Reforms Bill.",
+      "why_it_matters": "Parliament's Winter Session is where key laws such as GST changes and banking reforms are debated and passed, affecting the wider economy.",
+      "key_fact": "Winter Session: December 21-30, 2026, seven sittings",
+      "source_url": "https://www.thehindu.com/news/national/winter-session-of-parliament-all-party-meeting-new-delhi-bjp-opposition-parties-december-20-2026/article71837477.ece",
+      "date": "2026-12-20",
+      "quiz": {
+        "q": "How many sittings will the Winter Session of Parliament have, as stated in the article?",
+        "options": [
+          "Five",
+          "Seven",
+          "Ten",
+          "Twelve"
+        ],
+        "answer": 1,
+        "explain": "The article states the December 21-30 session will have seven sittings."
+      },
+      "tags": [
+        "parliament",
+        "winter session",
+        "bills",
+        "opposition"
+      ]
+    },
+    {
+      "id": "news-2026-12-20-08",
+      "type": "news",
+      "category": "polity",
+      "headline": "Delhi court orders FIR over Sonia Gandhi's electoral roll inclusion",
+      "body": "A Delhi court on December 19, 2026, directed police to register an FIR on a complaint alleging Sonia Gandhi's name appeared in electoral rolls before she acquired Indian citizenship. The complaint cites the 1980 and 1983 rolls for the New Delhi constituency. Home Ministry records show she got citizenship on April 30, 1983. Priyanka Gandhi Vadra called the move politically motivated. Compliance is due by December 22.",
+      "why_it_matters": "It shows how courts can direct police to register FIRs in citizenship and electoral roll disputes involving a senior political leader.",
+      "key_fact": "Sonia Gandhi granted Indian citizenship on April 30, 1983",
+      "source_url": "https://www.thehindu.com/news/national/delhi-court-orders-fir-against-sonia-gandhi-for-alleged-voter-roll-entry-before-citizenship/article71834588.ece",
+      "date": "2026-12-20",
+      "quiz": {
+        "q": "According to the article, on which date was Sonia Gandhi granted Indian citizenship?",
+        "options": [
+          "April 27, 1983",
+          "April 30, 1983",
+          "August 10, 1980",
+          "October 11, 2025"
+        ],
+        "answer": 1,
+        "explain": "Home Ministry records cited in the court order show she was granted Indian citizenship on April 30, 1983."
+      },
+      "tags": [
+        "court",
+        "electoral rolls",
+        "FIR",
+        "citizenship"
+      ]
+    },
+    {
+      "id": "news-2026-12-20-09",
+      "type": "news",
+      "category": "polity",
+      "headline": "Justice BV Nagarathna set to be India's first woman Chief Justice",
+      "body": "Justice BV Nagarathna is expected to become India's first woman Chief Justice of India in September 2027, after Justice Vikram Nath retires. She will be the 55th CJI and serve only 36 days, retiring on October 29, 2027. She was born in Bengaluru on October 30, 1962, and is the daughter of former CJI E S Venkataramiah. She was elevated to the Supreme Court in August 2021.",
+      "why_it_matters": "The Supreme Court has had 52 male Chief Justices since 1950, so her appointment would break a 77-year record.",
+      "key_fact": "Justice BV Nagarathna, expected first woman CJI in 2027",
+      "source_url": "https://www.livemint.com/news/india/who-is-justice-bv-nagarathna-set-to-become-indias-first-woman-chief-justice-in-2027-11797693099969.html",
+      "date": "2026-12-20",
+      "quiz": {
+        "q": "Justice BV Nagarathna is set to become which number Chief Justice of India?",
+        "options": [
+          "The 52nd",
+          "The 53rd",
+          "The 54th",
+          "The 55th"
+        ],
+        "answer": 3,
+        "explain": "The article says she is expected to take over as the 55th CJI after Justice Vikram Nath."
+      },
+      "tags": [
+        "judiciary",
+        "Chief Justice",
+        "women",
+        "Supreme Court"
+      ]
+    },
+    {
+      "id": "news-2026-12-20-10",
+      "type": "news",
+      "category": "polity",
+      "headline": "NCPCR invites public comments on draft child safety guidelines",
+      "body": "The National Commission for Protection of Child Rights (NCPCR) has released draft guidelines for social media, online gaming and AI bots, published on December 18, 2026. Platforms are asked to make safety the default setting for every child under 18. Public suggestions can be submitted until January 20, 2027. NCPCR chairperson Valeti Premchand said the guidelines aim to protect children from harmful content, cyberbullying, grooming and excessive spending on games.",
+      "why_it_matters": "Children increasingly use social media and gaming platforms daily, so default safety settings can shape protections for them online.",
+      "key_fact": "NCPCR draft guidelines; comments open till January 20, 2027",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351978",
+      "date": "2026-12-20",
+      "quiz": {
+        "q": "Which body issued the draft guidelines on child safety for social media and gaming platforms?",
+        "options": [
+          "NCPCR",
+          "NITI Aayog",
+          "TRAI",
+          "NHRC"
+        ],
+        "answer": 0,
+        "explain": "The National Commission for Protection of Child Rights released the draft guidelines for public consultation."
+      },
+      "tags": [
+        "child safety",
+        "social media",
+        "gaming",
+        "NCPCR"
+      ]
+    },
+    {
+      "id": "news-2026-12-20-11",
+      "type": "news",
+      "category": "states",
+      "headline": "Maharashtra Assembly passes Clinical Establishments Bill",
+      "body": "The Maharashtra Legislative Assembly passed the Clinical Establishments Bill, making registration mandatory for clinics, dispensaries, day-care centres, pathology labs and diagnostic centres across all recognised systems of medicine, including Allopathy, Ayurveda, Homoeopathy, Siddha and Unani. Penalties are tiered: up to ₹1 lakh for a first offence, ₹3 lakh for a second and up to ₹5 lakh for subsequent violations. The implementation date is not yet announced.",
+      "why_it_matters": "A state law requiring registration and penalising unregistered facilities gives patients a clearer, more accountable standard for the clinics and labs they use.",
+      "key_fact": "Penalties up to ₹1 lakh, ₹3 lakh, ₹5 lakh for repeat offences",
+      "source_url": "https://www.thehindu.com/news/national/maharashtra/clinical-establishments-bill-passed-in-maharashtra-assembly/article71832727.ece",
+      "date": "2026-12-20",
+      "quiz": {
+        "q": "Under the newly passed Maharashtra Clinical Establishments Bill, what is the maximum fine for a first offence by an unregistered establishment?",
+        "options": [
+          "₹50,000",
+          "₹1 lakh",
+          "₹3 lakh",
+          "₹5 lakh"
+        ],
+        "answer": 1,
+        "explain": "The Bill sets a tiered penalty of up to ₹1 lakh for the first offence, ₹3 lakh for the second and up to ₹5 lakh for subsequent violations."
+      },
+      "tags": [
+        "Maharashtra",
+        "healthcare",
+        "regulation",
+        "state law"
+      ]
+    },
+    {
+      "id": "news-2026-12-20-12",
+      "type": "news",
+      "category": "environment",
+      "headline": "SC sets up nine-member panel on Vantara animal acquisitions",
+      "body": "The Supreme Court constituted a nine-member Special Commission headed by retired Justice Jasti Chelameswar to examine animal acquisitions, wildlife imports and animal care at two facilities linked to Vantara, Reliance Industries' wildlife rescue centre in Jamnagar. A three-judge bench limited the inquiry to events after September 15, 2025, when an earlier SIT report on the matter was accepted, and said closed matters will not be reopened.",
+      "why_it_matters": "It shows the judiciary independently scrutinising how private wildlife facilities acquire and keep animals, a matter of concern for conservation and animal welfare law.",
+      "key_fact": "Justice Jasti Chelameswar heads the Special Commission",
+      "source_url": "https://www.livemint.com/news/india/sc-forms-nine-member-panel-to-examine-vantara-s-animal-acquisitions-all-you-need-to-know-about-the-alleged-violations-11797665310345.html",
+      "date": "2026-12-20",
+      "quiz": {
+        "q": "Who heads the Supreme Court-appointed Special Commission examining allegations linked to Vantara?",
+        "options": [
+          "Justice Jasti Chelameswar",
+          "Justice Prashant Kumar Mishra",
+          "Justice Vijay Bishnoi",
+          "Justice Shree Chandrashekhar"
+        ],
+        "answer": 0,
+        "explain": "Retired judge Justice Jasti Chelameswar heads the nine-member panel; the other three named are judges on the bench that passed the order."
+      },
+      "tags": [
+        "Supreme Court",
+        "wildlife",
+        "Vantara",
+        "conservation"
+      ]
+    },
+    {
+      "id": "news-2026-12-20-13",
+      "type": "news",
+      "category": "science",
+      "headline": "DRDO plans 11 machines to test aero engine materials",
+      "body": "DRDO's Bengaluru-based Gas Turbine Research Establishment has issued a request for proposal to procure 11 specialised testing machines for aircraft engine materials. Eight high-cycle fatigue machines, two rotating-bending machines and one fracture toughness machine will be installed at the Aeronautical Materials Testing Laboratory in Hyderabad, run by MIDHANI. The equipment will test superalloys, titanium alloys and high-strength steels at temperatures up to 1,200 degrees Celsius.",
+      "why_it_matters": "Indigenous aero engine development is a long-standing Indian technological gap, and testing materials in-house reduces dependence on foreign laboratories.",
+      "key_fact": "11 machines to test engine materials up to 1,200°C",
+      "source_url": "https://www.livemint.com/news/india/indias-big-push-for-indigenous-aero-engines-11-machines-to-test-materials-at-extreme-temperatures-11797691484987.html",
+      "date": "2026-12-20",
+      "quiz": {
+        "q": "Up to how many degrees Celsius will the new DRDO testing machines test aero engine materials?",
+        "options": [
+          "800°C",
+          "1,000°C",
+          "1,200°C",
+          "1,500°C"
+        ],
+        "answer": 2,
+        "explain": "The machines will evaluate superalloys, titanium alloys and high-strength steels under conditions including temperatures of up to 1,200 degrees Celsius."
+      },
+      "tags": [
+        "DRDO",
+        "aero engines",
+        "defence",
+        "testing"
+      ]
+    },
+    {
+      "id": "news-2026-12-20-14",
+      "type": "news",
+      "category": "economy",
+      "headline": "₹92 crore siphoned from Bank of Maharashtra accounts",
+      "body": "Cyber fraudsters allegedly siphoned ₹92 crore from Bank of Maharashtra between December 14 and 17 by exploiting vulnerabilities in its online banking portal, Pune Police Commissioner Amitesh Kumar said. Of this, ₹3.5 crore came from the BCCI's account and ₹88 crore from an account linked to Maharashtra's Chief Minister Gram Sadak Yojana. An FIR was registered on December 19 and multiple teams are investigating; the bank said operations were not materially affected.",
+      "why_it_matters": "It underlines how a single banking portal flaw can drain public scheme funds and major institutional accounts, making cyber security in public sector banks a citizen concern.",
+      "key_fact": "₹92 crore siphoned; ₹88 crore from MSRDC-linked road scheme account",
+      "source_url": "https://www.thehindu.com/news/national/maharashtra/cybercriminals-siphon-off-92-cr-from-bank-of-maharashtra-bcci-state-scheme-accounts-hit/article71836276.ece",
+      "date": "2026-12-20",
+      "quiz": {
+        "q": "How much was allegedly siphoned from the account linked to the Chief Minister Gram Sadak Yojana?",
+        "options": [
+          "₹3.5 crore",
+          "₹88 crore",
+          "₹92 crore",
+          "₹12 crore"
+        ],
+        "answer": 1,
+        "explain": "Of the ₹92 crore total, ₹3.5 crore was taken from the BCCI account and ₹88 crore from the account linked to the Chief Minister Gram Sadak Yojana."
+      },
+      "tags": [
+        "cyber fraud",
+        "Bank of Maharashtra",
+        "banking",
+        "BCCI"
+      ]
+    },
+    {
+      "id": "news-2026-12-20-15",
+      "type": "news",
+      "category": "economy",
+      "headline": "Government pushes export credit to boost India's exports",
+      "body": "India's total exports reached $863.1 billion in 2025-26, the fifth consecutive year of growth, and are estimated at $568.84 billion during April-October 2026, up 16.66% year-on-year. Public sector banks have been advised to expand export credit, especially for MSMEs, and to aim for at least 20% growth in export financing by March 2027. Export credit outstanding was about ₹2.33 lakh crore in 2025-26, up 7.9%.",
+      "why_it_matters": "Easier export credit helps small businesses sell abroad, supporting jobs and foreign exchange earnings amid global trade uncertainty.",
+      "key_fact": "Exports at $863.1 billion in 2025-26",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351890",
+      "date": "2026-12-20",
+      "quiz": {
+        "q": "What was India's total export value in 2025-26?",
+        "options": [
+          "$568.84 billion",
+          "$863.1 billion",
+          "$233 billion",
+          "$863.1 crore"
+        ],
+        "answer": 1,
+        "explain": "The article states total exports reached $863.1 billion in 2025-26, marking the fifth straight year of growth."
+      },
+      "tags": [
+        "exports",
+        "MSME",
+        "banking",
+        "economy"
+      ]
+    },
+    {
+      "id": "news-2026-12-20-16",
+      "type": "news",
+      "category": "economy",
+      "headline": "RBI calls viral ₹10 plastic note video fake",
+      "body": "The Reserve Bank of India has warned people about a widely shared video claiming to show a new plastic ₹10 currency note. The RBI clarified on Friday, 18 December 2026, that the note shown is a forged Indian currency note being passed off as a polymer note, and that it has not issued any such banknotes. The central bank asked the public to rely only on its official announcements about currency design changes.",
+      "why_it_matters": "Currency is issued only by the RBI, so viral videos claiming new note designs are a common source of confusion and fraud; checking official RBI announcements is the reliable way to verify such claims.",
+      "key_fact": "The RBI has not issued any polymer ₹10 banknote.",
+      "source_url": "https://www.livemint.com/news/india/rbi-warns-against-fake-10-plastic-note-video-has-india-really-issued-new-polymer-currency-11797689531741.html",
+      "date": "2026-12-20",
+      "quiz": {
+        "q": "What has the RBI clarified about the ₹10 plastic note shown in the viral video?",
+        "options": [
+          "It is a real polymer note in limited circulation",
+          "It is a forged Indian currency note, not issued by the RBI",
+          "It is a proposed design for field trials",
+          "It is an old paper note withdrawn in 2002"
+        ],
+        "answer": 1,
+        "explain": "The RBI described the note in the video as a forged Indian currency note presented falsely as a new plastic note."
+      },
+      "tags": [
+        "RBI",
+        "currency",
+        "fake notes",
+        "polymer"
+      ]
+    },
+    {
+      "id": "news-2026-12-20-17",
+      "type": "news",
+      "category": "economy",
+      "headline": "India offers limited tariff cuts on imported US farm goods",
+      "body": "Under an interim trade agreement with the US, India has offered tariff concessions on select American agricultural products, including apples, soybean oil, animal feed and tree nuts. Commerce Minister Piyush Goyal said on 18 December that only products India already imports will get lower duties, through restricted quotas. The apple quota starts at 1 lakh metric tonnes in year one, rising to 1.5 lakh tonnes by year three; the DDGS quota is 5 lakh tonnes.",
+      "why_it_matters": "India is a major importer of edible oils and many fruits, so quota-based tariff cuts can ease domestic supply, but the limit protects farmers by keeping the wider farm market closed.",
+      "key_fact": "Apple quota starts at 1 lakh metric tonnes in year one.",
+      "source_url": "https://www.livemint.com/economy/apples-soya-oil-and-animal-feed-india-offers-tariff-cuts-on-us-farm-products-it-already-imports-what-does-it-mean-11797693505828.html",
+      "date": "2026-12-20",
+      "quiz": {
+        "q": "How much US apple will be allowed at lower import duty in the first year under the interim trade agreement?",
+        "options": [
+          "50,000 metric tonnes",
+          "1 lakh metric tonnes",
+          "1.25 lakh metric tonnes",
+          "1.5 lakh metric tonnes"
+        ],
+        "answer": 1,
+        "explain": "The apple quota starts at 1 lakh metric tonnes in the first year, rising to 1.25 lakh in the second and 1.5 lakh from the third year."
+      },
+      "tags": [
+        "trade",
+        "US",
+        "tariffs",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "news-2026-12-20-18",
+      "type": "news",
+      "category": "science",
+      "headline": "Navy inducts INS Amini and diving support craft DSC A22",
+      "body": "The Indian Navy inducted two platforms at Visakhapatnam on 18 December 2026: the anti-submarine warfare shallow water craft INS Amini and the indigenously designed diving support craft DSC A22. Vice Admiral Sanjay Bhalla chaired the ceremony. INS Amini, built by Garden Reach Shipbuilders and Engineers, is waterjet-propelled and carries light torpedoes, indigenous rocket launchers and sonar. DSC A22, built by Titagarh Rail Systems, has a catamaran hull for stability and deck space.",
+      "why_it_matters": "Indigenous induction strengthens the Navy's underwater and coastal capabilities on the eastern seaboard, and shows defence platforms are increasingly designed and built within India.",
+      "key_fact": "INS Amini is an anti-submarine warfare shallow water craft built by GRSE.",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351926",
+      "date": "2026-12-20",
+      "quiz": {
+        "q": "What kind of vessel is INS Amini?",
+        "options": [
+          "A nuclear-powered attack submarine",
+          "An anti-submarine warfare shallow water craft",
+          "A diving support craft with a catamaran hull",
+          "A destroyer built by Titagarh Rail Systems"
+        ],
+        "answer": 1,
+        "explain": "INS Amini is an anti-submarine warfare shallow water craft designed and built indigenously by GRSE."
+      },
+      "tags": [
+        "Indian Navy",
+        "indigenous defence",
+        "GRSE",
+        "Visakhapatnam"
+      ]
+    },
+    {
+      "id": "news-2026-12-20-19",
+      "type": "news",
+      "category": "science",
+      "headline": "Jitendra Singh: AI, deep tech can make India a manufacturing hub",
+      "body": "Science and Technology Minister Dr Jitendra Singh said India can become a global manufacturing hub before 2047 through technology-driven growth, indigenous innovation and expanded private sector participation. Speaking at the Economic Times Global Manufacturing Conclave and Awards 2026, he said the next industrial revolution will be shaped by artificial intelligence, deep tech and quantum technology. He also cited the National Manufacturing Mission announced in Budget 2025-26.",
+      "why_it_matters": "Manufacturing and technology policy directly shape jobs and industrial capacity, and the government's stated goal of a developed India by 2047 is a key reference point for reading such policy statements.",
+      "key_fact": "National Manufacturing Mission was announced in Budget 2025-26.",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351918",
+      "date": "2026-12-20",
+      "quiz": {
+        "q": "Where was the National Manufacturing Mission announced, according to the minister?",
+        "options": [
+          "Union Budget 2025-26",
+          "The 2026 Economic Survey",
+          "The 2022 defence MoU with Egypt",
+          "The 2026 manufacturing conclave awards"
+        ],
+        "answer": 0,
+        "explain": "Dr Jitendra Singh referred to the National Manufacturing Mission as announced in the Union Budget 2025-26."
+      },
+      "tags": [
+        "manufacturing",
+        "AI",
+        "quantum technology",
+        "Budget"
+      ]
+    },
+    {
+      "id": "news-2026-12-20-20",
+      "type": "news",
+      "category": "international",
+      "headline": "Rajnath Singh to hold defence talks with Egypt's defence minister",
+      "body": "Defence Minister Rajnath Singh will hold bilateral talks with Egypt's Defence and Military Production Minister and Commander-in-Chief of the Armed Forces, Lt Gen Ashraf Salem Zaher, in New Delhi on 21 December 2026. The two-day visit ends on 22 December and includes interactions with Indian defence industry representatives on manufacturing, technology cooperation, joint ventures and co-production. India and Egypt elevated ties to a strategic partnership in 2023.",
+      "why_it_matters": "Egypt is a partner for Indian defence exports and Indian Ocean security, so industry-level talks with visiting defence ministers can translate into co-production and export opportunities for India's arms sector.",
+      "key_fact": "India and Egypt became strategic partners in 2023.",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352024",
+      "date": "2026-12-20",
+      "quiz": {
+        "q": "In which year did India and Egypt elevate their relations to a strategic partnership?",
+        "options": [
+          "2019",
+          "2021",
+          "2023",
+          "2026"
+        ],
+        "answer": 2,
+        "explain": "The article states that India and Egypt elevated their relations to a strategic partnership in 2023."
+      },
+      "tags": [
+        "defence",
+        "Egypt",
+        "strategic partnership"
+      ]
+    }
+  ]
+}
