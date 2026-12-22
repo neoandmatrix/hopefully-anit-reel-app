@@ -1,0 +1,550 @@
+{
+  "date": "2026-12-22",
+  "cards": [
+    {
+      "id": "news-2026-12-22-01",
+      "type": "news",
+      "category": "polity",
+      "headline": "Supreme Court reaches full sanctioned strength of 38 judges",
+      "body": "Chief Justice of India Surya Kant administered the oath to Justices Ashwani Kumar Mishra and K.M. Nataraj on December 22, 2026, a day after the Centre notified their appointments. The court now has its full sanctioned strength of 38 judges for the first time since the strength was raised earlier this year. Justice Nataraj is a rare serving Additional Solicitor-General elevated directly.",
+      "why_it_matters": "A full-strength Supreme Court matters because it decides how the country's highest court manages its heavy case load and shapes its future leadership.",
+      "key_fact": "Supreme Court sanctioned strength: 38 judges",
+      "source_url": "https://www.thehindu.com/news/national/supreme-court-gets-two-new-judges-reaches-full-sanctioned-strength-of-38/article71844051.ece",
+      "date": "2026-12-22",
+      "quiz": {
+        "q": "What is the Supreme Court's sanctioned strength that the two new appointments filled?",
+        "options": [
+          "31 judges",
+          "34 judges",
+          "38 judges",
+          "42 judges"
+        ],
+        "answer": 2,
+        "explain": "The article states the court reached its full sanctioned strength of 38 judges for the first time since the strength was increased."
+      },
+      "tags": [
+        "Supreme Court",
+        "Judiciary",
+        "Appointments"
+      ]
+    },
+    {
+      "id": "news-2026-12-22-02",
+      "type": "news",
+      "category": "polity",
+      "headline": "Tribal rights protests disrupt both Houses on Winter Session's first day",
+      "body": "Both Houses of Parliament were disrupted on December 21, 2026, as the Opposition raised tribal rights, sparked by Adivasi protesters storming the Chhattisgarh Assembly last week. The Lok Sabha was adjourned twice and the Rajya Sabha three times. Parliamentary Affairs Minister Kiren Rijiju accused the Opposition of raising the issue for political gains, noting that President Droupadi Murmu is the first tribal woman Head of State.",
+      "why_it_matters": "Repeated adjournments stall legislative business, which matters to citizens because Bills and discussions on public issues get delayed.",
+      "key_fact": "Winter Session began December 21, 2026",
+      "source_url": "https://www.thehindu.com/news/national/lok-sabha-adjourned-for-day-amid-opposition-protest-over-tribal-rights-issue/article71840714.ece",
+      "date": "2026-12-22",
+      "quiz": {
+        "q": "Which issue led to disruptions in both Houses on the first day of the Winter Session?",
+        "options": [
+          "Farm subsidies",
+          "Tribal rights",
+          "Fuel prices",
+          "Railway safety"
+        ],
+        "answer": 1,
+        "explain": "The article says Opposition members raised tribal rights, sparked by Adivasi protesters storming the Chhattisgarh Assembly."
+      },
+      "tags": [
+        "Parliament",
+        "Winter Session",
+        "Tribal rights"
+      ]
+    },
+    {
+      "id": "news-2026-12-22-03",
+      "type": "news",
+      "category": "economy",
+      "headline": "Three GST amendment Bills introduced to ease compliance and regulation",
+      "body": "Finance Minister Nirmala Sitharaman introduced three GST amendment Bills in the Lok Sabha on December 21, 2026, implementing changes from the 57th GST Council meeting in October 2026. The changes include removing GST officers' power of arrest, raising the prosecution threshold to ₹5 crore, and doing away with tax notices where the tax involved is below ₹10,000. Services to foreign branches will count as exports.",
+      "why_it_matters": "Easier GST compliance and higher prosecution thresholds affect small businesses and taxpayers, who face fewer notices and lower litigation risk.",
+      "key_fact": "GST prosecution threshold raised to ₹5 crore",
+      "source_url": "https://www.thehindu.com/business/Economy/winter-session-of-parliament-nirmala-sitharaman-introduces-three-gst-amendment-bills-in-lok-sabha/article71840683.ece",
+      "date": "2026-12-22",
+      "quiz": {
+        "q": "To what level is the GST prosecution threshold proposed to be raised?",
+        "options": [
+          "₹1 crore",
+          "₹2 crore",
+          "₹5 crore",
+          "₹10 crore"
+        ],
+        "answer": 2,
+        "explain": "The Bills propose raising the GST prosecution threshold to ₹5 crore, among other compliance changes."
+      },
+      "tags": [
+        "GST",
+        "Parliament",
+        "Taxation"
+      ]
+    },
+    {
+      "id": "news-2026-12-22-04",
+      "type": "news",
+      "category": "economy",
+      "headline": "GST Bills propose faster refunds and removal of arrest powers",
+      "body": "Finance Minister Nirmala Sitharaman introduced three GST amendment Bills in the Lok Sabha, following recommendations of the 57th GST Council meeting on October 8. They propose system-based and provisional refunds of up to 90% of eligible claims, with refund orders to be issued within 60 days, and removal of officers' arrest powers. The CGST and UTGST amendments are set to take effect from April 1, 2027.",
+      "why_it_matters": "Faster refunds free up working capital for exporters and businesses, and removing arrest powers reduces fear of arbitrary action under GST.",
+      "key_fact": "GST Bills propose refunds within 60 days",
+      "source_url": "https://www.livemint.com/news/india/gst-amendment-bills-2026-central-gst-amendment-bill-11797853345223.html",
+      "date": "2026-12-22",
+      "quiz": {
+        "q": "How much provisional refund can eligible GST claims get under the proposed Bill?",
+        "options": [
+          "Up to 50%",
+          "Up to 70%",
+          "Up to 80%",
+          "Up to 90%"
+        ],
+        "answer": 3,
+        "explain": "The Central GST (Amendment) Bill proposes provisional refunds of up to 90% of eligible claims for zero-rated supplies and unutilised ITC."
+      },
+      "tags": [
+        "GST",
+        "Refunds",
+        "Parliament"
+      ]
+    },
+    {
+      "id": "news-2026-12-22-05",
+      "type": "news",
+      "category": "economy",
+      "headline": "Government seeks Parliament nod for ₹1.10 trillion extra net spending",
+      "body": "The government tabled the first batch of supplementary demands for grants for FY27 in the Lok Sabha, seeking net additional spending of over ₹1.10 trillion. Total additional expenditure is ₹1.57 trillion, with ₹47,275 crore met through savings and receipts. Higher needs include fertiliser and food subsidies and ₹30,614 crore for renewable energy, including the rooftop solar programme.",
+      "why_it_matters": "Supplementary spending shapes how much the government borrows and spends on subsidies and schemes, affecting the fiscal deficit",
+      "key_fact": "Net additional spending sought: over ₹1.10 trillion",
+      "source_url": "https://www.livemint.com/economy/supplementary-demands-grants-govt-seeks-parliament-nod-extra-net-spending-1-10-trillion-fy27-11797857698002.html",
+      "date": "2026-12-22",
+      "quiz": {
+        "q": "How much net additional spending did the government seek in the first supplementary demands for FY27?",
+        "options": [
+          "Over ₹47,000 crore",
+          "Over ₹1.10 trillion",
+          "Over ₹1.57 trillion",
+          "Over ₹30,000 crore"
+        ],
+        "answer": 1,
+        "explain": "The government sought net additional spending of more than ₹1.10 trillion, with total additional expenditure of ₹1.57 trillion."
+      },
+      "tags": [
+        "Budget",
+        "Parliament",
+        "Subsidies"
+      ]
+    },
+    {
+      "id": "news-2026-12-22-06",
+      "type": "news",
+      "category": "economy",
+      "headline": "RBI discusses liquidity strain ahead of $72.6 billion CD maturities",
+      "body": "The RBI has consulted lenders on refinancing plans as certificates of deposit worth ₹6.7 trillion ($72.6 billion) mature between December 21 and March 31, a period when cash conditions typically tighten. The banking-system liquidity deficit widened to over ₹3 trillion last week. The RBI has injected nearly ₹5 trillion through 14-day and 28-day variable-rate repo operations over the past two weeks.",
+      "why_it_matters": "Tighter banking liquidity can affect loan availability and interest rates, so the RBI's cash management matters for borrowers and depositors.",
+      "key_fact": "₹6.7 trillion in CDs mature between December 21 and March 31",
+      "source_url": "https://www.livemint.com/news/rbi-discusses-liquidity-strain-ahead-of-heavy-bulk-deposit-maturities-bankers-say-11797843991032.html",
+      "date": "2026-12-22",
+      "quiz": {
+        "q": "What is the value of certificates of deposit maturing between December 21 and March 31?",
+        "options": [
+          "₹3 trillion",
+          "₹5 trillion",
+          "₹6.7 trillion",
+          "₹72.6 trillion"
+        ],
+        "answer": 2,
+        "explain": "The article states that CDs worth ₹6.7 trillion ($72.6 billion) are due to mature in that period."
+      },
+      "tags": [
+        "RBI",
+        "liquidity",
+        "banking",
+        "CDs"
+      ]
+    },
+    {
+      "id": "news-2026-12-22-07",
+      "type": "news",
+      "category": "economy",
+      "headline": "Core sector growth slows to 4.5% in November as fertiliser output contracts",
+      "body": "India's core sector growth slowed to 4.5% in November from a revised 11.6% in October. Fertiliser production contracted 20.5%, extending its decline for the eighth consecutive month, while cement, natural gas and crude oil output also fell. Electricity was the strongest performer at 12.1%. The index tracks output across nine infrastructure sectors.",
+      "why_it_matters": "The core sector index is a key gauge of industrial activity and infrastructure output, which affects overall economic growth.",
+      "key_fact": "Core sector growth slowed to 4.5% in November",
+      "source_url": "https://www.livemint.com/economy/core-sector-growth-slows-in-november-fertilizer-cement-output-crude-oil-11797854647354.html",
+      "date": "2026-12-22",
+      "quiz": {
+        "q": "What was India's core sector growth in November?",
+        "options": [
+          "11.6%",
+          "4.5%",
+          "12.1%",
+          "3.5%"
+        ],
+        "answer": 1,
+        "explain": "The article states core sector growth slowed to 4.5% in November from 11.6% in October."
+      },
+      "tags": [
+        "core sector",
+        "economy",
+        "industrial output"
+      ]
+    },
+    {
+      "id": "news-2026-12-22-08",
+      "type": "news",
+      "category": "international",
+      "headline": "India's US, EU, Canada trade deals open $1 trillion market: Goyal",
+      "body": "Commerce Minister Piyush Goyal told the Rajya Sabha that India's trade agreements with the US, EU and Canada could open markets worth over $1 trillion for labour-intensive sectors such as textiles, leather, footwear and marine products. The three agreements connect Indian businesses to economies worth more than $60 trillion, nearly half of global GDP.",
+      "why_it_matters": "These agreements can boost exports, attract investment and create jobs, especially for MSMEs and workers in labour-intensive sectors.",
+      "key_fact": "India has concluded 10 trade agreements covering 39 countries in six years",
+      "source_url": "https://www.livemint.com/economy/indias-us-eu-and-canada-trade-deals-open-1-trillion-market-for-exporters-says-piyush-goyal-11797854910257.html",
+      "date": "2026-12-22",
+      "quiz": {
+        "q": "How many trade agreements has India concluded covering 39 countries over the past six years, according to Goyal?",
+        "options": [
+          "3",
+          "6",
+          "10",
+          "39"
+        ],
+        "answer": 2,
+        "explain": "Goyal said India has concluded 10 trade agreements covering 39 countries over the past six years."
+      },
+      "tags": [
+        "trade",
+        "exports",
+        "Piyush Goyal"
+      ]
+    },
+    {
+      "id": "news-2026-12-22-09",
+      "type": "news",
+      "category": "international",
+      "headline": "Rajnath Singh holds defence talks with Egypt's Defence Minister",
+      "body": "Defence Minister Rajnath Singh met Egypt's Defence and Military Production Minister, Lieutenant General Ashraf Salem Zaher, in New Delhi on December 21, 2026. They reviewed defence cooperation and discussed joint production, supply chain integration, cybersecurity, military medicine, and expanding military exercises. The two navies exchanged Implementing Arrangements on Hydrography.",
+      "why_it_matters": "Stronger India-Egypt defence ties can boost India's defence exports and support maritime security in a strategically important region.",
+      "key_fact": "India and Egypt agreed to expand joint defence production",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352860",
+      "date": "2026-12-22",
+      "quiz": {
+        "q": "What did the two navies exchange during the India-Egypt defence talks?",
+        "options": [
+          "Implementing Arrangements on Hydrography",
+          "A joint production agreement",
+          "A military medicine pact",
+          "A cybersecurity framework"
+        ],
+        "answer": 0,
+        "explain": "The article states that both sides welcomed the exchange of Implementing Arrangements on Hydrography between the two navies."
+      },
+      "tags": [
+        "defence",
+        "India-Egypt",
+        "Rajnath Singh"
+      ]
+    },
+    {
+      "id": "news-2026-12-22-10",
+      "type": "news",
+      "category": "international",
+      "headline": "India, Egypt agree to expand defence industrial collaboration",
+      "body": "India and Egypt on December 21, 2026 agreed to expand defence industrial collaboration, focusing on joint production and supply chain integration. Defence Minister Rajnath Singh held bilateral talks with Egyptian counterpart Lieutenant General Ashraf Salem Zaher in New Delhi. Discussions covered cybersecurity, military medicine, training, and expanding military exercises, besides hydrography arrangements between the navies.",
+      "why_it_matters": "Defence co-production with Egypt can open export opportunities for India's growing defence industry and deepen strategic ties.",
+      "key_fact": "Focus on joint production and supply chain integration",
+      "source_url": "https://www.thehindu.com/news/national/india-egypt-explore-joint-defence-production-and-supply-chain-integration/article71842230.ece",
+      "date": "2026-12-22",
+      "quiz": {
+        "q": "What is the main focus of the expanded India-Egypt defence industrial collaboration?",
+        "options": [
+          "Joint production and supply chain integration",
+          "Nuclear submarine development",
+          "Aerospace and satellite launches",
+          "Cyber warfare capabilities"
+        ],
+        "answer": 0,
+        "explain": "The article states the two sides agreed to expand defence industrial cooperation, particularly in co-production and supply chain integration."
+      },
+      "tags": [
+        "defence",
+        "India-Egypt",
+        "co-production"
+      ]
+    },
+    {
+      "id": "news-2026-12-22-11",
+      "type": "news",
+      "category": "international",
+      "headline": "MEA summons Pakistan diplomat over Punjab border infiltration incident",
+      "body": "India's Ministry of External Affairs summoned a senior Pakistan High Commission diplomat on December 20, 2026, over a December 17 infiltration along the international border in the Punjab sector. The MEA said an armed intruder crossed 180 metres into Indian territory and fired at the BSF, which retaliated. Pakistan summoned the Indian Deputy High Commissioner in response and refused to take custody of the body.",
+      "why_it_matters": "Repeated infiltration and smuggling attempts along the India-Pakistan border directly affect border security and the safety of residents in Punjab and other frontier states.",
+      "key_fact": "Armed intruder crossed 180 metres into Indian territory",
+      "source_url": "https://www.thehindu.com/news/national/ministry-of-external-affairs-india-summons-pakistan-diplomat-cross-border-infiltration-ferozepur-border-security/article71837751.ece",
+      "date": "2026-12-22",
+      "quiz": {
+        "q": "How far into Indian territory did the armed intruder penetrate, according to the MEA?",
+        "options": [
+          "80 metres",
+          "180 metres",
+          "500 metres",
+          "1,800 metres"
+        ],
+        "answer": 1,
+        "explain": "The MEA stated that the intruder had infiltrated 180 metres into Indian territory before the BSF retaliated."
+      },
+      "tags": [
+        "India-Pakistan",
+        "BSF",
+        "Border Security",
+        "MEA"
+      ]
+    },
+    {
+      "id": "news-2026-12-22-12",
+      "type": "news",
+      "category": "international",
+      "headline": "UN Security Council names Catherine Pollard as interim UN chief",
+      "body": "The UN Security Council voted on December 21, 2026, to appoint Catherine Pollard as interim UN Secretary-General after failing to select a permanent replacement for Antonio Guterres. Pollard, under-secretary-general for management strategy, policy and compliance, will serve from January 1 to February 28, subject to General Assembly ratification. The deadlock reportedly centred on Britain's objection to the Emirati candidate Lana Nusseibeh over Sudan.",
+      "why_it_matters": "The UN Secretary-General leads the world body on peace, climate and humanitarian issues, so who holds the post matters to every member country, including India.",
+      "key_fact": "Catherine Pollard, interim UN chief from Guyana",
+      "source_url": "https://www.thehindu.com/news/international/security-council-picks-top-official-catherine-pollard-as-interim-un-chief/article71842843.ece",
+      "date": "2026-12-22",
+      "quiz": {
+        "q": "Who was named interim UN Secretary-General by the Security Council?",
+        "options": [
+          "Lana Nusseibeh",
+          "Antonio Guterres",
+          "Catherine Pollard",
+          "Stephane Dujarric"
+        ],
+        "answer": 2,
+        "explain": "The Security Council voted to name Catherine Pollard as the interim UN chief after the selection process reached an impasse."
+      },
+      "tags": [
+        "United Nations",
+        "Security Council",
+        "Diplomacy"
+      ]
+    },
+    {
+      "id": "news-2026-12-22-13",
+      "type": "news",
+      "category": "science",
+      "headline": "ISRO validates Crew Module Uprighting System for Gaganyaan mission",
+      "body": "ISRO has completed the functional validation test of the Crew Module Uprighting System (CMUS), a key step towards safe recovery of the Gaganyaan Crew Module after its sea splashdown. The system uses high-pressure gas bottles and primary and secondary floats and can keep a six-tonne module upright. The test at the Liquid Propulsion System Centre, Thiruvananthapuram, on December 18 involved inflating three 400-litre secondary floats.",
+      "why_it_matters": "Gaganyaan is India's first human spaceflight programme, and ensuring astronauts can be safely recovered after splashdown is essential to its success.",
+      "key_fact": "CMUS can float a six-tonne Crew Module",
+      "source_url": "https://www.thehindu.com/news/cities/bangalore/gaganyaan-mission-isro-completes-important-milestone-ensuring-safety-of-crew-module-after-its-splashdown-in-seawaters/article71840065.ece",
+      "date": "2026-12-22",
+      "quiz": {
+        "q": "What mass can the Crew Module Uprighting System keep afloat?",
+        "options": [
+          "Two tonnes",
+          "Four tonnes",
+          "Six tonnes",
+          "Ten tonnes"
+        ],
+        "answer": 2,
+        "explain": "ISRO said the CMUS is capable of floating a six-tonne Crew Module mass."
+      },
+      "tags": [
+        "ISRO",
+        "Gaganyaan",
+        "Space"
+      ]
+    },
+    {
+      "id": "news-2026-12-22-14",
+      "type": "news",
+      "category": "science",
+      "headline": "SpaceX launches 16th Starship test flight aiming for double catch",
+      "body": "SpaceX launched the 16th test flight of its Starship rocket from Starbase, Texas, on December 21, 2026, aiming to catch both the booster and the spacecraft back at the launch pad. The booster was to return for capture by mechanical arms, while the spacecraft's catch attempt comes after more than 22 hours in orbit. Two dozen Starlink satellites were also carried to orbit.",
+      "why_it_matters": "Starship is central to NASA's Artemis moon programme, and full rocket recovery is key to lowering the cost of future space launches.",
+      "key_fact": "Starship's 16th test flight",
+      "source_url": "https://www.thehindu.com/sci-tech/science/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/article71842846.ece",
+      "date": "2026-12-22",
+      "quiz": {
+        "q": "Which test flight of the Starship rocket was launched on December 21, 2026?",
+        "options": [
+          "10th",
+          "12th",
+          "16th",
+          "20th"
+        ],
+        "answer": 2,
+        "explain": "The article states this was the 16th test flight of the Starship rocket."
+      },
+      "tags": [
+        "SpaceX",
+        "Starship",
+        "NASA",
+        "Space"
+      ]
+    },
+    {
+      "id": "news-2026-12-22-15",
+      "type": "news",
+      "category": "science",
+      "headline": "IMD confirms websites hit by cyber attack for over a week",
+      "body": "India Meteorological Department Director General M. Mohapatra confirmed to The Hindu on December 22, 2026, that IMD websites had been malfunctioning for over a week due to a cyber attack. While data was not compromised, public access to weather information continues to be affected.",
+      "why_it_matters": "IMD forecasts guide farmers, disaster response and daily planning, so disruption to its public weather services affects millions of citizens.",
+      "key_fact": "IMD websites down over a week after cyber attack",
+      "source_url": "https://www.thehindu.com/news/national/imd-website-cyber-attack-updates/article71843869.ece",
+      "date": "2026-12-22",
+      "quiz": {
+        "q": "What did the IMD say was the cause of its websites malfunctioning for over a week?",
+        "options": [
+          "A server upgrade",
+          "A cyber attack",
+          "A budget shortfall",
+          "A staffing shortage"
+        ],
+        "answer": 1,
+        "explain": "IMD Director General M. Mohapatra confirmed the websites were malfunctioning due to a cyber attack, though data was not compromised."
+      },
+      "tags": [
+        "IMD",
+        "Cyber Security",
+        "Weather"
+      ]
+    },
+    {
+      "id": "news-2026-12-22-16",
+      "type": "news",
+      "category": "environment",
+      "headline": "Only 1% of degraded forest land taken up for restoration under Green Credit Programme",
+      "body": "According to a written reply in the Lok Sabha, only 110.15 hectares of the 8,555.44 hectares of degraded forest land identified across seven States have been selected by private entities for restoration under the Centre's Green Credit Programme (GCP). Announced in October 2023, the GCP is a market-based mechanism allowing individuals and companies to earn tradable 'green credits' for environmental contributions.",
+      "why_it_matters": "The low uptake raises questions about whether market-based incentives can effectively mobilise private action for India's forest restoration goals.",
+      "key_fact": "Green Credit Programme, launched October 2023",
+      "source_url": "https://www.thehindu.com/news/national/only-1-of-degraded-forest-land-taken-up-for-restoration-under-centres-green-credit-programme/article71841388.ece",
+      "date": "2026-12-22",
+      "quiz": {
+        "q": "When was the Green Credit Programme announced by the Environment Ministry?",
+        "options": [
+          "October 2023",
+          "January 2024",
+          "May 2022",
+          "December 2026"
+        ],
+        "answer": 0,
+        "explain": "The article states that the GCP was announced by the Environment Ministry in October 2023."
+      },
+      "tags": [
+        "Green Credit Programme",
+        "forest restoration",
+        "environment"
+      ]
+    },
+    {
+      "id": "news-2026-12-22-17",
+      "type": "news",
+      "category": "environment",
+      "headline": "NTCA says tiger presence recorded around Mekedatu reservoir site",
+      "body": "The National Tiger Conservation Authority (NTCA) has noted that while the proposed Mekedatu balancing reservoir does not fall within any notified tiger reserve or identified tiger corridor, tiger presence was recorded in the surrounding landscape during the 2018 and 2022 All India Tiger Estimation cycles. The project lies within the Cauvery Wildlife Sanctuary and near the BRT Tiger Reserve in the Nilgiris landscape.",
+      "why_it_matters": "The Mekedatu project is a long-running dispute between Karnataka and Tamil Nadu, and the NTCA's ecological concerns add a conservation dimension to the debate.",
+      "key_fact": "Mekedatu project lies within Cauvery Wildlife Sanctuary",
+      "source_url": "https://www.thehindu.com/news/national/tamil-nadu/mekedatus-surrounding-landscape-has-recorded-tiger-presence-ntca/article71843973.ece",
+      "date": "2026-12-22",
+      "quiz": {
+        "q": "Where is the proposed Mekedatu balancing reservoir located?",
+        "options": [
+          "Within a notified tiger reserve",
+          "Within the Cauvery Wildlife Sanctuary",
+          "Inside the BRT Tiger Reserve",
+          "In a coastal protected area"
+        ],
+        "answer": 1,
+        "explain": "The NTCA noted that the proposed project is located within the Cauvery Wildlife Sanctuary and close to the BRT Tiger Reserve."
+      },
+      "tags": [
+        "Mekedatu",
+        "NTCA",
+        "tiger conservation",
+        "Cauvery"
+      ]
+    },
+    {
+      "id": "news-2026-12-22-18",
+      "type": "news",
+      "category": "environment",
+      "headline": "Four projects approved under ₹37,500-crore coal gasification scheme",
+      "body": "Four projects have been approved for incentives under the government's ₹37,500-crore coal gasification package, the Minister of State for Coal and Mines told the Rajya Sabha. The package, approved in May, received nine applications across two rolling windows. It builds on an earlier ₹8,500-crore scheme under which 10 projects were approved. India targets gasifying 100 million tonnes of coal annually by 2030.",
+      "why_it_matters": "Coal gasification can produce methanol, synthetic natural gas and fertilisers, supporting India's energy transition and reducing import dependence.",
+      "key_fact": "₹37,500-crore coal gasification package",
+      "source_url": "https://www.thehindu.com/business/Economy/four-projects-approved-under-37500-crore-coal-gasification-scheme/article71842420.ece",
+      "date": "2026-12-22",
+      "quiz": {
+        "q": "What is the size of the government's coal gasification incentive package?",
+        "options": [
+          "₹8,500 crore",
+          "₹37,500 crore",
+          "₹100 crore",
+          "₹6,712 crore"
+        ],
+        "answer": 1,
+        "explain": "The article states that four projects were approved under the ₹37,500-crore package to promote coal gasification."
+      },
+      "tags": [
+        "coal gasification",
+        "energy",
+        "government scheme"
+      ]
+    },
+    {
+      "id": "news-2026-12-22-19",
+      "type": "news",
+      "category": "economy",
+      "headline": "India and Canada explore linking UPI with Canadian payment systems",
+      "body": "India and Canada are preparing to link their digital payment systems, potentially easing cross-border remittances for Indian students, professionals and families. Commerce and Industry Minister Piyush Goyal said work would begin on linking UPI with Canada's payment infrastructure after discussions with Canadian Prime Minister Mark Carney. The proposal is part of the broader financial cooperation under the Comprehensive Economic Partnership Agreement (CEPA), whose negotiations concluded on December 12, 2026.",
+      "why_it_matters": "If operational, a UPI-Canada link could make remittances faster and cheaper for the large Indian diaspora in Canada.",
+      "key_fact": "UPI to be linked with Canada's payment system under CEPA",
+      "source_url": "https://www.livemint.com/news/india/upi-expansion-canada-could-be-next-to-adopt-indias-digital-payments-system-what-we-know-11797865618960.html",
+      "date": "2026-12-22",
+      "quiz": {
+        "q": "Under which agreement is the proposed UPI-Canada payment link being discussed?",
+        "options": [
+          "India-Canada Comprehensive Economic Partnership Agreement (CEPA)",
+          "RCEP",
+          "India-US Trade Policy Forum",
+          "G20 Digital Economy Working Group"
+        ],
+        "answer": 0,
+        "explain": "The article says the proposed integration is part of the financial cooperation under the India-Canada CEPA."
+      },
+      "tags": [
+        "UPI",
+        "India-Canada",
+        "digital payments",
+        "remittances"
+      ]
+    },
+    {
+      "id": "news-2026-12-22-20",
+      "type": "news",
+      "category": "economy",
+      "headline": "Centre considers reviving Mahila Samman Savings Certificate in Union Budget",
+      "body": "The Centre is considering bringing back the Mahila Samman Savings Certificate in the upcoming Union Budget, ahead of assembly elections in Uttar Pradesh and Punjab. The scheme offered women a two-year fixed-return investment at 7.5% annual interest, compounded quarterly, with deposits from ₹1,000 to ₹2 lakh. It mobilised ₹12,248.59 crore in deposits and had 4.33 million accounts by October 2024.",
+      "why_it_matters": "A revived women-specific savings scheme could encourage financial inclusion and help households build assets in women's names.",
+      "key_fact": "Mahila Samman Savings Certificate offered 7.5% interest",
+      "source_url": "https://www.livemint.com/news/centre-weighs-revival-of-popular-mahila-samman-savings-scheme-11797847184374.html",
+      "date": "2026-12-22",
+      "quiz": {
+        "q": "What annual interest rate did the Mahila Samman Savings Certificate offer?",
+        "options": [
+          "6.5%",
+          "7.0%",
+          "7.5%",
+          "8.0%"
+        ],
+        "answer": 2,
+        "explain": "The article states that the scheme offered an annual interest rate of 7.5%, compounded quarterly."
+      },
+      "tags": [
+        "Mahila Samman Savings Certificate",
+        "women's savings",
+        "Union Budget"
+      ]
+    }
+  ]
+}
