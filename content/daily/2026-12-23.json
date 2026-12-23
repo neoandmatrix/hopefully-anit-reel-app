@@ -1,0 +1,560 @@
+{
+  "date": "2026-12-23",
+  "cards": [
+    {
+      "id": "news-2026-12-23-01",
+      "type": "news",
+      "category": "states",
+      "headline": "PM Modi launches UP's CM Kamal Yojana for women in Varanasi",
+      "body": "Prime Minister Narendra Modi launched the Uttar Pradesh government's CM Kamal Yojana in Varanasi and released the first instalment of ₹10,000. The scheme will benefit nearly three crore women in the state, with each beneficiary receiving ₹20,000. He also distributed scooties under the Rani Lakshmibai Scooty Yojana and highlighted 33% women's reservation in legislatures from 2029.",
+      "why_it_matters": "Direct cash transfers to women aim to boost financial independence and decision-making in households, especially in a large state like Uttar Pradesh.",
+      "key_fact": "CM Kamal Yojana: ₹20,000 per woman, ~3 crore beneficiaries",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353466",
+      "date": "2026-12-23",
+      "quiz": {
+        "q": "Under the CM Kamal Yojana, how much will each beneficiary receive?",
+        "options": [
+          "₹10,000",
+          "₹20,000",
+          "₹15,000",
+          "₹25,000"
+        ],
+        "answer": 1,
+        "explain": "The article states each beneficiary will get ₹20,000, with the first instalment of ₹10,000 released."
+      },
+      "tags": [
+        "women empowerment",
+        "UP scheme",
+        "CM Kamal Yojana"
+      ]
+    },
+    {
+      "id": "news-2026-12-23-02",
+      "type": "news",
+      "category": "polity",
+      "headline": "Lok Sabha to take up four bills on Winter Session Day 3",
+      "body": "On the third day of the Winter Session, the Lok Sabha is expected to consider four bills, including three GST amendment bills and the National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026. The GST bills were introduced by Finance Minister Nirmala Sitharaman as money bills. The Rajya Sabha already passed the Delhi Laws amendment bill.",
+      "why_it_matters": "GST amendments affect tax rates and compliance for businesses and consumers across India, while the Delhi Laws bill addresses unauthorised developments in the capital.",
+      "key_fact": "Three GST amendment bills introduced as money bills",
+      "source_url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-december-23-2026/article71847610.ece",
+      "date": "2026-12-23",
+      "quiz": {
+        "q": "Which minister introduced the GST amendment bills in the Lok Sabha?",
+        "options": [
+          "Nirmala Sitharaman",
+          "Amit Shah",
+          "Piyush Goyal",
+          "Nitin Gadkari"
+        ],
+        "answer": 0,
+        "explain": "Finance Minister Nirmala Sitharaman introduced the three GST amendment bills as money bills."
+      },
+      "tags": [
+        "Parliament",
+        "GST",
+        "Winter Session"
+      ]
+    },
+    {
+      "id": "news-2026-12-23-03",
+      "type": "news",
+      "category": "polity",
+      "headline": "Jharkhand Assembly rejects Constitution (132nd Amendment) Bill",
+      "body": "The Jharkhand Assembly rejected the Constitution (132nd Amendment) Bill after a debate of over two hours, with voice vote. Chief Minister Hemant Soren questioned the BJP's intentions, asking for clarity on SC/ST seat numbers after expansion. He supported women's reservation but opposed linking it to delimitation. BJP protested, alleging police action against women workers.",
+      "why_it_matters": "The rejection reflects federal friction over delimitation, which could alter the number of seats and representation for states like Jharkhand.",
+      "key_fact": "Constitution (132nd Amendment) Bill rejected by Jharkhand Assembly",
+      "source_url": "https://www.thehindu.com/news/national/jharkhand/jharkhand-assembly-rejects-constitution-132nd-amendment-bill/article71846217.ece",
+      "date": "2026-12-23",
+      "quiz": {
+        "q": "Which constitutional amendment bill was rejected by the Jharkhand Assembly?",
+        "options": [
+          "Constitution (107th Amendment) Bill",
+          "Constitution (132nd Amendment) Bill",
+          "Constitution (130th Amendment) Bill",
+          "Constitution (129th Amendment) Bill"
+        ],
+        "answer": 1,
+        "explain": "The article states that the Jharkhand Assembly rejected the Constitution (132nd Amendment) Bill."
+      },
+      "tags": [
+        "Jharkhand",
+        "delimitation",
+        "women's reservation"
+      ]
+    },
+    {
+      "id": "news-2026-12-23-04",
+      "type": "news",
+      "category": "polity",
+      "headline": "Karnataka legislature passes resolution rejecting delimitation-linked Constitution amendment",
+      "body": "Both Houses of the Karnataka legislature passed a resolution rejecting the Constitution (107th Amendment) Act, 2026, which links women's reservation to delimitation. The resolution welcomed 33% women's reservation but opposed linking it to delimitation, arguing it penalises states that implemented population control. BJP and JD(S) protested, saying the House cannot reject a law passed by Parliament.",
+      "why_it_matters": "Delimitation can change the number of Lok Sabha seats allocated to states, affecting southern states' political representation and federal balance.",
+      "key_fact": "Constitution (107th Amendment) Act, 2026",
+      "source_url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislature-passes-resolution-rejecting-delimitation-linked-constitution-amendment-amid-bjp-protests/article71844550.ece",
+      "date": "2026-12-23",
+      "quiz": {
+        "q": "Which Constitution Amendment Act did Karnataka reject?",
+        "options": [
+          "Constitution (106th Amendment) Act",
+          "Constitution (107th Amendment) Act",
+          "Constitution (108th Amendment) Act",
+          "Constitution (109th Amendment) Act"
+        ],
+        "answer": 1,
+        "explain": "Karnataka passed a resolution rejecting the Constitution (107th Amendment) Act, 2026, linked to delimitation."
+      },
+      "tags": [
+        "Karnataka",
+        "delimitation",
+        "women's reservation"
+      ]
+    },
+    {
+      "id": "news-2026-12-23-05",
+      "type": "news",
+      "category": "polity",
+      "headline": "Farooq Abdullah says delimitation bill aims to rule for 100 years",
+      "body": "National Conference president Farooq Abdullah on Monday alleged that the recent Delimitation Bill passed by Parliament is aimed at ruling the country for another 100 years. He accused the government of changing the Constitution, dismantling federal structure and playing communal politics. He also said local body elections in Jammu and Kashmir will not happen till statehood is restored.",
+      "why_it_matters": "The delimitation debate touches on federal representation, especially for regions like Jammu and Kashmir, and can influence future electoral dynamics.",
+      "key_fact": "Farooq Abdullah: delimitation bill to rule for 100 years",
+      "source_url": "https://www.thehindu.com/news/national/jammu-and-kashmir/delimitation-bill-passed-to-rule-india-for-100-years-dr-farooq-abdullah/article71841872.ece",
+      "date": "2026-12-23",
+      "quiz": {
+        "q": "Who said the Delimitation Bill is aimed at ruling India for 100 years?",
+        "options": [
+          "Farooq Abdullah",
+          "Omar Abdullah",
+          "Hemant Soren",
+          "D.K. Shivakumar"
+        ],
+        "answer": 0,
+        "explain": "National Conference president Farooq Abdullah made the statement about the Delimitation Bill."
+      },
+      "tags": [
+        "delimitation",
+        "Farooq Abdullah",
+        "J&K"
+      ]
+    },
+    {
+      "id": "news-2026-12-23-06",
+      "type": "news",
+      "category": "polity",
+      "headline": "New immigration rules bar foreigners, OCI holders from protests against govt",
+      "body": "The Ministry of Home Affairs notified the Immigration and Foreigners (Second Amendment) Order, 2026, barring foreign nationals, including OCI cardholders, from participating in or organising protests, marches, picketing, strikes and agitations against the State or its development projects. Violations can lead to refusal of entry or continued stay. Knowingly employing or housing illegal migrants now attracts a ₹50,000 compounding fee per violation.",
+      "why_it_matters": "OCI cardholders are foreign citizens of Indian origin who can visit and stay in India, so the rules change what they may do while in the country.",
+      "key_fact": "Immigration and Foreigners (Second Amendment) Order, 2026",
+      "source_url": "https://www.livemint.com/news/india/india-bars-foreigners-oci-cardholders-from-joining-protests-and-strikes-against-govt-what-new-immigration-rules-say-11797952322745.html",
+      "date": "2026-12-23",
+      "quiz": {
+        "q": "Which order introduced the new restrictions on foreign nationals and OCI cardholders?",
+        "options": [
+          "Immigration and Foreigners (Second Amendment) Order, 2026",
+          "Citizenship (Amendment) Order, 2025",
+          "Foreigners Regional Registration Order, 2024",
+          "Bharatiya Nyaya Sanhita Order, 2023"
+        ],
+        "answer": 0,
+        "explain": "The Ministry of Home Affairs notified the Immigration and Foreigners (Second Amendment) Order, 2026, bringing the changes into effect immediately."
+      },
+      "tags": [
+        "immigration",
+        "OCI",
+        "home ministry",
+        "protest"
+      ]
+    },
+    {
+      "id": "news-2026-12-23-07",
+      "type": "news",
+      "category": "economy",
+      "headline": "Two supplementary batches a year reflect budget discipline, says FM",
+      "body": "Finance Minister Nirmala Sitharaman defended the government's budget process in the Lok Sabha, saying supplementary demands for grants reflect normal public finance management, not poor planning. She noted the government now limits them to two batches a year instead of three or more earlier. The first FY27 batch seeks ₹1.57 trillion in additional expenditure, of which ₹1.1 trillion is net additional spending after savings and higher receipts.",
+      "why_it_matters": "Supplementary demands show how the government funds unplanned costs like higher fertiliser and food subsidies, which affect farmers and the fiscal deficit.",
+      "key_fact": "Two batches of supplementary demands a year",
+      "source_url": "https://www.livemint.com/news/two-supplementary-batches-point-at-budget-discipline-not-bad-planning-fm-nirmala-sitharaman-11797958133714.html",
+      "date": "2026-12-23",
+      "quiz": {
+        "q": "How many batches of supplementary demands for grants does the government now limit itself to each year?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "answer": 1,
+        "explain": "Sitharaman said the government has limited supplementary demands to two batches a year, against three or more earlier."
+      },
+      "tags": [
+        "budget",
+        "fiscal policy",
+        "Sitharaman",
+        "Lok Sabha"
+      ]
+    },
+    {
+      "id": "news-2026-12-23-08",
+      "type": "news",
+      "category": "economy",
+      "headline": "Crude oil imports fall 6.2% but import bill surges 54%",
+      "body": "India's crude oil imports fell 6.2% year-on-year in November, the steepest monthly decline since April, while the procurement bill rose 54%, according to provisional data from the Petroleum Planning and Analysis Cell. Refiners imported 19.6 million metric tonnes against 20.9 MMT a year earlier, but the value rose to $15.4 billion from $10 billion. The net import bill rose 50% to $13.8 billion.",
+      "why_it_matters": "Crude oil is India's largest import, so higher prices feed into petrol, diesel and inflation even when volumes fall.",
+      "key_fact": "Crude imports 19.6 MMT in November",
+      "source_url": "https://www.thehindu.com/business/Economy/crude-oil-imports-fall-62-but-import-bill-surges-54/article71846386.ece",
+      "date": "2026-12-23",
+      "quiz": {
+        "q": "How much crude oil did Indian refiners import in November?",
+        "options": [
+          "20.9 million metric tonnes",
+          "19.6 million metric tonnes",
+          "15.4 million metric tonnes",
+          "13.8 million metric tonnes"
+        ],
+        "answer": 1,
+        "explain": "Refiners imported 19.6 MMT in November, down from 20.9 MMT in the same month last year."
+      },
+      "tags": [
+        "crude oil",
+        "imports",
+        "energy",
+        "PPAC"
+      ]
+    },
+    {
+      "id": "news-2026-12-23-09",
+      "type": "news",
+      "category": "economy",
+      "headline": "Bank loan write-offs hit five-year low of ₹1.36 lakh crore",
+      "body": "Total loans written off by commercial banks fell 19% over five years to a five-year low of ₹1.36 lakh crore in 2025-26, data presented to the Lok Sabha by the Finance Ministry shows. Public sector banks drove the decline, while private bank write-offs have been rising. Recoveries from written-off loans rose steadily, reaching nearly 40% of the amount written off in 2025-26.",
+      "why_it_matters": "Write-offs are a technical, RBI-mandated accounting step; the loan is not waived and recovery continues, so these figures reflect bank balance sheets rather than free money for borrowers.",
+      "key_fact": "₹1.36 lakh crore written off in 2025-26",
+      "source_url": "https://www.thehindu.com/business/Economy/bank-loan-write-offs-fell-to-five-year-low-of-136-lakh-crore-in-2025-26-even-as-recoveries-rose/article71844204.ece",
+      "date": "2026-12-23",
+      "quiz": {
+        "q": "What was the total amount written off by commercial banks in 2025-26?",
+        "options": [
+          "₹1.69 lakh crore",
+          "₹1.36 lakh crore",
+          "₹54,200 crore",
+          "₹32,909 crore"
+        ],
+        "answer": 1,
+        "explain": "The total written off fell to a five-year low of ₹1.36 lakh crore in 2025-26, down from ₹1.69 lakh crore in 2021-22."
+      },
+      "tags": [
+        "banking",
+        "write-offs",
+        "RBI",
+        "PSB"
+      ]
+    },
+    {
+      "id": "news-2026-12-23-10",
+      "type": "news",
+      "category": "economy",
+      "headline": "GST evasion cases against corporates hit five-year high in FY26",
+      "body": "GST evasion cases booked against corporates rose to a five-year high of 5,266 in FY26, involving ₹40,449 crore, the Rajya Sabha was told. Infosys, Deltatech Gaming and the National Highways Authority of India were among the top 10 corporates named. Over FY22 to FY26, 20,974 cases were booked, involving ₹3.24 lakh crore, though the amount involved has fluctuated year to year.",
+      "why_it_matters": "GST is a key source of government revenue, so large-scale evasion among corporates directly affects public finances.",
+      "key_fact": "5,266 GST evasion cases in FY26",
+      "source_url": "https://www.livemint.com/economy/gst-evasion-cases-hit-five-year-high-in-fy26-at-5-266-involving-rs-40-449-crore-infosys-nhai-among-companies-named-11797938980834.html",
+      "date": "2026-12-23",
+      "quiz": {
+        "q": "How many GST evasion cases were booked against corporates in FY26?",
+        "options": [
+          "4,718",
+          "5,266",
+          "4,577",
+          "2,821"
+        ],
+        "answer": 1,
+        "explain": "The number of GST evasion cases against corporates rose to 5,266 in FY26, a five-year high."
+      },
+      "tags": [
+        "GST",
+        "tax evasion",
+        "Rajya Sabha",
+        "finance ministry"
+      ]
+    },
+    {
+      "id": "news-2026-12-23-11",
+      "type": "news",
+      "category": "economy",
+      "headline": "Government mulls negative list for group insolvency framework",
+      "body": "The government is considering a 'negative list' of actions that a group-level committee of creditors (CoC) cannot take, to give financial creditors flexibility in resolving stressed entities of a corporate group. The amended Insolvency and Bankruptcy Code introduced a group insolvency framework in April 2026, but rules are still needed. The framework applies only when insolvency proceedings are initiated against two or more corporate debtors of the same group, under NCLT supervision.",
+      "why_it_matters": "A formal group insolvency framework can speed up resolution of interconnected companies, preserving asset value and protecting jobs and creditor recoveries.",
+      "key_fact": "Group insolvency framework introduced in IBC amendment, April 2026",
+      "source_url": "https://www.livemint.com/economy/govt-weighs-negative-list-creditors-expedite-group-insolvency-resolution-framework-time-consuming-value-destructive-11797941794843.html",
+      "date": "2026-12-23",
+      "quiz": {
+        "q": "When did the amended Insolvency and Bankruptcy Code introduce the group insolvency framework?",
+        "options": [
+          "April 2024",
+          "April 2025",
+          "April 2026",
+          "April 2027"
+        ],
+        "answer": 2,
+        "explain": "The article states that the amended IBC in April 2026 introduced a group insolvency framework, though rules are still required."
+      },
+      "tags": [
+        "insolvency",
+        "IBC",
+        "corporate law",
+        "NCLT"
+      ]
+    },
+    {
+      "id": "news-2026-12-23-12",
+      "type": "news",
+      "category": "states",
+      "headline": "Tamil Nadu declares 24 districts drought-affected, announces ₹1,000 crore relief",
+      "body": "The Tamil Nadu government declared 24 of 38 districts drought-affected due to a Northeast monsoon deficit. Chief Minister C. Joseph Vijay ordered ₹1,000 crore in first-phase relief for farmers. The declaration follows inspections by a ministerial delegation and assessments based on the Centre's Manual for Drought Management, which uses rainfall, vegetation and soil moisture indices. Crop damage assessment will be conducted in the affected districts.",
+      "why_it_matters": "Drought declarations trigger relief and loan restructuring for farmers, helping them cope with crop losses and water scarcity.",
+      "key_fact": "₹1,000 crore first-phase relief for farmers in 24 drought-affected districts",
+      "source_url": "https://www.thehindu.com/news/national/tamil-nadu/northeast-monsoon-deficit-24-tamil-nadu-districts-declared-drought-affected-cm-vijay-orders-1000-crore-relief-to-farmers/article71847659.ece",
+      "date": "2026-12-23",
+      "quiz": {
+        "q": "How many districts in Tamil Nadu were declared drought-affected?",
+        "options": [
+          "14",
+          "24",
+          "34",
+          "38"
+        ],
+        "answer": 1,
+        "explain": "The article states that 24 of the 38 districts were declared drought-affected due to the Northeast monsoon deficit."
+      },
+      "tags": [
+        "Tamil Nadu",
+        "drought",
+        "farmers",
+        "monsoon"
+      ]
+    },
+    {
+      "id": "news-2026-12-23-13",
+      "type": "news",
+      "category": "environment",
+      "headline": "Karnataka to treat human-animal conflict as natural disaster",
+      "body": "Karnataka Chief Minister D.K. Shivakumar announced that human-animal conflict will be treated as a natural disaster, allowing higher ex gratia payments for deaths, injuries and property losses. Three elephant soft release centres will be set up in Bengaluru South, Mandya and Mysuru districts, each with 5,000 to 10,000 acres. The government will also use technology-based surveillance and has erected 441 km of rail barricades along forest borders.",
+      "why_it_matters": "Treating human-animal conflict as a disaster strengthens compensation and mitigation efforts for communities living near forests.",
+      "key_fact": "Human-animal conflict to be treated as a natural disaster in Karnataka",
+      "source_url": "https://www.thehindu.com/news/national/karnataka/human-animal-conflict-will-now-be-treated-as-natural-disaster-says-karnataka-chief-minister-dk-shivakumar/article71845124.ece",
+      "date": "2026-12-23",
+      "quiz": {
+        "q": "How will human-animal conflict be treated in Karnataka according to the announcement?",
+        "options": [
+          "As a law and order issue",
+          "As a natural disaster",
+          "As a wildlife crime",
+          "As a revenue matter"
+        ],
+        "answer": 1,
+        "explain": "The Chief Minister said human-animal conflict would be treated as a natural disaster, leading to increased ex gratia payments."
+      },
+      "tags": [
+        "Karnataka",
+        "elephant conflict",
+        "disaster management",
+        "wildlife"
+      ]
+    },
+    {
+      "id": "news-2026-12-23-14",
+      "type": "news",
+      "category": "environment",
+      "headline": "Centre and NBWL clear 2,000 MW Sharavathi pumped storage project",
+      "body": "The Centre and the National Board for Wildlife have given the go-ahead for the Sharavathi Pumped Storage Project in Karnataka, which will add 2,000 MW of power generation capacity. The project will use two existing reservoirs, eliminating the need for a new dam. Revised forest land requirements have been reduced. Pumped storage works like a giant battery, storing surplus electricity and supporting grid stability.",
+      "why_it_matters": "Pumped storage helps balance solar and wind power fluctuations, supporting India's renewable energy goals and grid stability.",
+      "key_fact": "Sharavathi Pumped Storage Project to add 2,000 MW capacity",
+      "source_url": "https://www.thehindu.com/news/national/karnataka/centre-and-wildlife-board-gives-green-signal-to-2000-mw-sharavathi-pumped-storage-project/article71846191.ece",
+      "date": "2026-12-23",
+      "quiz": {
+        "q": "How much power generation capacity will the Sharavathi Pumped Storage Project add?",
+        "options": [
+          "1,000 MW",
+          "1,500 MW",
+          "2,000 MW",
+          "2,500 MW"
+        ],
+        "answer": 2,
+        "explain": "The article states the project will add 2,000 MW of power generation capacity."
+      },
+      "tags": [
+        "energy",
+        "Karnataka",
+        "pumped storage",
+        "renewables"
+      ]
+    },
+    {
+      "id": "news-2026-12-23-15",
+      "type": "news",
+      "category": "culture",
+      "headline": "Bihar's Barabar and Nagarjuni caves added to UNESCO tentative list",
+      "body": "The rock-cut caves of Barabar and Nagarjuni Hills in Bihar's Jehanabad district have been added to India's tentative list of UNESCO World Heritage Sites. The ensemble comprises seven caves excavated in granite during the Mauryan period in the 3rd century BC. Four caves are on Barabar Hill and three on Nagarjuni Hill. With this addition, India's tentative list now comprises 82 sites.",
+      "why_it_matters": "Tentative list inclusion is the first step towards UNESCO World Heritage status, which can boost heritage conservation and tourism.",
+      "key_fact": "India's UNESCO tentative list now has 82 sites",
+      "source_url": "https://www.thehindu.com/news/national/bihar/bihars-rock-cut-caves-enter-indias-tentative-unesco-heritage-list/article71845385.ece",
+      "date": "2026-12-23",
+      "quiz": {
+        "q": "How many sites are now on India's UNESCO World Heritage Tentative List?",
+        "options": [
+          "72",
+          "82",
+          "92",
+          "102"
+        ],
+        "answer": 1,
+        "explain": "The Culture Ministry said that with this addition, India's tentative list now comprises 82 sites."
+      },
+      "tags": [
+        "UNESCO",
+        "Bihar",
+        "heritage",
+        "Mauryan"
+      ]
+    },
+    {
+      "id": "news-2026-12-23-16",
+      "type": "news",
+      "category": "science",
+      "headline": "National Policy for Rare Diseases now covers 68 diseases",
+      "body": "The Union Health Ministry has added five more diseases to the National Policy for Rare Diseases (NPRD) 2021, increasing coverage from 63 to 68. The newly included diseases fall under Group 1 (amenable to one-time curative treatment) and Group 2 (requiring long-term treatment). Eligible patients can get financial assistance up to ₹50 lakh per patient at 16 notified Centres of Excellence.",
+      "why_it_matters": "The expansion brings more rare disease patients within the policy's financial assistance framework, reducing the burden of costly treatment on families.",
+      "key_fact": "NPRD 2021 now covers 68 rare diseases, with up to ₹50 lakh assistance",
+      "source_url": "https://www.thehindu.com/sci-tech/health/five-more-conditions-brought-under-national-policy-for-rare-diseases/article71845014.ece",
+      "date": "2026-12-23",
+      "quiz": {
+        "q": "What is the maximum financial assistance per patient under the National Policy for Rare Diseases?",
+        "options": [
+          "₹25 lakh",
+          "₹50 lakh",
+          "₹75 lakh",
+          "₹1 crore"
+        ],
+        "answer": 1,
+        "explain": "The policy provides financial assistance of up to ₹50 lakh per patient at the 16 notified Centres of Excellence."
+      },
+      "tags": [
+        "rare diseases",
+        "health policy",
+        "NPRD",
+        "financial assistance"
+      ]
+    },
+    {
+      "id": "news-2026-12-23-17",
+      "type": "news",
+      "category": "science",
+      "headline": "Regenix to launch indigenous insulin and GLP-1 drugs",
+      "body": "Chennai-based Regenix Drugs will launch three indigenously developed insulin formulations and a liraglutide-based GLP-1 drug on December 27. The CDSCO-approved products are MYSULIN, MIXULIN, SUSTAGLAR and LIRASLIM. The company will also launch 'One Drop Revolution', a nationwide programme to screen one crore people for type 2 diabetes over five years across more than 300 centres.",
+      "why_it_matters": "Indigenous insulin and GLP-1 drugs can improve affordability and access to diabetes and obesity treatment in India, where the disease burden is high.",
+      "key_fact": "Regenix's 'One Drop Revolution' aims to screen one crore people in five years",
+      "source_url": "https://www.thehindu.com/news/cities/chennai/regenix-to-launch-three-indigenously-developed-insulin-formulations-and-a-glp-1-drug/article71844191.ece",
+      "date": "2026-12-23",
+      "quiz": {
+        "q": "What is the target of Regenix's 'One Drop Revolution' screening initiative?",
+        "options": [
+          "One lakh people over five years",
+          "One crore people over five years",
+          "One crore people over one year",
+          "Ten lakh people over three years"
+        ],
+        "answer": 1,
+        "explain": "The initiative aims to screen one crore people over five years through a door-to-door programme across more than 300 centres."
+      },
+      "tags": [
+        "diabetes",
+        "insulin",
+        "pharmaceuticals",
+        "health screening"
+      ]
+    },
+    {
+      "id": "news-2026-12-23-18",
+      "type": "news",
+      "category": "economy",
+      "headline": "Over 69,000 child cancer admissions authorised under AB-PMJAY",
+      "body": "Parliament was informed that more than 69,000 hospital admissions worth ₹275.40 crore have been authorised for cancer treatment in children below 18 under AB-PMJAY. Union Health Minister JP Nadda said over 500 cancer treatment packages are available for paediatric oncology. Childhood cancers account for 4.0% of all cancer cases in India, per the National Cancer Registry Programme.",
+      "why_it_matters": "AB-PMJAY support is critical for families of children with cancer, as treatment is expensive and childhood cancers represent a significant share of cases.",
+      "key_fact": "Over 500 paediatric oncology packages under AB-PMJAY",
+      "source_url": "https://www.thehindu.com/sci-tech/health/over-69000-child-cancer-admissions-worth-rs-27540-cr-authorised-under-ab-pmjay-govt-in-rs/article71845347.ece",
+      "date": "2026-12-23",
+      "quiz": {
+        "q": "How many cancer treatment packages are available for paediatric oncology under AB-PMJAY?",
+        "options": [
+          "About 100",
+          "About 200",
+          "Over 500",
+          "Over 1,000"
+        ],
+        "answer": 2,
+        "explain": "The Health Minister stated that over 500 cancer treatment packages are currently available for paediatric oncology under the scheme."
+      },
+      "tags": [
+        "child cancer",
+        "AB-PMJAY",
+        "health insurance",
+        "paediatric oncology"
+      ]
+    },
+    {
+      "id": "news-2026-12-23-19",
+      "type": "news",
+      "category": "polity",
+      "headline": "Madras HC strikes down BC reservation for Christian converts",
+      "body": "The Madurai Bench of the Madras High Court held that a convert to Christianity cannot claim Backward Classes status solely based on pre-conversion caste. It struck down as unconstitutional a 2016 Tamil Nadu provision granting reservation in state government services to such converts. The court noted that Article 16(4) requires both backwardness and inadequate representation in public services.",
+      "why_it_matters": "The ruling clarifies that reservation benefits under Article 16(4) require evidence of social backwardness and inadequate representation, affecting how caste-based quotas apply after religious conversion.",
+      "key_fact": "Article 16(4) requires backwardness and inadequate representation for reservation",
+      "source_url": "https://www.thehindu.com/news/cities/Madurai/madras-high-court-strikes-down-bc-reservation-for-christian-converts/article71846230.ece",
+      "date": "2026-12-23",
+      "quiz": {
+        "q": "Which constitutional article did the Madras High Court cite for reservation requirements?",
+        "options": [
+          "Article 14",
+          "Article 15",
+          "Article 16(4)",
+          "Article 19"
+        ],
+        "answer": 2,
+        "explain": "The court said Article 16(4) mandates that a class must be backward and inadequately represented in public services to receive reservation benefits."
+      },
+      "tags": [
+        "reservation",
+        "Madras High Court",
+        "Backward Classes",
+        "Article 16(4)"
+      ]
+    },
+    {
+      "id": "news-2026-12-23-20",
+      "type": "news",
+      "category": "polity",
+      "headline": "SC declines to allow termination of 32-week pregnancy",
+      "body": "The Supreme Court declined to allow a 31-year-old unmarried woman to terminate her 32-week pregnancy, relying on medical opinion of a 99% chance of the foetus being born alive. The court refused to interfere with the Karnataka High Court's order. The Bench, including Chief Justice Surya Kant, heard the matter in camera and granted liberty to approach the High Court for implementation concerns.",
+      "why_it_matters": "The case highlights the legal and medical limits on late-term abortion in India, where foetal viability and medical opinion weigh heavily in court decisions.",
+      "key_fact": "Supreme Court relied on 99% chance of foetus being born alive",
+      "source_url": "https://www.thehindu.com/news/national/sc-refuses-to-interfere-with-karnataka-hc-order-denying-termination-of-32-week-pregnancy/article71841799.ece",
+      "date": "2026-12-23",
+      "quiz": {
+        "q": "What was the gestational age of the pregnancy in the case?",
+        "options": [
+          "24 weeks",
+          "28 weeks",
+          "32 weeks",
+          "36 weeks"
+        ],
+        "answer": 2,
+        "explain": "The Supreme Court noted that the gestational age was about 32 weeks and there was a 99% chance of the foetus being born alive."
+      },
+      "tags": [
+        "Supreme Court",
+        "abortion",
+        "medical termination",
+        "pregnancy"
+      ]
+    }
+  ]
+}
