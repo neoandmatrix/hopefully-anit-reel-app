@@ -1,0 +1,550 @@
+{
+  "date": "2026-12-24",
+  "cards": [
+    {
+      "id": "news-2026-12-24-01",
+      "type": "news",
+      "category": "polity",
+      "headline": "Opposition disrupts Lok Sabha over Rahul Gandhi's mine visit",
+      "body": "On Day 4 of Parliament's Winter Session, Opposition MPs protested in the Lok Sabha after Leader of the Opposition Rahul Gandhi was stopped from visiting the Chinakuri coal mine blast site in West Bengal. Question Hour was disrupted, and the House was adjourned till noon. The Lower House is expected to continue debate on three GST-related amendment Bills.",
+      "why_it_matters": "Disruptions in Parliament delay legislative business and debate on important bills like the GST amendments, affecting governance.",
+      "key_fact": "Chinakuri coal mine blast site, West Bengal",
+      "source_url": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
+      "date": "2026-12-24",
+      "quiz": {
+        "q": "Where is the Chinakuri coal mine blast site that Rahul Gandhi was stopped from visiting?",
+        "options": [
+          "Jharkhand",
+          "West Bengal",
+          "Odisha",
+          "Chhattisgarh"
+        ],
+        "answer": 1,
+        "explain": "The article states the site is near Asansol in West Bengal."
+      },
+      "tags": [
+        "Parliament",
+        "Opposition",
+        "GST"
+      ]
+    },
+    {
+      "id": "news-2026-12-24-02",
+      "type": "news",
+      "category": "international",
+      "headline": "US and China extend trade truce by six months until July",
+      "body": "The US and China have agreed to extend their trade truce by six months until July 10, 2027, following a meeting between Presidents Donald Trump and Xi Jinping. The truce keeps tariff rates low and eases export restrictions, including on China's rare earth elements. It was originally set to expire on January 10. China's Commerce Ministry confirmed the extension on Thursday.",
+      "why_it_matters": "The US-China trade relationship affects global markets, supply chains and India's export competitiveness, so the truce extension has wider economic implications.",
+      "key_fact": "US-China trade truce extended until July 10, 2027",
+      "source_url": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece",
+      "date": "2026-12-24",
+      "quiz": {
+        "q": "Until what date will the extended US-China trade truce last?",
+        "options": [
+          "January 10, 2027",
+          "July 10, 2027",
+          "December 31, 2026",
+          "July 10, 2026"
+        ],
+        "answer": 1,
+        "explain": "The article states the truce will last until July 10, 2027."
+      },
+      "tags": [
+        "Trade",
+        "US",
+        "China"
+      ]
+    },
+    {
+      "id": "news-2026-12-24-03",
+      "type": "news",
+      "category": "international",
+      "headline": "Ukraine truce begins after massive Russian attacks kill dozen",
+      "body": "A rare Christmas truce between Russia and Ukraine began late Wednesday, following nearly 24 hours of Russian missile and drone attacks that killed at least 12 people across Ukraine. The first of three 48-hour ceasefires will run until Friday. Both sides vowed immediate retaliation if the agreement is violated, and expectations for the truce holding remain low.",
+      "why_it_matters": "The ceasefire offers a brief pause in a conflict that has caused widespread death, displacement and global food and energy disruptions.",
+      "key_fact": "Three 48-hour ceasefires over two weeks",
+      "source_url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
+      "date": "2026-12-24",
+      "quiz": {
+        "q": "How many 48-hour ceasefires are planned over the next two weeks?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "answer": 2,
+        "explain": "The article mentions the first of three 48-hour ceasefires."
+      },
+      "tags": [
+        "Ukraine",
+        "Russia",
+        "Ceasefire"
+      ]
+    },
+    {
+      "id": "news-2026-12-24-04",
+      "type": "news",
+      "category": "science",
+      "headline": "India installs 43 supercomputers under National Supercomputing Mission",
+      "body": "India has installed 43 supercomputers with a combined computing capacity of nearly 100 petaflops under the National Supercomputing Mission (NSM), launched in April 2015 with a budget of ₹4,500 crore. The mission is jointly implemented by MeitY and DST, with C-DAC and IISc playing key roles. Seven more supercomputers are being installed, which will take total capacity above 125 petaflops.",
+      "why_it_matters": "Supercomputing is crucial for research in weather, medicine, AI and defence, and indigenously built systems reduce dependence on foreign technology.",
+      "key_fact": "43 supercomputers with ~100 petaflops under NSM",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354376",
+      "date": "2026-12-24",
+      "quiz": {
+        "q": "Under the National Supercomputing Mission, how many supercomputers have been installed so far?",
+        "options": [
+          "33",
+          "40",
+          "43",
+          "50"
+        ],
+        "answer": 2,
+        "explain": "The article states that 43 supercomputers have been installed under the NSM."
+      },
+      "tags": [
+        "Supercomputing",
+        "NSM",
+        "Technology"
+      ]
+    },
+    {
+      "id": "news-2026-12-24-05",
+      "type": "news",
+      "category": "environment",
+      "headline": "PM Surya Ghar rooftop solar scheme covers 75 lakh households",
+      "body": "The PM Surya Ghar rooftop solar programme has benefited 75 lakh households, with the Centre disbursing ₹39,522 crore in central financial assistance until December 23, Minister Pralhad Joshi told the Lok Sabha. Implementation has accelerated, with the first one lakh households taking 118 days compared to just five days now. Fresh applications were suspended on December 18 after active applications crossed the one crore target.",
+      "why_it_matters": "Rooftop solar reduces electricity bills for households and supports India's renewable energy targets and clean energy transition.",
+      "key_fact": "PM Surya Ghar benefited 75 lakh households",
+      "source_url": "https://www.thehindu.com/business/Industry/pm-surya-ghar-covers-75-lakh-households-subsidy-payout-tops-39522-crore/article71849851.ece",
+      "date": "2026-12-24",
+      "quiz": {
+        "q": "How many households have benefited from the PM Surya Ghar rooftop solar programme?",
+        "options": [
+          "50 lakh",
+          "75 lakh",
+          "1 crore",
+          "64 lakh"
+        ],
+        "answer": 1,
+        "explain": "The article states that 75 lakh households have benefited from the scheme."
+      },
+      "tags": [
+        "Solar",
+        "Renewable Energy",
+        "PM Surya Ghar"
+      ]
+    },
+    {
+      "id": "news-2026-12-24-06",
+      "type": "news",
+      "category": "economy",
+      "headline": "GST amendment Bills introduced to cut compliance costs",
+      "body": "Finance Minister Nirmala Sitharaman introduced three GST amendment Bills in the Lok Sabha on December 23, 2026, to formalise changes approved by the GST Council in October. The Bills reduce compliance costs and expedite eligible refunds, remove GST officers' power to arrest, raise the prosecution threshold to ₹5 crore, and abolish tax notices below ₹10,000 crore. The IGST amendment is proposed to take effect from January 1, 2027.",
+      "why_it_matters": "These changes affect every GST-registered business and taxpayer, as they aim to reduce disputes and make compliance simpler.",
+      "key_fact": "GST officers' power to arrest removed; prosecution threshold raised to ₹5 crore",
+      "source_url": "https://www.thehindu.com/news/national/gst-bills-will-reduce-compliance-costs-further-ease-of-doing-business-sitharaman/article71850171.ece",
+      "date": "2026-12-24",
+      "quiz": {
+        "q": "Under the proposed GST amendment Bills, what is the new prosecution threshold?",
+        "options": [
+          "₹1 crore",
+          "₹5 crore",
+          "₹10 crore",
+          "₹50 crore"
+        ],
+        "answer": 1,
+        "explain": "The Bills raise the prosecution threshold to ₹5 crore, as stated in the article."
+      },
+      "tags": [
+        "GST",
+        "taxation",
+        "ease of doing business"
+      ]
+    },
+    {
+      "id": "news-2026-12-24-07",
+      "type": "news",
+      "category": "international",
+      "headline": "India backs Catherine Pollard as caretaker UN Secretary-General",
+      "body": "Guyanese diplomat Catherine Pollard was sworn in as Caretaker UN Secretary-General on December 23, 2026, administered the oath by General Assembly President Khalilur Rahman. India's UN Ambassador Harish Parvathaneni extended full support but called it unfortunate that the Security Council failed to decide on a successor to Antonio Guterres after eleven straw polls over almost a year. He cited Article 97 of the UN Charter.",
+      "why_it_matters": "The UN Secretary-General leads the world body, and a prolonged selection delay raises questions about the Security Council's effectiveness, a reform India has long sought.",
+      "key_fact": "Article 97 of the UN Charter governs the Secretary-General's appointment",
+      "source_url": "https://www.thehindu.com/news/national/india-voices-support-for-catherine-pollard-criticises-unscs-inability-to-name-guterres-successor-in-time/article71851388.ece",
+      "date": "2026-12-24",
+      "quiz": {
+        "q": "Which article of the UN Charter deals with the appointment of the Secretary-General?",
+        "options": [
+          "Article 51",
+          "Article 97",
+          "Article 108",
+          "Article 19"
+        ],
+        "answer": 1,
+        "explain": "India's envoy cited Article 97, under which the General Assembly appoints the Secretary-General on the Security Council's recommendation."
+      },
+      "tags": [
+        "United Nations",
+        "diplomacy",
+        "Security Council"
+      ]
+    },
+    {
+      "id": "news-2026-12-24-08",
+      "type": "news",
+      "category": "polity",
+      "headline": "States complete disaster management plans under amended law",
+      "body": "In a written reply in the Rajya Sabha, Minister of State for Home Nityanand Rai said all 36 states and union territories have prepared State Disaster Management Plans. Twenty-six central ministries and departments have set up disaster management cells, though this is not mandatory under the amended Disaster Management Act, 2005. A National Emergency Management Database portal, built with the National Remote Sensing Centre, links all states and UTs.",
+      "why_it_matters": "Disaster preparedness directly affects how quickly and effectively states respond to floods, cyclones and earthquakes.",
+      "key_fact": "All 36 states and UTs have State Disaster Management Plans",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354260",
+      "date": "2026-12-24",
+      "quiz": {
+        "q": "How many states and union territories have prepared their State Disaster Management Plans?",
+        "options": [
+          "28",
+          "36",
+          "26",
+          "14"
+        ],
+        "answer": 1,
+        "explain": "The reply stated that all 36 states and union territories have prepared their plans."
+      },
+      "tags": [
+        "disaster management",
+        "governance",
+        "Rajya Sabha"
+      ]
+    },
+    {
+      "id": "news-2026-12-24-09",
+      "type": "news",
+      "category": "polity",
+      "headline": "NHRC issues notices over Chinakuri coal mine deaths",
+      "body": "The National Human Rights Commission issued notices to the Union Coal Ministry, the West Bengal government, Eastern Coalfields Limited and the Directorate General of Mines Safety over a methane gas explosion at Chinakuri Colliery near Asansol on December 13. The complaint alleges negligence by mining authorities in the deaths of 42 workers. The NHRC has sought detailed reports within one week, including rescue status and details of the missing.",
+      "why_it_matters": "It puts pressure on mining authorities to be held accountable for worker safety and may lead to stronger enforcement of safety norms.",
+      "key_fact": "NHRC notices over Chinakuri mine blast that killed 42 workers",
+      "source_url": "https://www.thehindu.com/news/national/coal-mine-tragedy-nhrc-issues-notices-to-coal-ministry-west-bengal-government-ecl-cmd-dg-mines-safety/article71850259.ece",
+      "date": "2026-12-24",
+      "quiz": {
+        "q": "How many workers were reported dead in the Chinakuri colliery explosion?",
+        "options": [
+          "24",
+          "32",
+          "42",
+          "52"
+        ],
+        "answer": 2,
+        "explain": "The NHRC notice refers to the death of 42 workers in the methane gas explosion at Chinakuri Colliery."
+      },
+      "tags": [
+        "NHRC",
+        "mining safety",
+        "West Bengal"
+      ]
+    },
+    {
+      "id": "news-2026-12-24-10",
+      "type": "news",
+      "category": "science",
+      "headline": "Verifiable parental consent required for children's data under DPDP Act",
+      "body": "In a written reply in the Lok Sabha on December 23, 2026, Minister of State for Electronics and IT Jitin Prasada said the Digital Personal Data Protection Act, 2023 requires verifiable parental consent before processing children's personal data. A child is defined as anyone under 18. The DPDP Rules, 2025 specify how such consent is to be obtained, and the Indian Data Protection Board has been constituted to enforce the Act.",
+      "why_it_matters": "Parents and young users will need to know that online platforms must verify parental consent before handling data of anyone below 18.",
+      "key_fact": "Child under DPDP Act means a person below 18 years",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354369",
+      "date": "2026-12-24",
+      "quiz": {
+        "q": "Under the DPDP Act, 2023, what age defines a child?",
+        "options": [
+          "Below 12 years",
+          "Below 16 years",
+          "Below 18 years",
+          "Below 21 years"
+        ],
+        "answer": 2,
+        "explain": "The article states that a child refers to a person whose age has not yet completed eighteen years."
+      },
+      "tags": [
+        "data protection",
+        "DPDP Act",
+        "children"
+      ]
+    },
+    {
+      "id": "news-2026-12-24-11",
+      "type": "news",
+      "category": "polity",
+      "headline": "Census 2027 to count disabilities in nine broad categories",
+      "body": "The 2027 Census household schedule will group all 21 types of disabilities into nine broad categories, up from seven in Census 2011. Thalassemia, haemophilia and sickle cell disease will be listed under blood-related disorders. The Department of Empowerment of Persons with Disabilities was consulted. Up to three disabilities can be recorded in order of severity. Enumerators, mainly school teachers, are not medical experts, and no document verification is required.",
+      "why_it_matters": "Better disability data from the Census will help governments plan welfare schemes, accessibility and health services for persons with disabilities.",
+      "key_fact": "Census 2027 has nine broad disability categories",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354308",
+      "date": "2026-12-24",
+      "quiz": {
+        "q": "How many broad categories of disabilities are included in the Census 2027 household schedule?",
+        "options": [
+          "Seven",
+          "Nine",
+          "Twenty-one",
+          "Three"
+        ],
+        "answer": 1,
+        "explain": "The article states that all 21 types of disabilities have been grouped into nine broad categories, up from seven in 2011."
+      },
+      "tags": [
+        "Census 2027",
+        "disability",
+        "government data"
+      ]
+    },
+    {
+      "id": "news-2026-12-24-12",
+      "type": "news",
+      "category": "environment",
+      "headline": "ZSI scientists identify new Indo-Burmese pangolin species",
+      "body": "Scientists at the Zoological Survey of India have identified a new pangolin species, Manis indoburmanica, which diverged from the Chinese pangolin about 3.4 million years ago. The study, led by Mukesh Thakur, used genomic tools and was published in Mammalian Biology. Specimens were identified from Arunachal Pradesh. Its distribution spans parts of Arunachal Pradesh, Assam and possibly Nepal, Bhutan and Myanmar. The discovery highlights the need for targeted conservation.",
+      "why_it_matters": "Pangolins are among the most trafficked mammals, so recognising a distinct species helps focus conservation efforts on its specific habitat and threats.",
+      "key_fact": "Manis indoburmanica diverged about 3.4 million years ago",
+      "source_url": "https://www.thehindu.com/sci-tech/science/zsi-scientists-discover-new-species-of-indo-burmese-pangolin/article69085347.ece",
+      "date": "2026-12-24",
+      "quiz": {
+        "q": "From which pangolin species did the Indo-Burmese pangolin diverge?",
+        "options": [
+          "Indian pangolin",
+          "Chinese pangolin",
+          "Sunda pangolin",
+          "Philippine pangolin"
+        ],
+        "answer": 1,
+        "explain": "The article says the Indo-Burmese pangolin diverged from the Chinese pangolin (Manis pentadactyla) around 3.4 million years ago."
+      },
+      "tags": [
+        "Zoological Survey of India",
+        "pangolin",
+        "biodiversity"
+      ]
+    },
+    {
+      "id": "news-2026-12-24-13",
+      "type": "news",
+      "category": "states",
+      "headline": "Tamil Nadu to screen newborns for seven rare genetic diseases",
+      "body": "Tamil Nadu will roll out a newborn screening programme for seven rare genetic diseases at a cost of around ₹6.99 crore. The conditions include congenital hypothyroidism, congenital adrenal hyperplasia, G6PD deficiency, galactosemia, biotinidase deficiency, cystic fibrosis and phenylketonuria. It will run on a hub-and-spoke model using three Regional Genetic Laboratories as hubs and government delivery facilities as spokes. Early diagnosis can prevent irreversible intellectual disability or neonatal mortality.",
+      "why_it_matters": "Many of these metabolic disorders are treatable if detected soon after birth, so universal screening can prevent lifelong disability and infant deaths.",
+      "key_fact": "Seven rare genetic diseases in newborn screening",
+      "source_url": "https://www.thehindu.com/news/national/tamil-nadu/tn-to-implement-comprehensive-newborn-screening-programme-for-seven-rare-genetic-diseases/article71845452.ece",
+      "date": "2026-12-24",
+      "quiz": {
+        "q": "How many rare genetic diseases will Tamil Nadu's newborn screening programme cover?",
+        "options": [
+          "Three",
+          "Five",
+          "Seven",
+          "Nine"
+        ],
+        "answer": 2,
+        "explain": "The article states the programme will screen for seven rare genetic diseases, including congenital hypothyroidism and cystic fibrosis."
+      },
+      "tags": [
+        "Tamil Nadu",
+        "newborn screening",
+        "rare diseases"
+      ]
+    },
+    {
+      "id": "news-2026-12-24-14",
+      "type": "news",
+      "category": "states",
+      "headline": "Ladakh's Nubra Valley gets 1.5-acre defence land for civil airport",
+      "body": "The Ladakh administration signed a quadripartite MoU to open 1.5 acres of defence land at Air Force Station Thoise in Nubra Valley for a civil airport terminal. The agreement between the Indian Air Force, Airports Authority of India, UT Administration and Defence Estates Officer, Leh, paves the way for domestic flights under RCS-UDAN. Nubra Valley, about 160 km from Leh, borders Pakistan and China and attracted 4.91 lakh tourists between January and October this year.",
+      "why_it_matters": "Improved air connectivity in a remote, high-altitude border region can support residents, tourists and security personnel, and boost local livelihoods.",
+      "key_fact": "1.5 acres of defence land at Thoise for civil terminal",
+      "source_url": "https://www.thehindu.com/news/national/ladakh/ladakhs-nubra-valley-flanked-by-pakistan-china-gets-15-acre-defence-land-for-civilian-airport/article71849778.ece",
+      "date": "2026-12-24",
+      "quiz": {
+        "q": "How much defence land at Air Force Station Thoise will be used for the civil airport terminal?",
+        "options": [
+          "1.5 acres",
+          "5 acres",
+          "15 acres",
+          "160 acres"
+        ],
+        "answer": 0,
+        "explain": "The article says the MoU opens up 1.5 acres of defence land at Air Force Station Thoise for a new civil airport terminal."
+      },
+      "tags": [
+        "Ladakh",
+        "Nubra Valley",
+        "civil aviation"
+      ]
+    },
+    {
+      "id": "news-2026-12-24-15",
+      "type": "news",
+      "category": "states",
+      "headline": "Bargi Diversion Irrigation Project inaugurated in Madhya Pradesh",
+      "body": "Madhya Pradesh Chief Minister Mohan Yadav and BJP national president Nitin Nabin inaugurated the ₹7,500 crore Bargi Diversion Irrigation Project in Satna. Narmada water will reach the Vindhya region through a 12-kilometre Sleemanabad tunnel. The project, first conceived about 45 years ago, is expected to benefit 1,012 villages and irrigate over 1.85 lakh hectares across Satna, Rewa, Maihar, Katni and Panna districts, benefiting about 3.24 lakh families.",
+      "why_it_matters": "Irrigation from the Narmada can raise farm productivity and incomes in the drought-prone Vindhya region after decades of delay.",
+      "key_fact": "Bargi Diversion project: ₹7,500 crore, 12-km tunnel",
+      "source_url": "https://www.thehindu.com/news/national/madhya-pradesh/bjp-chief-madhya-pradesh-cm-inaugurate-diversion-irrigation-project-to-bring-narmada-water-to-vindhya-region/article71849469.ece",
+      "date": "2026-12-24",
+      "quiz": {
+        "q": "What is the length of the Sleemanabad tunnel under the Bargi Diversion Irrigation Project?",
+        "options": [
+          "7.5 kilometres",
+          "12 kilometres",
+          "21 kilometres",
+          "45 kilometres"
+        ],
+        "answer": 1,
+        "explain": "The article states that Narmada water will be taken to the Vindhya region through the 12-kilometre Sleemanabad tunnel."
+      },
+      "tags": [
+        "Madhya Pradesh",
+        "irrigation",
+        "Narmada"
+      ]
+    },
+    {
+      "id": "news-2026-12-24-16",
+      "type": "news",
+      "category": "sports",
+      "headline": "Mandhana, Shafali hit centuries as India sweep South Africa 3-0",
+      "body": "India women completed a 3-0 ODI series sweep over South Africa with a 154-run win in the third match. Captain Smriti Mandhana scored 137 and Shafali Verma 131, adding 255 runs for the first wicket as India made 378 for 5. Shafali also took four wickets. Mandhana's 15th ODI century equalled Meg Lanning's record for most centuries in women's ODIs.",
+      "why_it_matters": "It highlights the growing strength of India's women's cricket team and gives fans a record to track in future series.",
+      "key_fact": "Mandhana's 15th ODI century equalled Meg Lanning's record",
+      "source_url": "https://www.thehindu.com/sport/cricket/mandhana-shafalis-hit-centuries-as-india-complete-3-0-clean-sweep-of-south-africa/article71846820.ece",
+      "date": "2026-12-24",
+      "quiz": {
+        "q": "Whose record for most centuries in women's ODIs did Smriti Mandhana equal?",
+        "options": [
+          "Mithali Raj",
+          "Meg Lanning",
+          "Ellyse Perry",
+          "Charlotte Edwards"
+        ],
+        "answer": 1,
+        "explain": "Mandhana's 15th ODI century matched former Australian captain Meg Lanning's record."
+      },
+      "tags": [
+        "women's cricket",
+        "India",
+        "ODI",
+        "record"
+      ]
+    },
+    {
+      "id": "news-2026-12-24-17",
+      "type": "news",
+      "category": "environment",
+      "headline": "Dense fog in Delhi: Orange alert, 96 flights cancelled",
+      "body": "Delhi woke up to dense fog on December 24, with poor visibility disrupting flights at IGI Airport. The India Meteorological Department issued an Orange Alert for dense to very dense fog across all 11 districts. By 8 a.m., 96 flights were cancelled and 161 delayed, according to Flightradar24. Airports advised passengers to check flight status before leaving.",
+      "why_it_matters": "Dense fog in winter routinely affects travel plans and daily commutes across North India, so checking alerts and flight status is important.",
+      "key_fact": "IMD Orange Alert for dense fog across all 11 Delhi districts",
+      "source_url": "https://www.thehindu.com/news/cities/Delhi/dense-fog-in-new-delhi-imd-orange-alert-flight-operation-disrupted/article71851352.ece",
+      "date": "2026-12-24",
+      "quiz": {
+        "q": "Which agency issued the Orange Alert for dense fog in Delhi?",
+        "options": [
+          "Delhi International Airport Limited",
+          "India Meteorological Department",
+          "Flightradar24",
+          "Noida International Airport"
+        ],
+        "answer": 1,
+        "explain": "The India Meteorological Department issued the Orange Alert for dense to very dense fog."
+      },
+      "tags": [
+        "Delhi",
+        "fog",
+        "IMD",
+        "aviation"
+      ]
+    },
+    {
+      "id": "news-2026-12-24-18",
+      "type": "news",
+      "category": "economy",
+      "headline": "Coal stock at thermal plants rises to 25.87 million tonnes",
+      "body": "Coal stock at India's thermal power plants rose to 25.87 million tonnes as of December 22, 2026, up 8.46 million tonnes (about 49%) from the seasonal low of 17.41 million tonnes on October 24. Rail loading for the power sector reached 512 rakes per day on December 21, supported by Indian Railways. The Coal Ministry is monitoring supply to meet electricity demand.",
+      "why_it_matters": "Adequate coal stock at thermal plants helps ensure reliable electricity supply during periods of high demand.",
+      "key_fact": "Coal stock at thermal plants: 25.87 million tonnes",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354381",
+      "date": "2026-12-24",
+      "quiz": {
+        "q": "What was the coal stock at thermal power plants as of December 22, 2026?",
+        "options": [
+          "17.41 million tonnes",
+          "25.87 million tonnes",
+          "8.46 million tonnes",
+          "512 million tonnes"
+        ],
+        "answer": 1,
+        "explain": "The article states that coal stock rose to 25.87 million tonnes by December 22, 2026."
+      },
+      "tags": [
+        "coal",
+        "power",
+        "energy",
+        "railways"
+      ]
+    },
+    {
+      "id": "news-2026-12-24-19",
+      "type": "news",
+      "category": "science",
+      "headline": "NITI Aayog releases Institutional Research Translation Score report",
+      "body": "NITI Aayog released the Institutional Research Translation Score (IRTS) report on December 23, 2026, in New Delhi. Developed with FAST India, IRTS is the first institutional assessment framework to evaluate how higher education institutions and centrally funded R&D labs translate research into practical use. It aims to identify gaps and promote mutual learning among institutions.",
+      "why_it_matters": "Better translation of research into practical products can improve innovation and benefit society and the economy.",
+      "key_fact": "IRTS: first institutional framework to assess research translation",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354353",
+      "date": "2026-12-24",
+      "quiz": {
+        "q": "What does IRTS stand for?",
+        "options": [
+          "Indian Research and Technology Score",
+          "Institutional Research Translation Score",
+          "Innovation and Research Training Scheme",
+          "Integrated Research and Testing Standard"
+        ],
+        "answer": 1,
+        "explain": "The report is called the Institutional Research Translation Score (IRTS)."
+      },
+      "tags": [
+        "NITI Aayog",
+        "research",
+        "innovation",
+        "report"
+      ]
+    },
+    {
+      "id": "news-2026-12-24-20",
+      "type": "news",
+      "category": "international",
+      "headline": "India plans advanced S5-class nuclear submarines beyond four approved",
+      "body": "Navy Chief Admiral Krishna Swaminathan said India plans a new generation of indigenously designed nuclear-powered ballistic missile submarines beyond the four approved. The proposed S5-class boats are expected to displace around 13,000 tonnes, with larger reactors and longer-range missiles. India already operates INS Arihant, INS Arighaat and INS Aridaman. The SSBN fleet provides a survivable second-strike capability.",
+      "why_it_matters": "Nuclear-powered ballistic missile submarines strengthen India's nuclear deterrent and are a key part of its nuclear triad.",
+      "key_fact": "S5-class submarines: around 13,000 tonnes displacement",
+      "source_url": "https://www.livemint.com/news/india/india-looks-beyond-four-nuclear-submarines-plans-advanced-s5-class-fleet-amid-rising-china-naval-challenge-11798030308836.html",
+      "date": "2026-12-24",
+      "quiz": {
+        "q": "What is the expected displacement of the proposed S5-class submarines?",
+        "options": [
+          "Around 6,000 tonnes",
+          "Around 7,500 tonnes",
+          "Around 13,000 tonnes",
+          "Around 20,000 tonnes"
+        ],
+        "answer": 2,
+        "explain": "The article says the S5-class vessels are expected to have a displacement of around 13,000 tonnes."
+      },
+      "tags": [
+        "Navy",
+        "submarines",
+        "defence",
+        "nuclear deterrent"
+      ]
+    }
+  ]
+}
