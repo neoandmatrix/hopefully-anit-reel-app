@@ -1,0 +1,502 @@
+{
+  "date": "2026-12-25",
+  "cards": [
+    {
+      "id": "news-2026-12-25-01",
+      "type": "news",
+      "category": "polity",
+      "headline": "Lok Sabha passes three GST amendment Bills with major changes",
+      "body": "The Lok Sabha on December 24, 2026 passed three GST Bills that remove GST officers' power to arrest, raise the prosecution threshold to ₹5 crore, and end tax notices for amounts below ₹10,000. Finance Minister Nirmala Sitharaman said the changes simplify processes further after GST 2.0 reduced rates in September 2025. An NIPFP study cited by her says household GST liability will fall to 10% from 16%.",
+      "why_it_matters": "These amendments reduce the threat of arrest and litigation for taxpayers and are meant to lower compliance costs for ordinary consumers and businesses.",
+      "key_fact": "GST prosecution threshold raised to ₹5 crore",
+      "source_url": "https://www.thehindu.com/business/Economy/lok-sabha-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/article71852529.ece",
+      "date": "2026-12-25",
+      "quiz": {
+        "q": "To what amount has the GST prosecution threshold been raised under the three amendment Bills passed by the Lok Sabha?",
+        "options": [
+          "₹1 crore",
+          "₹5 crore",
+          "₹10 crore",
+          "₹5 lakh"
+        ],
+        "answer": 1,
+        "explain": "The Bills raise the prosecution threshold to ₹5 crore and remove GST officers' power to make arrests."
+      },
+      "tags": [
+        "GST",
+        "Lok Sabha",
+        "tax reform",
+        "Parliament"
+      ]
+    },
+    {
+      "id": "news-2026-12-25-02",
+      "type": "news",
+      "category": "states",
+      "headline": "Drought-hit households in five states get 50 extra work days",
+      "body": "Rural households in notified drought-affected areas of Karnataka, Andhra Pradesh, Rajasthan, Telangana and Maharashtra will get an additional 50 days of guaranteed wage employment this financial year under the Viksit Bharat–G RAM G scheme for 2026-27, taking annual entitlement to 175 days. Since July 1, over 50.8 million workers across 31.9 million households have been employed, generating more than 790 million person-days.",
+      "why_it_matters": "The extra work days provide an income safety net to rural households facing drought stress and help build community assets.",
+      "key_fact": "175 days annual entitlement under Viksit Bharat–G RAM G",
+      "source_url": "https://www.livemint.com/news/india/droughthit-rural-households-get-50-extra-days-of-work-11798113485339.html",
+      "date": "2026-12-25",
+      "quiz": {
+        "q": "What is the annual guaranteed wage employment entitlement for eligible households under the Viksit Bharat–G RAM G scheme after the extra 50 days?",
+        "options": [
+          "100 days",
+          "125 days",
+          "150 days",
+          "175 days"
+        ],
+        "answer": 3,
+        "explain": "An additional 50 days takes the annual entitlement from 125 to 175 days for drought-affected households in the five states."
+      },
+      "tags": [
+        "rural employment",
+        "drought",
+        "welfare scheme"
+      ]
+    },
+    {
+      "id": "news-2026-12-25-03",
+      "type": "news",
+      "category": "economy",
+      "headline": "India's net FDI rises to $9.6 billion in April-October",
+      "body": "According to the RBI's December Bulletin, India's net FDI inflows rose to $9.6 billion during April-October 2026, compared with $6 billion a year earlier, helped by higher gross inflows and lower repatriation. Singapore, Mauritius, Japan and the U.S. accounted for 70.5% of total FDI equity inflows. Foreign portfolio investors bought $17.8 billion in debt and equity in November, with financial stocks attracting the most equity inflows.",
+      "why_it_matters": "Higher foreign investment supports the rupee, funds businesses and signals global confidence in the Indian economy.",
+      "key_fact": "Net FDI inflows $9.6 billion in April-October 2026",
+      "source_url": "https://www.thehindu.com/business/Economy/indias-net-fdi-rises-to-96-billion-in-april-october-fpi-inflows-gather-pace/article71853904.ece",
+      "date": "2026-12-25",
+      "quiz": {
+        "q": "What were India's net FDI inflows during April-October 2026, according to the RBI's December Bulletin?",
+        "options": [
+          "$6 billion",
+          "$9.6 billion",
+          "$17.8 billion",
+          "$19.2 billion"
+        ],
+        "answer": 1,
+        "explain": "Net FDI inflows rose to $9.6 billion from $6 billion in the same period a year earlier."
+      },
+      "tags": [
+        "FDI",
+        "RBI",
+        "economy",
+        "FPI"
+      ]
+    },
+    {
+      "id": "news-2026-12-25-04",
+      "type": "news",
+      "category": "economy",
+      "headline": "Food inflation broadens across commodities and states: RBI",
+      "body": "RBI officials warned in the December Bulletin that food price pressures are spreading across commodities and states. Headline CPI inflation rose for the second month to 6.17% in November, breaching the RBI's upper tolerance limit. Ten of 12 CPI divisions saw sequential increases. Sugar, oils and fats, fruits, pulses and spices recorded double-digit inflation. Karnataka, Tamil Nadu, Odisha, Andhra Pradesh and Madhya Pradesh contributed about 30% to overall inflation.",
+      "why_it_matters": "Higher food inflation directly raises household grocery bills and influences RBI's decisions on interest rates.",
+      "key_fact": "CPI inflation 6.17% in November, above RBI's 6% tolerance limit",
+      "source_url": "https://www.thehindu.com/business/Economy/food-inflation-broadens-as-price-pressures-spread-across-states-rbi/article71854070.ece",
+      "date": "2026-12-25",
+      "quiz": {
+        "q": "What was the headline CPI inflation in November, as reported by the RBI's December Bulletin?",
+        "options": [
+          "6.09%",
+          "6.17%",
+          "6.5%",
+          "11.9%"
+        ],
+        "answer": 1,
+        "explain": "Headline CPI inflation rose to 6.17% in November from 6.09% in October, breaching the upper tolerance limit."
+      },
+      "tags": [
+        "inflation",
+        "RBI",
+        "food prices",
+        "CPI"
+      ]
+    },
+    {
+      "id": "news-2026-12-25-05",
+      "type": "news",
+      "category": "economy",
+      "headline": "RBI says inflation more entrenched; MPC raised policy rate to 6%",
+      "body": "The RBI's State of the Economy report said inflation is becoming more entrenched and broad-based, with 10 of 12 price baskets showing a sequential rise in November. Headline CPI inflation was 6.17% in November, above the 6% upper tolerance level. Core inflation remained at 4.5%. In its December policy, the Monetary Policy Committee raised the key policy rate by 50 basis points to 6%, with a cumulative 75 bps tightening since October 2026.",
+      "why_it_matters": "The policy rate influences interest rates on loans and deposits for ordinary people, and tightening is meant to cool rising prices.",
+      "key_fact": "RBI policy rate raised to 6% in December 2026",
+      "source_url": "https://www.livemint.com/economy/inflation-more-entrenched-food-prices-remain-under-pressure-in-december-rbi-state-of-economy-report-11798123848035.html",
+      "date": "2026-12-25",
+      "quiz": {
+        "q": "By how much did the RBI's Monetary Policy Committee raise the key policy rate in its December 2026 policy?",
+        "options": [
+          "25 basis points",
+          "50 basis points",
+          "75 basis points",
+          "100 basis points"
+        ],
+        "answer": 1,
+        "explain": "The MPC raised the key policy rate by 50 basis points to 6%, taking cumulative tightening since October 2026 to 75 bps."
+      },
+      "tags": [
+        "RBI",
+        "monetary policy",
+        "inflation",
+        "policy rate"
+      ]
+    },
+    {
+      "id": "news-2026-12-25-06",
+      "type": "news",
+      "category": "states",
+      "headline": "Cabinet clears ₹21,500 crore rail and highway projects",
+      "body": "The Union cabinet approved over ₹21,500 crore in infrastructure projects. The CCEA cleared two new single railway lines in Odisha, costing about ₹11,220 crore, to speed up coal movement from the Talcher coalfields. They will be the first railway projects built under the hybrid annuity model (HAM). The CCEA also approved six-laning of the 226.30-km Hyderabad–Vijayawada stretch of NH-65 at ₹10,287.08 crore on a BOT toll basis.",
+      "why_it_matters": "Road and rail upgrades cut freight and travel time, and HAM is a new financing route that could allow more rail projects within limited government funds.",
+      "key_fact": "Hybrid annuity model used in railways for the first time",
+      "source_url": "https://www.livemint.com/news/india/union-cabinet-clears-21-500-crore-rail-highway-projects-11798116786404.html",
+      "date": "2026-12-25",
+      "quiz": {
+        "q": "What first does the Odisha railway project mark for Indian Railways?",
+        "options": [
+          "First bullet train corridor",
+          "First use of the hybrid annuity model",
+          "First fully private railway line",
+          "First metro rail project"
+        ],
+        "answer": 1,
+        "explain": "Minister Ashwini Vaishnaw said this is the first time the hybrid annuity model is being used in the railways."
+      },
+      "tags": [
+        "railways",
+        "highways",
+        "cabinet",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "news-2026-12-25-07",
+      "type": "news",
+      "category": "polity",
+      "headline": "Supreme Court's defining judgments of 2026",
+      "body": "In 2026, the Supreme Court, led by 53rd Chief Justice of India Surya Kant, delivered over a thousand judgments. In Association for Democratic Reforms v. Election Commission of India, it upheld the Special Intensive Revision of Bihar's electoral rolls, which had omitted nearly 65 lakh names. A nine-judge bench also affirmed the 'triple test' from the 1978 Bangalore Water Supply case for pending disputes under the Industrial Disputes Act, 1947.",
+      "why_it_matters": "These rulings shape everyday rights, from how voter rolls are revised to how labour disputes are classified as an 'industry' for legal protection.",
+      "key_fact": "Triple test from the 1978 Bangalore Water Supply case",
+      "source_url": "https://www.thehindu.com/news/national/from-electoral-integrity-to-childrens-internet-access-supreme-courts-defining-judgments-in-2026/article71847849.ece",
+      "date": "2026-12-25",
+      "quiz": {
+        "q": "Which 1978 case laid down the 'triple test' for what constitutes an 'industry'?",
+        "options": [
+          "Kesavananda Bharati case",
+          "Bangalore Water Supply and Sewerage Board v. Rajappa",
+          "Golaknath case",
+          "Maneka Gandhi case"
+        ],
+        "answer": 1,
+        "explain": "The nine-judge bench said the triple test from Bangalore Water Supply and Sewerage Board v. Rajappa would continue to govern pending disputes."
+      },
+      "tags": [
+        "Supreme Court",
+        "electoral rolls",
+        "labour law"
+      ]
+    },
+    {
+      "id": "news-2026-12-25-08",
+      "type": "news",
+      "category": "polity",
+      "headline": "Retiring Delhi HC judge alleges opacity in Collegium",
+      "body": "On his last working day, retiring Delhi High Court judge Justice Girish Kathpalia alleged 'total opacity and arbitrariness' in the Collegium system. He said he was superseded twice and recalled that in 2019 some judicial officers were insulted in a Collegium meeting, adding that they thought of killing themselves. Elevated from the district judiciary in May 2023, he said the district judiciary is now 'scared' of the High Court.",
+      "why_it_matters": "The Collegium appoints and promotes judges across India, so public complaints about its fairness affect confidence in the judiciary's independence.",
+      "key_fact": "Justice Kathpalia was elevated to Delhi HC in May 2023",
+      "source_url": "https://www.thehindu.com/news/cities/Delhi/thought-of-killing-self-retiring-delhi-hc-judge-justice-kathpalia-alleges-opacity-in-collegium/article71855639.ece",
+      "date": "2026-12-25",
+      "quiz": {
+        "q": "From which service was Justice Girish Kathpalia elevated to the Delhi High Court?",
+        "options": [
+          "The Bar",
+          "The district judicial service",
+          "The Indian Administrative Service",
+          "The Attorney General's office"
+        ],
+        "answer": 1,
+        "explain": "The article states he was elevated to the Delhi High Court from the district judicial service in May 2023."
+      },
+      "tags": [
+        "judiciary",
+        "Collegium",
+        "Delhi High Court"
+      ]
+    },
+    {
+      "id": "news-2026-12-25-09",
+      "type": "news",
+      "category": "economy",
+      "headline": "GST amendment to validate bunched showcause notices",
+      "body": "Finance Minister Nirmala Sitharaman told the Lok Sabha that the GST law amendment validating bunched showcause notices is meant to remove ambiguity from conflicting judicial verdicts. The CGST Amendment Bill, 2026, proposes Section 75(14), retrospectively validating consolidated notices under Sections 73, 74 and 74A from July 1, 2017. She said no showcause notice will be issued under ₹10,000, and disputes will be decided on merit.",
+      "why_it_matters": "GST notices affect businesses of all sizes; clear rules on how notices are issued reduce litigation and uncertainty for taxpayers.",
+      "key_fact": "Section 75(14) validates bunched GST notices from July 1, 2017",
+      "source_url": "https://www.thehindu.com/news/national/gst-law-amendment-to-validate-bunched-scns-will-remove-ambiguity-due-to-conflicting-rulings-fm/article71852465.ece",
+      "date": "2026-12-25",
+      "quiz": {
+        "q": "From what date does the proposed GST amendment retrospectively validate consolidated showcause notices?",
+        "options": [
+          "July 1, 2017",
+          "August 1, 2023",
+          "April 1, 2020",
+          "January 1, 2026"
+        ],
+        "answer": 0,
+        "explain": "The amendment seeks to retrospectively validate bunched showcause notices issued since GST's introduction on July 1, 2017."
+      },
+      "tags": [
+        "GST",
+        "Parliament",
+        "taxation"
+      ]
+    },
+    {
+      "id": "news-2026-12-25-10",
+      "type": "news",
+      "category": "economy",
+      "headline": "SEBI scraps Additional Disclosure Framework for foreign portfolio investors",
+      "body": "At its 216th Board meeting, SEBI scrapped the Additional Disclosure Framework (ADF) for foreign portfolio investors. The framework, introduced in August 2023 after the Adani-Hindenburg controversy, required certain FPIs to disclose the complete chain of ownership, economic interest and control up to natural persons, with no minimum ownership threshold. The article notes SEBI's dilemma between attracting foreign capital and preventing misuse of investments.",
+      "why_it_matters": "FPI rules decide how transparent foreign money in Indian stock markets is, which matters for market integrity and everyday retail investors.",
+      "key_fact": "SEBI's ADF was introduced in August 2023",
+      "source_url": "https://www.thehindu.com/business/Economy/sebis-disclosure-rollback-ease-of-investment-at-the-cost-of-market-transparency/article71855539.ece",
+      "date": "2026-12-25",
+      "quiz": {
+        "q": "When was SEBI's Additional Disclosure Framework for FPIs introduced?",
+        "options": [
+          "August 2023",
+          "July 2017",
+          "January 2024",
+          "March 2020"
+        ],
+        "answer": 0,
+        "explain": "The article says the ADF was introduced in August 2023 after the Adani-Hindenburg controversy."
+      },
+      "tags": [
+        "SEBI",
+        "FPI",
+        "capital markets"
+      ]
+    },
+    {
+      "id": "news-2026-12-25-11",
+      "type": "news",
+      "category": "economy",
+      "headline": "Bank of India, CSB Bank report cyberattacks on digital banking",
+      "body": "Bank of India and CSB Bank reported security breaches on Thursday, a week after Bank of Maharashtra disclosed a cyber fraud of ₹92 crore. BoI said credentials of a few customers were allegedly compromised and has suspended fund transfers and beneficiary additions on internet banking. CSB Bank reported unauthorised transactions in certain customer accounts. Incidents have also hit SBI, Kotak Mahindra Bank and Razorpay in recent months.",
+      "why_it_matters": "Most Indians now use internet and mobile banking daily, so repeated breaches at banks raise questions about the safety of their savings and the reliability of digital payments.",
+      "key_fact": "Bank of Maharashtra cyber fraud involving ₹92 crore",
+      "source_url": "https://www.thehindu.com/business/banking-cyberattacks-mount-as-boi-csb-bank-report-security-breaches/article71853812.ece",
+      "date": "2026-12-25",
+      "quiz": {
+        "q": "Which bank recently disclosed a cyber fraud involving ₹92 crore, before the BoI and CSB Bank breaches?",
+        "options": [
+          "State Bank of India",
+          "Bank of Maharashtra",
+          "Punjab and Sind Bank",
+          "Kotak Mahindra Bank"
+        ],
+        "answer": 1,
+        "explain": "The article says BoI and CSB Bank reported breaches barely a week after Bank of Maharashtra disclosed a cyber fraud involving ₹92 crore."
+      },
+      "tags": [
+        "cybersecurity",
+        "banking",
+        "digital fraud",
+        "RBI"
+      ]
+    },
+    {
+      "id": "news-2026-12-25-12",
+      "type": "news",
+      "category": "economy",
+      "headline": "MSME registrations fall for second year; de-registrations jump 59%",
+      "body": "Fresh MSME registrations fell 10.8% to 18.36 million in FY26 from 20.6 million in FY25, the lowest since FY23, the MSME ministry told the Lok Sabha. Reported closures on the Udyam portal rose 59% to 62,747 from 39,446. Industry body India SME Forum cautioned that Udyam de-registration does not necessarily mean a business has shut, citing buyer pressure over Section 43B(h) of the Income Tax Act.",
+      "why_it_matters": "MSMEs provide a large share of Indian jobs and output, so trends in their registration and reported closures are watched as signals of small-business health.",
+      "key_fact": "Fresh MSME registrations fell 10.8% to 18.36 million in FY26",
+      "source_url": "https://www.livemint.com/news/fy26-new-msme-registrations-fell-10-8-deregistrations-rose-59-ministry-11798121952134.html",
+      "date": "2026-12-25",
+      "quiz": {
+        "q": "How many new MSME registrations were recorded in FY26, according to the MSME ministry?",
+        "options": [
+          "20.6 million",
+          "18.36 million",
+          "62,747",
+          "39,446"
+        ],
+        "answer": 1,
+        "explain": "The ministry told the Lok Sabha that new registrations fell 10.8% to 18.36 million in FY26 from 20.6 million in FY25."
+      },
+      "tags": [
+        "MSME",
+        "Udyam",
+        "economy",
+        "Lok Sabha"
+      ]
+    },
+    {
+      "id": "news-2026-12-25-13",
+      "type": "news",
+      "category": "international",
+      "headline": "India-France Rafale deal nears final stage; Hyderabad may host assembly line",
+      "body": "India's proposed ₹3.25 lakh crore deal with France for 114 Rafale fighter jets is in the final stage of commercial negotiations, with signing expected by March 2027. France will supply 18 twin-seat fighters in fly-away condition, while 96 will be made in India from 2032. A Final Assembly Line is planned through a Dassault Aviation and Tata Group partnership, with Hyderabad the frontrunner.",
+      "why_it_matters": "A large fighter-jet programme with an Indian assembly line affects national defence capability, public spending and the growth of India's aerospace manufacturing base.",
+      "key_fact": "114 Rafale fighters; 96 to be made in India",
+      "source_url": "https://www.livemint.com/news/india/indiafrance-rafale-deal-hyderabad-may-get-final-assembly-line-for-96-made-in-india-fighter-jets-report-says-11798128043467.html",
+      "date": "2026-12-25",
+      "quiz": {
+        "q": "Under the proposed Rafale agreement, how many of the 114 aircraft will be manufactured and assembled in India?",
+        "options": [
+          "18",
+          "36",
+          "96",
+          "114"
+        ],
+        "answer": 2,
+        "explain": "France will supply 18 fighters in fly-away condition, and the remaining 96 are to be made and assembled in India."
+      },
+      "tags": [
+        "defence",
+        "Rafale",
+        "Make in India",
+        "Hyderabad"
+      ]
+    },
+    {
+      "id": "news-2026-12-25-14",
+      "type": "news",
+      "category": "international",
+      "headline": "US and China extend trade truce by six months until July",
+      "body": "The United States and China have agreed to extend their trade truce for six months until July 10, 2027, following a meeting between President Donald Trump and President Xi Jinping. The deal keeps tariff rates low and eases export restrictions, including on China's rare earth elements. Chinese imports had earlier faced tariffs as high as 145% in a trade war that began in 2025.",
+      "why_it_matters": "The US and China are the world's two largest economies, so a truce on tariffs and rare earth supplies affects prices and supply chains for goods worldwide, including in India.",
+      "key_fact": "US-China trade truce extended for six months, until July 10, 2027",
+      "source_url": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece",
+      "date": "2026-12-25",
+      "quiz": {
+        "q": "How long is the extended US-China trade truce?",
+        "options": [
+          "Two months",
+          "Six months",
+          "One year",
+          "Three years"
+        ],
+        "answer": 1,
+        "explain": "Both countries announced the truce would be extended by six months, from January 10 until July 10, 2027."
+      },
+      "tags": [
+        "US-China",
+        "trade truce",
+        "tariffs",
+        "rare earths"
+      ]
+    },
+    {
+      "id": "news-2026-12-25-15",
+      "type": "news",
+      "category": "international",
+      "headline": "US-brokered Christmas truce begins between Russia and Ukraine",
+      "body": "A two-day, US-brokered Christmas ceasefire between Russia and Ukraine took effect at 11:01 p.m. on Wednesday, December 23, 2026, and is due to expire at 11:01 p.m. on Christmas Day. Russia's missile and drone barrage hours earlier killed 17 people. Russia's Defence Ministry accused Ukraine of violating the truce, a claim that could not be independently verified.",
+      "why_it_matters": "The pause is the first of three planned 48-hour ceasefires over the holidays, offering a rare break in a nearly five-year war that has driven global food and energy price volatility.",
+      "key_fact": "First of three 48-hour holiday pauses, the first ending Christmas Day",
+      "source_url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
+      "date": "2026-12-25",
+      "quiz": {
+        "q": "Which is the first of the three planned 48-hour pauses in the Russia-Ukraine war?",
+        "options": [
+          "New Year's ceasefire",
+          "Orthodox Christmas ceasefire",
+          "Christmas ceasefire",
+          "Easter ceasefire"
+        ],
+        "answer": 2,
+        "explain": "The article states the Christmas ceasefire is the first of three 48-hour pauses, with others planned for New Year's and Orthodox Christmas."
+      },
+      "tags": [
+        "Russia-Ukraine",
+        "ceasefire",
+        "US mediation"
+      ]
+    },
+    {
+      "id": "news-2026-12-25-16",
+      "type": "news",
+      "category": "international",
+      "headline": "Modi and Nepal PM Shah discuss strengthening India-Nepal ties",
+      "body": "Prime Minister Narendra Modi held a phone conversation with Nepal's Prime Minister Balendra Shah on December 24, 2026, saying both sides are committed to strengthening their 'special bonds' and taking cooperation to new heights. They reviewed progress on a vision document and eight pacts agreed during Shah's visit to New Delhi a month earlier, after a period of strain over the border dispute.",
+      "why_it_matters": "Landlocked Nepal relies heavily on India for transport and imports, and a stable India-Nepal relationship matters for connectivity, trade and regional security.",
+      "key_fact": "India announced a ₹24,000 crore Nepalese rupee economic package for Nepal",
+      "source_url": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
+      "date": "2026-12-25",
+      "quiz": {
+        "q": "What economic package did India announce for Nepal during PM Shah's visit?",
+        "options": [
+          "₹24,000 crore Nepalese rupees",
+          "₹10,000 crore Indian rupees",
+          "₹5,000 crore Nepalese rupees",
+          "₹50,000 crore Nepalese rupees"
+        ],
+        "answer": 0,
+        "explain": "During Shah's visit, Modi announced an economic package worth 24,000 crore Nepalese rupees for Nepal."
+      },
+      "tags": [
+        "India-Nepal",
+        "diplomacy",
+        "Modi"
+      ]
+    },
+    {
+      "id": "news-2026-12-25-17",
+      "type": "news",
+      "category": "international",
+      "headline": "India and Trinidad and Tobago explore geospatial and land cooperation",
+      "body": "India and Trinidad and Tobago are exploring technical cooperation in surveying, mapping and geospatial technologies, including drones and LiDAR, the Centre said. The Department of Land Resources and Survey of India held a virtual meeting with Trinidad and Tobago's Ministry of Land and Legal Affairs on December 23. India presented initiatives such as DILRMP, SVAMITVA and NAKSHA.",
+      "why_it_matters": "India's drone-based land record programmes are being offered as a model abroad, showing how domestic schemes like SVAMITVA can become a tool of Indian technical diplomacy.",
+      "key_fact": "Drone surveys completed in 330,000 villages under SVAMITVA",
+      "source_url": "https://www.livemint.com/economy/india-trinidad-and-tobago-explore-geospatial-land-cooperation-expertise-uav-based-survey-lidar-global-geospatial-data-11798107918319.html",
+      "date": "2026-12-25",
+      "quiz": {
+        "q": "How many villages have had drone surveys completed in India as of 21 July?",
+        "options": [
+          "33,000 villages",
+          "197,000 villages",
+          "330,000 villages",
+          "3 million villages"
+        ],
+        "answer": 2,
+        "explain": "As of 21 July, drone surveys were completed in 330,000 villages, with property cards prepared for 197,000 villages."
+      },
+      "tags": [
+        "geospatial",
+        "land records",
+        "SVAMITVA",
+        "Trinidad and Tobago"
+      ]
+    },
+    {
+      "id": "news-2026-12-25-18",
+      "type": "news",
+      "category": "international",
+      "headline": "US-China truce: what it means for AI chips, rare earths and tariffs",
+      "body": "The US and China extended their trade truce by six months until July 10, maintaining low tariffs and critical mineral supplies. The deal was reached in Busan, South Korea, in October 2025. Tensions persist because a new US law restricting China's access to advanced AI chips and chipmaking equipment awaits President Donald Trump's signature, and Beijing may respond with rare earth export controls.",
+      "why_it_matters": "Rare earths and advanced chips are inputs for electric vehicles, electronics and defence equipment, so a renewed US-China clash could raise costs across global manufacturing, including in India.",
+      "key_fact": "US-China trade truce agreed in Busan, South Korea, in October 2025",
+      "source_url": "https://www.livemint.com/news/us-news/uschina-trade-truce-what-it-means-for-ai-chip-exports-rare-earth-supplies-and-tariffs-and-why-fresh-tensions-persist-11798077343543.html",
+      "date": "2026-12-25",
+      "quiz": {
+        "q": "Where was the US-China trade truce originally reached?",
+        "options": [
+          "Busan, South Korea",
+          "Beijing, China",
+          "Geneva, Switzerland",
+          "Washington, D.C."
+        ],
+        "answer": 0,
+        "explain": "The article says the deal was reached in South Korea, in October 2025, and the truce is now extended until July 10."
+      },
+      "tags": [
+        "US-China",
+        "AI chips",
+        "rare earths",
+        "trade"
+      ]
+    }
+  ]
+}
