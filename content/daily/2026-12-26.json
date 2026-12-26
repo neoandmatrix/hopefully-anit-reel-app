@@ -1,0 +1,522 @@
+{
+  "date": "2026-12-26",
+  "cards": [
+    {
+      "id": "news-2026-12-26-01",
+      "type": "news",
+      "category": "economy",
+      "headline": "Cabinet approves revamped model bilateral investment treaty",
+      "body": "The Union Cabinet has approved a revised model Bilateral Investment Treaty (BIT) to make the framework more investor-friendly and attract greater foreign capital. It replaces the 2015 version. The new framework strengthens investment protection and shortens dispute resolution. A BIT is an agreement between two countries to protect each other's investors; India has signed nearly 90 such treaties, including with Israel, Uzbekistan and the UAE.",
+      "why_it_matters": "A clearer, more investor-friendly BIT model can help India attract foreign investment and make its treaty negotiations with other countries simpler.",
+      "key_fact": "India has signed nearly 90 bilateral investment treaties",
+      "source_url": "https://www.thehindu.com/business/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment/article71857377.ece",
+      "date": "2026-12-26",
+      "quiz": {
+        "q": "Approximately how many bilateral investment treaties has India signed in total?",
+        "options": [
+          "Nearly 50",
+          "Nearly 60",
+          "Nearly 90",
+          "Nearly 120"
+        ],
+        "answer": 2,
+        "explain": "The article states that India has signed nearly 90 bilateral investment treaties in total."
+      },
+      "tags": [
+        "investment",
+        "Cabinet",
+        "trade"
+      ]
+    },
+    {
+      "id": "news-2026-12-26-02",
+      "type": "news",
+      "category": "science",
+      "headline": "DRDO tests high-endurance autonomous underwater vehicle in deep sea",
+      "body": "DRDO's Naval Science and Technological Laboratory (NSTL) successfully tested a High Endurance Autonomous Underwater Vehicle (HEAUV) during three-day trials in the Arabian Sea in December 2026. It demonstrated autonomous navigation and a indigenously developed autopilot, and used indigenously developed sonar to detect targets and map the seabed. The trials involved NSTL, NPOL, CAIR, the Indian Navy and Cochin Shipyard Limited.",
+      "why_it_matters": "Indigenous underwater vehicle and sonar capability supports India's quest for self-reliance in defence technology.",
+      "key_fact": "HEAUV deep-sea trials held in the Arabian Sea",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355222",
+      "date": "2026-12-26",
+      "quiz": {
+        "q": "In which sea were the HEAUV deep-sea trials conducted?",
+        "options": [
+          "Bay of Bengal",
+          "Arabian Sea",
+          "Andaman Sea",
+          "Indian Ocean"
+        ],
+        "answer": 1,
+        "explain": "The article says the three-day trials were conducted in the Arabian Sea in December 2026."
+      },
+      "tags": [
+        "defence",
+        "DRDO",
+        "technology"
+      ]
+    },
+    {
+      "id": "news-2026-12-26-03",
+      "type": "news",
+      "category": "polity",
+      "headline": "Lok Sabha to consider JPC extension motions on December 28",
+      "body": "The Lok Sabha is scheduled to consider motions on December 28, 2026 to extend the tenure of the Joint Parliamentary Committees examining the 'One Nation One Election' Bills and the 'Viksit Bharat Shiksha Adhishthan' Bill till the last day of the Budget Session. This makes the Bills unlikely to come up in the Budget Session. The ONOE panel has held 25 meetings since January 2025; the VBSA panel has met 24 times.",
+      "why_it_matters": "The two Bills cover simultaneous elections and a single higher-education regulator, so delays in the committees affect major electoral and education reforms.",
+      "key_fact": "ONOE Bills referred to a JPC on December 20, 2024",
+      "source_url": "https://www.thehindu.com/news/national/lok-sabha-to-take-up-jpc-extensions-motion-on-simultaneous-elections-higher-education-bills-on-december-28/article71856885.ece",
+      "date": "2026-12-26",
+      "quiz": {
+        "q": "Which Bills are being examined by the JPC whose extension motion the Lok Sabha will consider?",
+        "options": [
+          "Goods and Services Tax Bills",
+          "One Nation One Election and Viksit Bharat Shiksha Adhishthan Bills",
+          "Farm Laws Amendment Bills",
+          "Finance and Appropriation Bills"
+        ],
+        "answer": 1,
+        "explain": "The motions relate to extending the JPCs examining the ONOE Bills and the VBSA Bill, 2025."
+      },
+      "tags": [
+        "Parliament",
+        "elections",
+        "education"
+      ]
+    },
+    {
+      "id": "news-2026-12-26-04",
+      "type": "news",
+      "category": "polity",
+      "headline": "Government announces 'One Pensioner, One Portal' digital reform",
+      "body": "Union Minister Dr Jitendra Singh announced the 'One Pensioner, One Portal' initiative, an integrated digital platform for pension services across central civilian ministries and departments, including Railways and Defence. A centrally sponsored scheme of Rs 83 crore for 2026-27 to 2030-31 will give pensioners a unique user ID and single sign-on access. The platform will support all 22 scheduled Indian languages using AI and Bhashini technology.",
+      "why_it_matters": "Pensioners, including retired railway and defence staff, will be able to handle records, life certificates, banking and complaints through one portal.",
+      "key_fact": "One Pensioner, One Portal: Rs 83 crore scheme",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355347",
+      "date": "2026-12-26",
+      "quiz": {
+        "q": "How much funding is approved for the 'One Pensioner, One Portal' centrally sponsored scheme?",
+        "options": [
+          "Rs 38 crore",
+          "Rs 63 crore",
+          "Rs 83 crore",
+          "Rs 103 crore"
+        ],
+        "answer": 2,
+        "explain": "The article states that a centrally sponsored scheme of Rs 83 crore was approved for 2026-27 to 2030-31."
+      },
+      "tags": [
+        "pensions",
+        "governance",
+        "digital"
+      ]
+    },
+    {
+      "id": "news-2026-12-26-05",
+      "type": "news",
+      "category": "polity",
+      "headline": "PM Modi to chair sixth National Conference of Chief Secretaries in Delhi",
+      "body": "Prime Minister Narendra Modi will chair the sixth National Conference of Chief Secretaries in Delhi on December 26-27, 2026. The two-day meet aims to strengthen Centre-State partnership on development priorities under a cooperative federalism approach. Sessions will cover subjects including the role of States in using free trade agreements, piped natural gas, PM Setu Yojana, curbing fertiliser use in non-agriculture, deregulation, and self-reliance through identification of 100 items for indigenisation.",
+      "why_it_matters": "The conference brings Centre and State officials together to set a shared development agenda and exchange best practices on issues that directly affect citizens.",
+      "key_fact": "The conference was launched by the PM in 2022",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355221",
+      "date": "2026-12-26",
+      "quiz": {
+        "q": "When did the Prime Minister launch the National Conference of Chief Secretaries?",
+        "options": [
+          "2019",
+          "2020",
+          "2022",
+          "2024"
+        ],
+        "answer": 2,
+        "explain": "The article says the conference was started by the Prime Minister in 2022, with the first held in Dharamshala in June 2022."
+      },
+      "tags": [
+        "governance",
+        "federalism",
+        "conference"
+      ]
+    },
+    {
+      "id": "news-2026-12-26-06",
+      "type": "news",
+      "category": "international",
+      "headline": "Modi, Nepal PM Shah review progress on partnership vision document",
+      "body": "Prime Minister Narendra Modi spoke by phone with Nepal's Prime Minister Balendra Shah on December 24, 2026, reviewing decisions taken during Shah's state visit to India a month earlier. The visit had produced eight pacts and a vision document titled 'Viksit Bharat and Samunnat Nepal: Re-imagining the Partnership', covering energy, connectivity, water resources, climate resilience and health. India had also announced a 24,000 crore Nepalese rupee package for Nepal.",
+      "why_it_matters": "Nepal is landlocked and depends heavily on India for transport and imports, so the health of this relationship directly affects trade, energy supply and regional stability.",
+      "key_fact": "Vision document: 'Viksit Bharat and Samunnat Nepal'",
+      "source_url": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
+      "date": "2026-12-26",
+      "quiz": {
+        "q": "What is the title of the India-Nepal vision document for re-imagining the partnership?",
+        "options": [
+          "Viksit Bharat and Samunnat Nepal",
+          "Ek Bharat Shreshtha Bharat",
+          "Neighbourhood First Partnership",
+          "Roti Beti Vision 2030"
+        ],
+        "answer": 0,
+        "explain": "The vision document finalised during Prime Minister Shah's visit is titled 'Viksit Bharat and Samunnat Nepal: Re-imagining the Partnership'."
+      },
+      "tags": [
+        "India-Nepal",
+        "diplomacy",
+        "South Asia"
+      ]
+    },
+    {
+      "id": "news-2026-12-26-07",
+      "type": "news",
+      "category": "international",
+      "headline": "Japan Cabinet approves record $82.8 billion defence budget for 2027",
+      "body": "Japan's Cabinet approved a record defence budget of more than ¥13.4 trillion ($82.8 billion) for the fiscal year beginning April 2027, nearly 50% higher than the ¥9 trillion budget for 2026. The plan prioritises drones, hypersonic weapons and stealthy naval capability, responding to China's naval activity in the deeper Pacific, and marks the first year of a new national security strategy under Prime Minister Sanae Takaichi.",
+      "why_it_matters": "Japan's military buildup is a key indicator of how Asian powers are restructuring defence spending amid China's naval expansion, shaping the wider regional balance.",
+      "key_fact": "¥13.4 trillion ($82.8 billion) record defence budget",
+      "source_url": "https://www.thehindu.com/news/international/japan-approves-a-record-828-billion-defense-budget-ramping-up-drones-and-stealth-strike/article71855992.ece",
+      "date": "2026-12-26",
+      "quiz": {
+        "q": "Japan's approved defence budget for the coming fiscal year is worth about how much?",
+        "options": [
+          "¥13.4 trillion",
+          "¥9 trillion",
+          "¥22 trillion",
+          "¥400 billion"
+        ],
+        "answer": 0,
+        "explain": "The draft budget for the fiscal year beginning April 2027 exceeds ¥13.4 trillion, up from ¥9 trillion in 2026."
+      },
+      "tags": [
+        "Japan",
+        "defence",
+        "budget"
+      ]
+    },
+    {
+      "id": "news-2026-12-26-08",
+      "type": "news",
+      "category": "states",
+      "headline": "Tamil Nadu Cabinet clears 17 projects worth ₹97,060 crore, 40,335 jobs",
+      "body": "The Tamil Nadu Cabinet, chaired by Chief Minister C Joseph Vijay, approved 17 industrial investment proposals worth ₹97,060.13 crore expected to create 40,335 jobs. Financial incentives of ₹54,783.64 crore were sanctioned. The Cabinet also cancelled the proposed greenfield airport at Parandur, citing farmers' interests. Projects will span Coimbatore, Chennai, Krishnagiri and backward districts such as Ramanathapuram and Thoothukudi.",
+      "why_it_matters": "Large industrial investments and the airport decision show how state governments balance job creation with land and farmer concerns that shape local livelihoods.",
+      "key_fact": "17 projects worth ₹97,060.13 crore, 40,335 jobs",
+      "source_url": "https://www.livemint.com/economy/tn-cabinet-clears-17-industrial-projects-worth-rs-97-060-cr-aims-to-create-40k-jobs-parandur-airport-expansion-cancell-11798205398086.html",
+      "date": "2026-12-26",
+      "quiz": {
+        "q": "Which proposed project did the Tamil Nadu Cabinet cancel in the interest of farmers?",
+        "options": [
+          "Parandur greenfield airport",
+          "Coimbatore industrial park",
+          "Thoothukudi port expansion",
+          "Salem solar plant"
+        ],
+        "answer": 0,
+        "explain": "The Cabinet unanimously approved cancellation of the proposed greenfield airport at Parandur, fulfilling an assurance given by the Chief Minister."
+      },
+      "tags": [
+        "Tamil Nadu",
+        "investment",
+        "jobs"
+      ]
+    },
+    {
+      "id": "news-2026-12-26-09",
+      "type": "news",
+      "category": "environment",
+      "headline": "India crosses 300 GW non-fossil capacity, targets 500 GW by 2030",
+      "body": "The Ministry of New and Renewable Energy's 2026 review said India crossed 300 GW of installed non-fossil power capacity in July 2026, reaching 318.48 GW by November — 55.9% of total capacity. India met its 40% non-fossil target in 2021 and the 50% updated NDC goal in 2025, both ahead of schedule. Renewable capacity rose to 309.70 GW, with solar at 180.54 GW.",
+      "why_it_matters": "Ahead-of-schedule progress towards the 500 GW target matters for India's energy security, cheaper clean power and its international climate commitments.",
+      "key_fact": "318.48 GW non-fossil capacity in November 2026",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355239",
+      "date": "2026-12-26",
+      "quiz": {
+        "q": "By November 2026, India's installed non-fossil power capacity stood at about how much?",
+        "options": [
+          "318 GW",
+          "500 GW",
+          "180 GW",
+          "569 GW"
+        ],
+        "answer": 0,
+        "explain": "The review stated total installed non-fossil capacity was 318.48 GW in November 2026, or 55.9% of the country's total capacity."
+      },
+      "tags": [
+        "renewable energy",
+        "climate",
+        "electricity"
+      ]
+    },
+    {
+      "id": "news-2026-12-26-10",
+      "type": "news",
+      "category": "states",
+      "headline": "West Bengal launches ₹1,610 crore agriculture scheme for farmers",
+      "body": "West Bengal Chief Minister Suvendu Adhikari launched the ₹1,610 crore Atal Krishak Samman Nidhi scheme on Friday, December 25. Over 33 lakh farmers are expected to benefit. Farmers with more than 40 decimals of land will receive ₹6,000, while those with less will get ₹4,000. The State also began the Pradhan Mantri Fasal Bima Yojana for farmers.",
+      "why_it_matters": "Direct cash transfers to farmers supplement central schemes and can support agricultural incomes in a major farming state.",
+      "key_fact": "₹1,610 crore Atal Krishak Samman Nidhi for 33 lakh farmers",
+      "source_url": "https://www.thehindu.com/news/national/west-bengal/bengal-cm-launches-scheme-for-financial-aid-to-farmers-1610-cr-to-be-transferred-to-33-lakh/article71855956.ece",
+      "date": "2026-12-26",
+      "quiz": {
+        "q": "What is the name of the West Bengal agriculture scheme launched for farmers?",
+        "options": [
+          "Krishak Bondhu",
+          "Atal Krishak Samman Nidhi",
+          "PM Kisan Yojana",
+          "Pradhan Mantri Fasal Bima Yojana"
+        ],
+        "answer": 1,
+        "explain": "The new scheme is called Atal Krishak Samman Nidhi and is expected to benefit over 33 lakh farmers."
+      },
+      "tags": [
+        "agriculture",
+        "West Bengal",
+        "farmer welfare"
+      ]
+    },
+    {
+      "id": "news-2026-12-26-11",
+      "type": "news",
+      "category": "polity",
+      "headline": "Bombay High Court permits woman to end 23-week pregnancy",
+      "body": "A three-judge Bench of the Bombay High Court permitted a woman to end a 23-week pregnancy. It held that a two-judge Bench order denying relief did not state the law. The Court noted the hospital treated her request as a matter for a ruling and did not give an opinion on the facts. The woman had sought termination citing divorce proceedings and effects on her mental health.",
+      "why_it_matters": "The case shows how courts interpret the Medical Termination of Pregnancy Act and its rules regarding a woman's mental health and changed circumstances.",
+      "key_fact": "Medical Termination of Pregnancy Act and Rule 3-B(c) of MTP Rules, 2003",
+      "source_url": "https://www.thehindu.com/news/national/maharashtra/bombay-high-court-permits-woman-to-end-23-week-pregnancy/article71856943.ece",
+      "date": "2026-12-26",
+      "quiz": {
+        "q": "Which law's rules were interpreted by the Bombay High Court in this pregnancy termination case?",
+        "options": [
+          "Medical Termination of Pregnancy Rules, 2003",
+          "Protection of Women from Domestic Violence Act",
+          "Hindu Marriage Act",
+          "Right to Information Act"
+        ],
+        "answer": 0,
+        "explain": "The Court considered Rule 3-B(c) of the Medical Termination of Pregnancy (MTP) Rules, 2003."
+      },
+      "tags": [
+        "judiciary",
+        "women's rights",
+        "health law"
+      ]
+    },
+    {
+      "id": "news-2026-12-26-12",
+      "type": "news",
+      "category": "environment",
+      "headline": "El Niño 2026 causes climate disruptions worldwide, says WMO",
+      "body": "The El Niño phenomenon has been a major weather issue in 2026, affecting countries worldwide with floods in South America, wildfires in Southeast Asia and a volatile monsoon in India. The article describes it as the strongest El Niño in recorded history and says its effects will continue into 2027. The World Meteorological Organisation reports a 100% likelihood of El Niño persisting through March.",
+      "why_it_matters": "El Niño is a recurring Pacific warming phenomenon that can alter monsoon rainfall, heatwaves and food prices in India.",
+      "key_fact": "World Meteorological Organisation: 100% likelihood of El Niño through March",
+      "source_url": "https://www.thehindu.com/sci-tech/energy-and-environment/el-nino-2026-how-a-warming-pacific-triggered-climate-disruptions-across-the-world/article71841699.ece",
+      "date": "2026-12-26",
+      "quiz": {
+        "q": "According to the article, which organisation reported a 100% likelihood of El Niño persisting through March?",
+        "options": [
+          "India Meteorological Department",
+          "United Nations Environment Programme",
+          "World Meteorological Organisation",
+          "Intergovernmental Panel on Climate Change"
+        ],
+        "answer": 2,
+        "explain": "The World Meteorological Organisation (WMO) reported the likelihood of El Niño conditions persisting through March."
+      },
+      "tags": [
+        "climate",
+        "El Niño",
+        "environment"
+      ]
+    },
+    {
+      "id": "news-2026-12-26-13",
+      "type": "news",
+      "category": "culture",
+      "headline": "PM Modi pays tribute to Sahibzades and Mata Gujri on Veer Baal Diwas",
+      "body": "Prime Minister Narendra Modi paid tribute to the brave Sahibzades and Mata Gujri Ji on Veer Baal Diwas. In a message on X, he said the Sahibzades showed the world what it means to stand firm in one's beliefs. He added that no might or threat could shake their faith and resolve, and their courage and sacrifice will inspire generations to uphold truth, righteousness and human dignity.",
+      "why_it_matters": "Veer Baal Diwas honours the sacrifice of Guru Gobind Singh's sons and Mata Gujri, and is a national day of remembrance for their courage.",
+      "key_fact": "Veer Baal Diwas commemorates the Sahibzades and Mata Gujri Ji",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355434",
+      "date": "2026-12-26",
+      "quiz": {
+        "q": "On which occasion did the Prime Minister pay tribute to the Sahibzades and Mata Gujri Ji?",
+        "options": [
+          "Guru Purab",
+          "Veer Baal Diwas",
+          "Martyrs' Day",
+          "Independence Day"
+        ],
+        "answer": 1,
+        "explain": "The Prime Minister's message was issued on the occasion of Veer Baal Diwas."
+      },
+      "tags": [
+        "Veer Baal Diwas",
+        "Sikh history",
+        "national days"
+      ]
+    },
+    {
+      "id": "news-2026-12-26-14",
+      "type": "news",
+      "category": "polity",
+      "headline": "Ministry of Women and Child Development to mark Veer Baal Diwas",
+      "body": "The Ministry of Women and Child Development will mark Veer Baal Diwas nationally on 26 December 2026 and present the Pradhan Mantri Rashtriya Bal Puraskar to children for achievements in bravery, art and culture, environment, science and technology, social service and sports. Twenty-two children from 16 states and union territories have been selected. President Droupadi Murmu will present the awards at Vigyan Bhawan.",
+      "why_it_matters": "The Pradhan Mantri Rashtriya Bal Puraskar is a national honour for children and highlights their achievements across categories.",
+      "key_fact": "Pradhan Mantri Rashtriya Bal Puraskar; 22 children selected for 2026",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355238",
+      "date": "2026-12-26",
+      "quiz": {
+        "q": "Who will present the Pradhan Mantri Rashtriya Bal Puraskar on 26 December 2026?",
+        "options": [
+          "Prime Minister Narendra Modi",
+          "Defence Minister Rajnath Singh",
+          "President Droupadi Murmu",
+          "Women and Child Development Minister Annapurna Devi"
+        ],
+        "answer": 2,
+        "explain": "The awards will be presented by President Drouapdi Murmu at a ceremony in Vigyan Bhawan, New Delhi."
+      },
+      "tags": [
+        "awards",
+        "children",
+        "Veer Baal Diwas"
+      ]
+    },
+    {
+      "id": "news-2026-12-26-15",
+      "type": "news",
+      "category": "states",
+      "headline": "Karnataka orders statewide inspections of IVF and ART centres",
+      "body": "Karnataka's Health Department has directed District Health Officers to conduct surprise inspections of ART clinics, IVF centres, ART banks and surrogacy centres after reports of an illegal egg harvesting racket in Telangana, where economically weaker women were allegedly lured with money. Officials must verify donor consent forms and identity documents and act against violations of the ART (Regulation) Act, 2021 and the Surrogacy (Regulation) Act, 2021.",
+      "why_it_matters": "It shows how state regulators respond when fertility clinics are accused of exploiting poor women as egg donors, a sector now governed by dedicated central laws.",
+      "key_fact": "ART (Regulation) Act, 2021 and Surrogacy (Regulation) Act, 2021",
+      "source_url": "https://www.thehindu.com/news/national/karnataka/karnataka-orders-state-wide-inspections-of-ivf-centres-over-illegal-egg-harvesting-racket-in-telangana/article71855835.ece",
+      "date": "2026-12-26",
+      "quiz": {
+        "q": "Which laws did Karnataka direct officials to enforce against erring fertility establishments?",
+        "options": [
+          "The ART (Regulation) Act, 2021 and the Surrogacy (Regulation) Act, 2021",
+          "The Medical Termination of Pregnancy Act, 1971",
+          "The Drugs and Cosmetics Act, 1940 and the Clinical Establishments Act, 2010",
+          "The PCPNDT Act, 1994 and the Transplantation of Human Organs Act, 1994"
+        ],
+        "answer": 0,
+        "explain": "The circulars specifically cite the Assisted Reproductive Technology (Regulation) Act, 2021 and the Surrogacy (Regulation) Act, 2021."
+      },
+      "tags": [
+        "Karnataka",
+        "IVF",
+        "ART Act",
+        "health"
+      ]
+    },
+    {
+      "id": "news-2026-12-26-16",
+      "type": "news",
+      "category": "states",
+      "headline": "Karnataka drafts 'Ruthu Taare' policy on midlife women's health",
+      "body": "Karnataka has released a draft Karnataka State Policy on Mid-Life Women's Health, 2026, titled 'Ruthu Taare', covering women from age 35. It proposes annual integrated health checks, health cards linked later to ABHA, midlife clinics at district hospitals, and steps to prevent avoidable hysterectomies. The draft cites 8.9% of women aged 40–49 in the State having had hysterectomies and about 42.5% depression among peri- and postmenopausal women.",
+      "why_it_matters": "Women's health programmes usually focus on maternal care, so a policy for midlife conditions like hypertension, diabetes and menopause addresses a largely neglected stage of life.",
+      "key_fact": "8.9% of Karnataka women aged 40–49 had hysterectomies",
+      "source_url": "https://www.thehindu.com/news/national/karnataka/karnataka-drafts-ruthu-taare-policy-to-put-midlife-womens-health-on-public-radar/article71856505.ece",
+      "date": "2026-12-26",
+      "quiz": {
+        "q": "According to the draft policy, what share of women aged 40–49 in Karnataka have undergone hysterectomies?",
+        "options": [
+          "About 2.5%",
+          "About 8.9%",
+          "About 18.5%",
+          "About 27%"
+        ],
+        "answer": 1,
+        "explain": "The draft cites NFHS-5 data showing about 8.9% of women aged 40–49 in Karnataka had the procedure."
+      },
+      "tags": [
+        "Karnataka",
+        "women's health",
+        "policy",
+        "NFHS"
+      ]
+    },
+    {
+      "id": "news-2026-12-26-17",
+      "type": "news",
+      "category": "economy",
+      "headline": "Doval projects $5 trillion economy by 2027, third-largest by 2028",
+      "body": "Speaking at a special convocation at Jamia Millia Islamia in New Delhi on December 24, National Security Adviser Ajit Doval said India is growing at around 8%, the fastest among major economies. He expressed confidence that India would become a $5 trillion economy by the end of 2027 and the world's third-largest economy by 2028, while urging students to see education as a means to serve society, not only to earn a living.",
+      "why_it_matters": "India's ranking among the world's largest economies shapes job prospects, investment and the country's global influence, so such targets are widely watched.",
+      "key_fact": "India targeted as world's third-largest economy by 2028",
+      "source_url": "https://www.livemint.com/economy/india-will-become-worlds-3rd-largest-economy-by-2028-5-trillion-by-2027-nsa-ajit-doval-at-jamia-convocation-11798214237600.html",
+      "date": "2026-12-26",
+      "quiz": {
+        "q": "By which year did NSA Ajit Doval say India would become the world's third-largest economy?",
+        "options": [
+          "2026",
+          "2027",
+          "2028",
+          "2030"
+        ],
+        "answer": 2,
+        "explain": "Doval projected a $5 trillion economy by end-2027 and the third-largest economy by 2028."
+      },
+      "tags": [
+        "economy",
+        "Ajit Doval",
+        "GDP"
+      ]
+    },
+    {
+      "id": "news-2026-12-26-18",
+      "type": "news",
+      "category": "economy",
+      "headline": "OMCs may need ₹1.2-1.4 lakh crore funding in FY27: CareEdge",
+      "body": "CareEdge Ratings estimates Indian oil marketing companies will need ₹1.2-1.4 lakh crore in FY27, far above their expected annual cash profit of ₹38,000-42,000 crore, forcing more borrowing. Elevated crude prices, higher inventory costs and sustained capital expenditure are cited as drivers, with profitability likely to moderate from near-record FY26 levels due to volatile crude, LPG under-recoveries and higher logistics costs.",
+      "why_it_matters": "Oil marketing companies supply most fuel in India, so their borrowings and margins ultimately affect fuel prices, government subsidy bills and the wider economy.",
+      "key_fact": "₹1.2-1.4 lakh crore funding need in FY27",
+      "source_url": "https://www.thehindu.com/business/Industry/indian-oil-marketing-companies-funding-requirement/article71857305.ece",
+      "date": "2026-12-26",
+      "quiz": {
+        "q": "What combined funding requirement do oil marketing companies face in FY27, according to CareEdge Ratings?",
+        "options": [
+          "₹38,000-42,000 crore",
+          "₹60,000-70,000 crore",
+          "₹1.2-1.4 lakh crore",
+          "₹2.5-3 lakh crore"
+        ],
+        "answer": 2,
+        "explain": "CareEdge projects a funding need of ₹1.2-1.4 lakh crore, against expected annual cash profit of ₹38,000-42,000 crore."
+      },
+      "tags": [
+        "oil",
+        "OMCs",
+        "economy",
+        "CareEdge"
+      ]
+    },
+    {
+      "id": "news-2026-12-26-19",
+      "type": "news",
+      "category": "polity",
+      "headline": "Vaishnaw backs algorithm transparency, open to criminal punishment for platforms",
+      "body": "Union Minister Ashwini Vaishnaw said social media recommendation systems are designed to keep users hooked, and called for transparency, user opt-outs and expert audits with published results. He said the government is open to criminal punishment where a platform's violation is criminal, adding that self-regulation works only when backed by consequences. This follows a Centre consultation paper on online safety, open for public feedback until January 31, 2027.",
+      "why_it_matters": "The rules will shape how social media platforms handle harmful content, deepfakes and engagement-driven algorithms for crores of Indian users.",
+      "key_fact": "Online safety consultation paper feedback open till January 31, 2027",
+      "source_url": "https://www.livemint.com/news/india/we-are-open-ashwini-vaishnaw-on-criminal-punishment-against-online-platforms-calls-for-algorithm-transparency-11798263525845.html",
+      "date": "2026-12-26",
+      "quiz": {
+        "q": "Until when is public feedback invited on the Centre's online safety consultation paper?",
+        "options": [
+          "December 31, 2026",
+          "January 31, 2027",
+          "March 31, 2027",
+          "January 31, 2026"
+        ],
+        "answer": 1,
+        "explain": "The consultation paper invites public feedback until January 31, 2027."
+      },
+      "tags": [
+        "social media",
+        "IT rules",
+        "Ashwini Vaishnaw",
+        "online safety"
+      ]
+    }
+  ]
+}
