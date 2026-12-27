@@ -1,0 +1,560 @@
+{
+  "date": "2026-12-27",
+  "cards": [
+    {
+      "id": "news-2026-12-27-01",
+      "type": "news",
+      "category": "economy",
+      "headline": "India's goods and services exports hit record $862.8 billion in FY 2025-26",
+      "body": "India's total exports reached an all-time high of $862.8 billion in FY 2025-26, marking the fifth consecutive year of record exports. During April–November of FY 2026-27, exports rose 15.26% year-on-year to $645.07 billion. The growth was supported by new trade agreements, market expansion, and targeted policy measures that boosted MSME participation and integration into global value chains.",
+      "why_it_matters": "Strong exports support jobs in manufacturing, agriculture and services, and reflect India's growing competitiveness in global trade.",
+      "key_fact": "Record annual exports of $862.8 billion in FY 2025-26",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355605",
+      "date": "2026-12-27",
+      "quiz": {
+        "q": "What was India's total export value in FY 2025-26?",
+        "options": [
+          "$645.07 billion",
+          "$862.8 billion",
+          "$441.5 billion",
+          "$500 billion"
+        ],
+        "answer": 1,
+        "explain": "The article states that total exports in FY 2025-26 reached $862.8 billion, the highest ever."
+      },
+      "tags": [
+        "exports",
+        "trade",
+        "economy"
+      ]
+    },
+    {
+      "id": "news-2026-12-27-02",
+      "type": "news",
+      "category": "economy",
+      "headline": "Indian Railways gets record ₹2.93 lakh crore capex in Budget 2026-27",
+      "body": "Indian Railways received a record capital expenditure of ₹2,93,030 crore in the 2026-27 Union Budget, with about ₹1.20 lakh crore earmarked for safety works. It operated an average of 21,041 trains per day in 2025-26. Seven new high-speed rail corridors and a new DANKUNI-SURAT freight corridor were announced, while train accidents fell to 7 in 2026-27 (till November).",
+      "why_it_matters": "Higher railway investment improves passenger safety, speeds up travel and supports freight movement across the country.",
+      "key_fact": "₹2,93,030 crore Railway capex in Budget 2026-27",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355618",
+      "date": "2026-12-27",
+      "quiz": {
+        "q": "What is the record capital expenditure allocated to Indian Railways in the 2026-27 Budget?",
+        "options": [
+          "₹2,93,030 crore",
+          "₹1,20,389 crore",
+          "₹29,055 crore",
+          "₹2,78,030 crore"
+        ],
+        "answer": 0,
+        "explain": "The article mentions ₹2,93,030 crore as the record capex, of which about ₹1.20 lakh crore is for safety-related works."
+      },
+      "tags": [
+        "railways",
+        "budget",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "news-2026-12-27-03",
+      "type": "news",
+      "category": "polity",
+      "headline": "President assents to Delhi law extending protection for unauthorised structures till 2030",
+      "body": "President Droupadi Murmu on December 26, 2026, gave assent to the National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Act, 2026. The law extends protection from punitive action to slum dwellers, street vendors, residents of unauthorised colonies, schools, religious and cultural institutions, and agricultural godowns in Delhi till December 31, 2030.",
+      "why_it_matters": "The extension shields lakhs of Delhi residents from demolition and eviction while planned development and regulations are prepared.",
+      "key_fact": "Protection extended till December 31, 2030 in Delhi",
+      "source_url": "https://www.thehindu.com/news/national/law-extending-protection-to-unauthorised-structures-in-delhi-till-december-31-2030-gets-presidential-assent/article71860229.ece",
+      "date": "2026-12-27",
+      "quiz": {
+        "q": "Till what date does the amended Delhi law extend protection to specified unauthorised structures?",
+        "options": [
+          "December 31, 2026",
+          "December 31, 2030",
+          "December 31, 2028",
+          "December 31, 2024"
+        ],
+        "answer": 1,
+        "explain": "The Act extends protection from punitive action till December 31, 2030, as stated in the article."
+      },
+      "tags": [
+        "Delhi",
+        "law",
+        "urban"
+      ]
+    },
+    {
+      "id": "news-2026-12-27-04",
+      "type": "news",
+      "category": "polity",
+      "headline": "Parliamentary panel flags DGMS staff shortage after Chinakuri mine blast",
+      "body": "A Parliamentary Standing Committee raised concerns that vacancies at the Directorate General of Mines Safety (DGMS), especially in technical and inspection cadres, hurt safety inspections and enforcement. The report came two weeks after the Chinakuri mine blast in West Bengal killed at least 42 people. The panel urged the Labour Ministry to fill all sanctioned DGMS posts within a fixed timeframe.",
+      "why_it_matters": "Effective mine safety inspections protect workers' lives, and staff shortages at the regulator can weaken enforcement.",
+      "key_fact": "DGMS is the Mines Safety regulator under the Labour Ministry",
+      "source_url": "https://www.thehindu.com/news/national/west-bengal/parliamentary-panel-warns-about-dgms-staff-shortage-two-weeks-after-chinakuri-mine-blast/article71861388.ece",
+      "date": "2026-12-27",
+      "quiz": {
+        "q": "Which body is the regulatory agency for occupational safety and health in mines?",
+        "options": [
+          "Ministry of Coal",
+          "Directorate General of Mines Safety (DGMS)",
+          "National Disaster Management Authority",
+          "Standing Committee on Labour"
+        ],
+        "answer": 1,
+        "explain": "The article states that DGMS is the regulatory agency under the Ministry of Labour and Employment for mine safety."
+      },
+      "tags": [
+        "mine safety",
+        "DGMS",
+        "Parliament"
+      ]
+    },
+    {
+      "id": "news-2026-12-27-05",
+      "type": "news",
+      "category": "economy",
+      "headline": "Indian Pharmaceutical Alliance opposes clinical trial data exclusivity",
+      "body": "The Indian Pharmaceutical Alliance (IPA) has opposed introducing clinical trial data exclusivity in India, warning it could delay affordable generic medicines even after patents expire. IPA says existing rules already protect confidential clinical trial data under Article 39.3 of the WTO's TRIPS Agreement. The issue was discussed at a DPIIT stakeholder consultation on December 18.",
+      "why_it_matters": "Data exclusivity could keep medicine prices high for longer and affect India's role as a supplier of affordable generic drugs.",
+      "key_fact": "TRIPS Agreement Article 39.3 protects confidential clinical trial data",
+      "source_url": "https://www.thehindu.com/sci-tech/health/ipa-opposes-data-exclusivity-warns-of-delays-in-affordable-generic-medicines/article71859042.ece",
+      "date": "2026-12-27",
+      "quiz": {
+        "q": "Which WTO agreement provision does the IPA cite as already protecting clinical trial data?",
+        "options": [
+          "TRIPS Article 39.3",
+          "TRIPS Article 27",
+          "TRIPS Article 31",
+          "TRIPS Article 39.1"
+        ],
+        "answer": 0,
+        "explain": "The IPA maintains that India's framework already protects confidential data under Article 39.3 of the TRIPS Agreement."
+      },
+      "tags": [
+        "pharma",
+        "TRIPS",
+        "generics"
+      ]
+    },
+    {
+      "id": "news-2026-12-27-06",
+      "type": "news",
+      "category": "environment",
+      "headline": "PM Surya Ghar portal to reopen on January 4; second phase under review",
+      "body": "The PM Surya Ghar Muft Bijli Yojana portal is expected to reopen on January 4. The Ministry of New and Renewable Energy is assessing a follow-up phase that could bring higher targets, a larger financial outlay and battery storage. Launched in February 2024 with ₹75,021 crore, the scheme has covered over 75 lakh households against a target of one crore by March 2027.",
+      "why_it_matters": "The scheme offers central subsidies and loans for rooftop solar, helping households cut electricity bills and adding to India's renewable energy capacity.",
+      "key_fact": "PM Surya Ghar: ₹75,021 crore outlay, launched February 2024",
+      "source_url": "https://www.livemint.com/news/india/pm-surya-ghar-portal-to-reopen-on-jan-4-after-strong-response-from-targets-to-budgets-benefits-and-more-what-to-expect-11798300365324.html",
+      "date": "2026-12-27",
+      "quiz": {
+        "q": "What is the financial outlay of the PM Surya Ghar Muft Bijli Yojana?",
+        "options": [
+          "₹61,000 crore",
+          "₹39,522 crore",
+          "₹75,021 crore",
+          "₹1.1 lakh crore"
+        ],
+        "answer": 2,
+        "explain": "The scheme was launched in February 2024 with a financial outlay of ₹75,021 crore."
+      },
+      "tags": [
+        "PM Surya Ghar",
+        "solar",
+        "renewable energy",
+        "subsidy"
+      ]
+    },
+    {
+      "id": "news-2026-12-27-07",
+      "type": "news",
+      "category": "environment",
+      "headline": "Government may add energy storage to PM Surya Ghar second phase",
+      "body": "The Centre is evaluating a second phase of the PM Surya Ghar Muft Bijli Yojana, with MNRE Secretary Santosh Kumar Sarangi saying a follow-up is being assessed in parallel. A ministry official said storage could be included, and targets and outlay could be higher. Battery storage would let households use surplus daytime solar power in the evening or during outages.",
+      "why_it_matters": "Battery storage would make rooftop solar more useful, since power generated during the day could be used during evening peak hours or outages.",
+      "key_fact": "MNRE assessing battery storage for PM Surya Ghar 2.0",
+      "source_url": "https://www.livemint.com/news/india/pm-surya-ghar-muft-bijli-yojana-2-0-govt-may-include-energy-storage-in-scheme-if-rolled-out-in-second-phase-11798273031971.html",
+      "date": "2026-12-27",
+      "quiz": {
+        "q": "Which feature may be added to the proposed second phase of the PM Surya Ghar scheme?",
+        "options": [
+          "Free solar panels for all",
+          "Energy storage",
+          "Diesel generator subsidies",
+          "Wind turbines for homes"
+        ],
+        "answer": 1,
+        "explain": "A ministry official said storage could be part of the new scheme being assessed by the government."
+      },
+      "tags": [
+        "PM Surya Ghar",
+        "battery storage",
+        "MNRE",
+        "solar"
+      ]
+    },
+    {
+      "id": "news-2026-12-27-08",
+      "type": "news",
+      "category": "international",
+      "headline": "Bangladesh tribunal team to visit Benapole border ahead of Hasina's return",
+      "body": "Bangladesh has tightened security along its border with India as ousted Prime Minister Sheikh Hasina's party announced she would return on December 28 through the Benapole land port. A 12-member delegation of Bangladesh's International Crimes Tribunal, including seven prosecutors and five investigators, is scheduled to visit the Benapole crossing. The tribunal plans to instruct security forces to detain Hasina and senior Awami League leaders.",
+      "why_it_matters": "The standoff over Hasina's return affects India-Bangladesh border security and the wider political stability of a key neighbour.",
+      "key_fact": "12-member International Crimes Tribunal delegation to visit Benapole",
+      "source_url": "https://www.thehindu.com/news/international/bangladesh-tightens-border-security-amid-tensions-over-hasinas-planned-return/article71861318.ece",
+      "date": "2026-12-27",
+      "quiz": {
+        "q": "How many members are in the Bangladesh tribunal delegation scheduled to visit the Benapole border crossing?",
+        "options": [
+          "7",
+          "10",
+          "12",
+          "15"
+        ],
+        "answer": 2,
+        "explain": "The delegation comprises 12 members, including seven prosecutors and five investigators."
+      },
+      "tags": [
+        "Bangladesh",
+        "Sheikh Hasina",
+        "Benapole",
+        "India-Bangladesh border"
+      ]
+    },
+    {
+      "id": "news-2026-12-27-09",
+      "type": "news",
+      "category": "international",
+      "headline": "Fresh unrest in Bangladesh after Hasina's party announces December 28 return",
+      "body": "Bangladesh saw fresh unrest on December 26 after ousted Prime Minister Sheikh Hasina's Awami League announced she would return on December 28 through the Benapole land port. Reports cited attacks on BNP activists, arson targeting vehicles and clashes involving Awami League supporters and security personnel. Hasina fled to India after being ousted in August 2024 and has repeatedly revised her proposed return date.",
+      "why_it_matters": "Political violence and transport disruptions in Bangladesh can affect cross-border trade and regional stability, including for India.",
+      "key_fact": "Hasina ousted in August 2024; return announced for December 28",
+      "source_url": "https://www.thehindu.com/news/international/bangladesh-witnesses-fresh-unrest-after-hasinas-party-announces-december-28-return/article71858961.ece",
+      "date": "2026-12-27",
+      "quiz": {
+        "q": "When was Sheikh Hasina ousted and did she flee to India?",
+        "options": [
+          "August 2024",
+          "December 2024",
+          "February 2024",
+          "August 2026"
+        ],
+        "answer": 0,
+        "explain": "The article states Hasina was ousted in August 2024 and fled to India."
+      },
+      "tags": [
+        "Bangladesh",
+        "Sheikh Hasina",
+        "Awami League",
+        "BNP"
+      ]
+    },
+    {
+      "id": "news-2026-12-27-10",
+      "type": "news",
+      "category": "environment",
+      "headline": "Srinagar gets nearly 30 cm of snow, highest in over 10 years",
+      "body": "Srinagar received its highest single-day snowfall in over a decade, with nearly one foot accumulating in parts of the city. Road and air links stayed snapped for a second day on December 27. All flights to and from Srinagar airport were cancelled until 11 a.m., and the Srinagar-Jammu highway was suspended. Seven lives were lost on December 26.",
+      "why_it_matters": "Heavy snow in Kashmir disrupts transport, power and tourism, and raises risks from avalanches and landslides.",
+      "key_fact": "Nearly 30 cm of snow in Srinagar, highest in over 10 years",
+      "source_url": "https://www.thehindu.com/news/national/jammu-and-kashmir/srinagar-snowfall-highest-in-20-years-flight-disruptions-safety/article71861258.ece",
+      "date": "2026-12-27",
+      "quiz": {
+        "q": "Roughly how much snow accumulated in parts of Srinagar city?",
+        "options": [
+          "Nearly 10 cm",
+          "Nearly 20 cm",
+          "Nearly 30 cm",
+          "Nearly 60 cm"
+        ],
+        "answer": 2,
+        "explain": "Officials said nearly one foot of snow, about 30 cm, accumulated in parts of Srinagar city."
+      },
+      "tags": [
+        "Srinagar",
+        "snowfall",
+        "Kashmir",
+        "weather"
+      ]
+    },
+    {
+      "id": "news-2026-12-27-11",
+      "type": "news",
+      "category": "environment",
+      "headline": "Dense fog disrupts Delhi flights and trains, AQI very poor",
+      "body": "A thick layer of dense fog enveloped Delhi on Sunday, reducing visibility to 400-500 metres at IGI Airport and delaying flights and train services. The India Meteorological Department reported zero visibility at Ambala, Bareilly, Chandigarh and Hindon. Delhi's air quality remained in the 'very poor' category with an AQI of 312. The IMD has forecast rain over the next two to three days due to western disturbances.",
+      "why_it_matters": "Dense fog and poor air quality affect daily travel, health and visibility across North India, making it important for residents to plan commutes and take precautions.",
+      "key_fact": "Delhi AQI 312, 'very poor' category",
+      "source_url": "https://www.livemint.com/news/india/dense-fog-disrupts-flights-train-services-in-delhi-visibility-drops-aqi-remains-very-poor-as-imd-forecasts-rain-11798349937412.html",
+      "date": "2026-12-27",
+      "quiz": {
+        "q": "What was Delhi's Air Quality Index (AQI) on Sunday morning, according to the article?",
+        "options": [
+          "312",
+          "150",
+          "391",
+          "450"
+        ],
+        "answer": 0,
+        "explain": "The article states that Delhi's AQI was 312 at 9 am, placing it in the 'very poor' category."
+      },
+      "tags": [
+        "Delhi",
+        "fog",
+        "AQI",
+        "IMD"
+      ]
+    },
+    {
+      "id": "news-2026-12-27-12",
+      "type": "news",
+      "category": "states",
+      "headline": "Andhra Pradesh's Project Sanjeevani to cover 5.3 crore people",
+      "body": "The Andhra Pradesh government has launched Project Sanjeevani to provide comprehensive healthcare protection to 5.3 crore people. Health Minister Satya Kumar Yadav said the project will create digital health records via ABHA ID integration, enabling early detection and prevention. It includes 930 health vehicles offering 42 types of free medical tests at doorsteps, and the revival of the NTR Baby Kit scheme for around 2.45 lakh mothers annually.",
+      "why_it_matters": "This initiative aims to shift healthcare from treating advanced diseases to early detection and prevention, potentially improving health outcomes for millions in Andhra Pradesh.",
+      "key_fact": "Project Sanjeevani covers 5.3 crore people",
+      "source_url": "https://www.thehindu.com/news/national/andhra-pradesh/sanjeevani-to-provide-health-cover-to-53-crore-people-says-minister-satya-kumar-yadav/article71859231.ece",
+      "date": "2026-12-27",
+      "quiz": {
+        "q": "How many people will Project Sanjeevani aim to provide health cover to, according to the article?",
+        "options": [
+          "2.45 crore",
+          "5.3 crore",
+          "10 crore",
+          "1.5 crore"
+        ],
+        "answer": 1,
+        "explain": "The article states that Project Sanjeevani aims to provide health cover to 5.3 crore people in Andhra Pradesh."
+      },
+      "tags": [
+        "Andhra Pradesh",
+        "healthcare",
+        "Project Sanjeevani",
+        "ABHA"
+      ]
+    },
+    {
+      "id": "news-2026-12-27-13",
+      "type": "news",
+      "category": "states",
+      "headline": "Rajasthan government websites down for third day after ransomware threat",
+      "body": "Several Rajasthan government websites and portals remained inoperative for a third consecutive day after a suspected ransomware threat. The outage disrupted cooperative banking services for farmers and online property registrations, causing an estimated ₹150-crore revenue loss. Over 300 websites and applications at the Bhamashah State Data Centre were restored, including e-Mitra and Jan Aadhaar. The government said no data was stolen.",
+      "why_it_matters": "This incident highlights the vulnerability of government digital infrastructure and its impact on essential citizen services like banking and property registration.",
+      "key_fact": "Rajasthan ransomware threat; ₹150-crore revenue loss",
+      "source_url": "https://www.thehindu.com/news/national/rajasthan/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat/article71858535.ece",
+      "date": "2026-12-27",
+      "quiz": {
+        "q": "What was the estimated revenue loss to the Rajasthan government due to the disruption in online property registrations?",
+        "options": [
+          "₹50 crore",
+          "₹100 crore",
+          "₹150 crore",
+          "₹200 crore"
+        ],
+        "answer": 2,
+        "explain": "The article mentions that the interruption in online property registrations led to an estimated ₹150-crore loss of revenue."
+      },
+      "tags": [
+        "Rajasthan",
+        "ransomware",
+        "cybersecurity",
+        "government websites"
+      ]
+    },
+    {
+      "id": "news-2026-12-27-14",
+      "type": "news",
+      "category": "states",
+      "headline": "Bengal mine blast: Rescue enters 14th day, 20 feared trapped",
+      "body": "Rescue operations at the blast-hit Chinakuri coal mine in West Bengal's Paschim Bardhaman district entered their 14th day on Sunday. A second pump to drain accumulated water could not be activated due to extensive damage inside the mine. Of the 42 confirmed deaths in the December 13 explosion, 36 bodies have been recovered. Around 20 workers are still feared trapped, and families have protested delays.",
+      "why_it_matters": "The prolonged rescue operation underscores the dangers of coal mining and the challenges in disaster response, affecting workers and their families.",
+      "key_fact": "42 confirmed deaths in Chinakuri mine blast",
+      "source_url": "https://www.thehindu.com/news/national/west-bengal/asansol-bengal-mine-blast-14th-day-updates/article71861302.ece",
+      "date": "2026-12-27",
+      "quiz": {
+        "q": "How many confirmed deaths were reported in the Chinakuri coal mine explosion?",
+        "options": [
+          "36",
+          "42",
+          "20",
+          "50"
+        ],
+        "answer": 1,
+        "explain": "The article states that there were 42 confirmed deaths in the December 13 explosion at the Chinakuri coal mine."
+      },
+      "tags": [
+        "West Bengal",
+        "mine blast",
+        "rescue",
+        "Chinakuri"
+      ]
+    },
+    {
+      "id": "news-2026-12-27-15",
+      "type": "news",
+      "category": "states",
+      "headline": "Meghalaya rat-hole coal mine blast: 8 from Assam feared dead",
+      "body": "An explosion at an illegal rat-hole coal mine in Meghalaya's East Jaintia Hills district on Thursday evening reportedly killed at least eight workers from Assam, with several others feared trapped. Meghalaya Police said no bodies had been recovered and casualties were unverified, while Assam Police confirmed the deaths of some workers. Search operations by SDRF and NDRF teams are underway.",
+      "why_it_matters": "Illegal rat-hole mining remains a hazardous practice in parts of Northeast India, and this incident highlights the risks faced by migrant workers.",
+      "key_fact": "Meghalaya rat-hole coal mine blast in East Jaintia Hills",
+      "source_url": "https://www.livemint.com/news/india/meghalaya-rat-hole-coal-mine-blast-at-least-8-people-from-assam-feared-dead-several-trapped-what-we-know-so-far-11798262192807.html",
+      "date": "2026-12-27",
+      "quiz": {
+        "q": "In which district of Meghalaya did the rat-hole coal mine explosion occur?",
+        "options": [
+          "West Jaintia Hills",
+          "East Khasi Hills",
+          "East Jaintia Hills",
+          "Ri Bhoi"
+        ],
+        "answer": 2,
+        "explain": "The article states that the blast occurred in Thlangmoui, in the East Jaintia Hills district of Meghalaya."
+      },
+      "tags": [
+        "Meghalaya",
+        "coal mine",
+        "blast",
+        "rat-hole mining"
+      ]
+    },
+    {
+      "id": "news-2026-12-27-16",
+      "type": "news",
+      "category": "science",
+      "headline": "Agentic AI platform AutoDNA performs complex lab experiments independently",
+      "body": "Researchers from Shanghai Jiao Tong University have developed an agentic AI platform called AutoDNA, which can independently perform complex laboratory experiments. Unlike generative AI that only responds on screen, agentic AI can control physical tools like pipettes and thermal cyclers, observe results, and interpret data. The findings were published in the journal Nature on November 4, 2026.",
+      "why_it_matters": "This marks a significant step toward automating scientific research, which could make experiments faster and cheaper, impacting how discoveries are made.",
+      "key_fact": "AutoDNA, an agentic AI lab platform by Shanghai Jiao Tong University",
+      "source_url": "https://www.thehindu.com/education/now-agentic-ai-can-perform-complex-lab-research-and-maybe-cheaper-too/article71692756.ece",
+      "date": "2026-12-27",
+      "quiz": {
+        "q": "What is the name of the agentic AI platform developed for laboratory research?",
+        "options": [
+          "AutoDNA",
+          "LabGenie",
+          "BioAgent",
+          "SmartLab"
+        ],
+        "answer": 0,
+        "explain": "The article states that researchers from Shanghai Jiao Tong University presented their findings on an agentic laboratory platform called AutoDNA."
+      },
+      "tags": [
+        "AI",
+        "research",
+        "science",
+        "technology"
+      ]
+    },
+    {
+      "id": "news-2026-12-27-17",
+      "type": "news",
+      "category": "international",
+      "headline": "South Korea begins nuclear submarine project, seeks US fuel",
+      "body": "South Korean President Lee Jae Myung announced that the country has started preparations to build its first nuclear-powered submarine, with a budget allocated for a detailed blueprint. However, securing enriched uranium from the United States remains unresolved, and negotiations on procurement procedures are ongoing. The project aims to strengthen defence capabilities and reduce reliance on the US.",
+      "why_it_matters": "Nuclear-powered submarines can stay submerged for longer periods, enhancing a nation's naval deterrence and reducing dependence on allies for security.",
+      "key_fact": "South Korea's first nuclear-powered submarine",
+      "source_url": "https://www.thehindu.com/news/international/south-korean-begins-work-on-nuclear-submarine-seeks-fuel-from-us/article71859818.ece",
+      "date": "2026-12-27",
+      "quiz": {
+        "q": "What is South Korea's first nuclear-powered submarine expected to use for fuel?",
+        "options": [
+          "Low-enriched uranium from the US",
+          "Plutonium from Japan",
+          "Highly enriched uranium from Russia",
+          "Domestic uranium"
+        ],
+        "answer": 0,
+        "explain": "The article mentions that South Korea's Defence Ministry announced plans to build submarines fueled by low-enriched uranium from the United States."
+      },
+      "tags": [
+        "South Korea",
+        "nuclear submarine",
+        "defence",
+        "US"
+      ]
+    },
+    {
+      "id": "news-2026-12-27-18",
+      "type": "news",
+      "category": "polity",
+      "headline": "Amritsar court allows jailed MP Amritpal Singh to attend Parliament",
+      "body": "A local court in Amritsar has permitted jailed Khadoor Sahib MP Amritpal Singh to attend the remainder of Parliament's Winter Session from December 28 to 30. He will be taken from Dibrugarh jail in Assam under police escort, with expenses borne by him. He will be handed over to Parliament security during Lok Sabha hours and cannot use phones or internet or interact with media.",
+      "why_it_matters": "This ruling balances the right of an elected representative to attend parliamentary proceedings with security concerns while in custody.",
+      "key_fact": "Amritpal Singh, Khadoor Sahib MP, allowed to attend Winter Session",
+      "source_url": "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece",
+      "date": "2026-12-27",
+      "quiz": {
+        "q": "Which constituency does Amritpal Singh represent in Parliament?",
+        "options": [
+          "Khadoor Sahib",
+          "Amritsar",
+          "Dibrugarh",
+          "Ludhiana"
+        ],
+        "answer": 0,
+        "explain": "The article identifies Amritpal Singh as the Khadoor Sahib MP."
+      },
+      "tags": [
+        "Parliament",
+        "Amritpal Singh",
+        "court",
+        "Punjab"
+      ]
+    },
+    {
+      "id": "news-2026-12-27-19",
+      "type": "news",
+      "category": "sports",
+      "headline": "Shafali Verma's 61 guides India to five-wicket win over South Africa",
+      "body": "Shafali Verma's unbeaten 61 helped India beat South Africa by five wickets in the first Women's T20I in Benoni, taking a 1-0 lead in the three-match series. India restricted South Africa to 157/9 with four run-outs, then chased down the target in 17.3 overs. Richa Ghosh provided a finishing flourish with 26 off 10 balls.",
+      "why_it_matters": "This win continues India's strong performance on the South African tour, following a 3-0 ODI series sweep, and boosts confidence ahead of future tournaments.",
+      "key_fact": "Shafali Verma's unbeaten 61 in India's five-wicket win",
+      "source_url": "https://www.thehindu.com/sport/cricket/saw-vs-indw-1st-t20i-shafali-powers-india-to-five-wicket-win-in-series-opener/article71860236.ece",
+      "date": "2026-12-27",
+      "quiz": {
+        "q": "How many runs did Shafali Verma score in the first Women's T20I against South Africa?",
+        "options": [
+          "61 not out",
+          "45",
+          "34",
+          "26"
+        ],
+        "answer": 0,
+        "explain": "The article states that Shafali Verma anchored the chase with an unbeaten 61 off 45 deliveries."
+      },
+      "tags": [
+        "cricket",
+        "India women",
+        "T20I",
+        "Shafali Verma"
+      ]
+    },
+    {
+      "id": "news-2026-12-27-20",
+      "type": "news",
+      "category": "sports",
+      "headline": "Shreyanka Patil hits 31 runs in an over, sets world record",
+      "body": "Shreyanka Patil smashed 31 runs in an over, a world record in women's List A cricket, during her 124-run knock for Karnataka against Tripura in the Senior Women's One-Day Trophy. She hit five successive sixes off Annapurna Das in the 48th over. The previous record was 29 runs by Australia's Annabel Sutherland. Patil's century helped Karnataka win by 170 runs.",
+      "why_it_matters": "This record highlights the growing depth of talent in Indian women's cricket and sets a new benchmark in the domestic circuit.",
+      "key_fact": "31 runs in an over, a world record in women's List A cricket",
+      "source_url": "https://www.thehindu.com/sport/cricket/shreyanka-patil-hits-31-runs-in-an-over-sets-world-record-in-womens-list-a-cricket/article71858475.ece",
+      "date": "2026-12-27",
+      "quiz": {
+        "q": "How many runs did Shreyanka Patil score in a single over to set the world record?",
+        "options": [
+          "31",
+          "29",
+          "36",
+          "30"
+        ],
+        "answer": 0,
+        "explain": "The article reports that Patil hit 31 runs in an over, surpassing the previous record of 29."
+      },
+      "tags": [
+        "cricket",
+        "Shreyanka Patil",
+        "world record",
+        "women's cricket"
+      ]
+    }
+  ]
+}
