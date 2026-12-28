@@ -1,0 +1,560 @@
+{
+  "date": "2026-12-28",
+  "cards": [
+    {
+      "id": "news-2026-12-28-01",
+      "type": "news",
+      "category": "international",
+      "headline": "Sheikh Hasina reaches Petrapole border to return to Bangladesh",
+      "body": "Former Bangladeshi Prime Minister Sheikh Hasina arrived at the Petrapole land port on December 28, 2026, seeking to cross into Benapole, Bangladesh, more than two years after resigning and fleeing amid violent protests. She said she would face any punishment, alleged the interim government led by Muhammad Yunus had destroyed democracy, and demanded the ban on her Awami League be lifted.",
+      "why_it_matters": "Her return could affect India-Bangladesh relations, as Dhaka has repeatedly sought her extradition and political tensions have risen ahead of her expected arrival.",
+      "key_fact": "Sheikh Hasina plans to return to Bangladesh via Petrapole-Benapole border",
+      "source_url": "https://www.thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece",
+      "date": "2026-12-28",
+      "quiz": {
+        "q": "At which land port did Sheikh Hasina arrive while attempting to cross into Bangladesh?",
+        "options": [
+          "Petrapole",
+          "Benapole",
+          "Attari",
+          "Wagah"
+        ],
+        "answer": 0,
+        "explain": "The article says Hasina entered the Petrapole land terminal in West Bengal, waiting to cross into Benapole."
+      },
+      "tags": [
+        "India-Bangladesh",
+        "Sheikh Hasina",
+        "Politics"
+      ]
+    },
+    {
+      "id": "news-2026-12-28-02",
+      "type": "news",
+      "category": "states",
+      "headline": "Kashmir snowfall disrupts travel; Railways runs special trains for 25,000",
+      "body": "Heavy snowfall in the Kashmir Valley disrupted road and air connectivity, affecting the Jammu-Srinagar National Highway and cancelling Srinagar flights. Indian Railways helped over 25,000 passengers travel between Jammu and Srinagar and announced additional special trains. On December 26 and 27, special trains ran between Srinagar and Katra, with Vande Bharat services also operating.",
+      "why_it_matters": "Reliable rail services provide a critical alternative for ordinary travellers when roads and flights are hit by winter weather in Kashmir.",
+      "key_fact": "Indian Railways helped over 25,000 passengers between Jammu and Srinagar",
+      "source_url": "https://indianexpress.com/article/india/kashmir-snowfall-railways-special-trains-11000-passengers-11022760/",
+      "date": "2026-12-28",
+      "quiz": {
+        "q": "How many passengers did Indian Railways help travel between Jammu and Srinagar amid the snowfall?",
+        "options": [
+          "More than 5,000",
+          "More than 11,000",
+          "More than 25,000",
+          "More than 50,000"
+        ],
+        "answer": 2,
+        "explain": "The article states that Indian Railways helped more than 25,000 passengers travel between Jammu and Srinagar."
+      },
+      "tags": [
+        "Kashmir",
+        "Snowfall",
+        "Indian Railways"
+      ]
+    },
+    {
+      "id": "news-2026-12-28-03",
+      "type": "news",
+      "category": "polity",
+      "headline": "Parliament Winter Session: Lok Sabha discusses tribal rights amid protests",
+      "body": "On December 28, 2026, the Lok Sabha took up a discussion on ensuring dignity, opportunities and inclusive development of tribals, the only business listed. The government agreed after Opposition members disrupted proceedings demanding a debate on tribal rights. Opposition benches protested during Question Hour, while Union Minister Nitin Gadkari introduced the National Highways (Amendment) Bill, 2026.",
+      "why_it_matters": "Parliament's discussion on tribal welfare shapes policies on reservation, land rights and development that directly affect Adivasi communities.",
+      "key_fact": "Lok Sabha discussed dignity, opportunities and inclusive development of tribals",
+      "source_url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
+      "date": "2026-12-28",
+      "quiz": {
+        "q": "What was the only business listed on the Lok Sabha agenda on December 28, 2026?",
+        "options": [
+          "National Highways (Amendment) Bill",
+          "Tribal dignity and inclusive development",
+          "Impeachment motion against a judge",
+          "Viksit Bharat Shiksha Adhishthan Bill"
+        ],
+        "answer": 1,
+        "explain": "The article says the discussion on ensuring dignity, opportunities and inclusive development of tribals was the only business listed on the House's agenda."
+      },
+      "tags": [
+        "Parliament",
+        "Tribal rights",
+        "Winter Session"
+      ]
+    },
+    {
+      "id": "news-2026-12-28-04",
+      "type": "news",
+      "category": "polity",
+      "headline": "SC plea challenges Madras HC order quashing Christian community entries",
+      "body": "An appeal has been filed in the Supreme Court against a Madras High Court judgment of December 22 quashing 10 entries covering Christian communities in Schedule-I to the Tamil Nadu Government Servants (Conditions of Service) Act, 2016. A Division Bench headed by Justice G. Swaminathan held the entries were made without quantifiable data and failed the tests under Article 16(4).",
+      "why_it_matters": "The case concerns reservation and backward class classification for government jobs in Tamil Nadu, affecting how Christian communities are treated under Article 16.",
+      "key_fact": "Madras HC quashed 10 Christian community entries in Schedule-I",
+      "source_url": "https://www.thehindu.com/news/national/plea-filed-in-sc-against-madras-hc-judgment-quashing-entries-covering-christian-communities-in-schedule-i/article71863934.ece",
+      "date": "2026-12-28",
+      "quiz": {
+        "q": "How many entries covering Christian communities did the Madras High Court quash?",
+        "options": [
+          "5",
+          "10",
+          "15",
+          "20"
+        ],
+        "answer": 1,
+        "explain": "The article says the High Court quashed 10 entries covering Christian communities in Schedule-I to the Tamil Nadu Government Servants Act, 2016."
+      },
+      "tags": [
+        "Supreme Court",
+        "Tamil Nadu",
+        "Reservation"
+      ]
+    },
+    {
+      "id": "news-2026-12-28-05",
+      "type": "news",
+      "category": "polity",
+      "headline": "Opposition MPs walk out over BJP leader's remarks on reservation",
+      "body": "DMK and Samajwadi Party MPs walked out of the Lok Sabha on December 28, 2026, protesting a BJP leader's remarks on reservation, while Congress MPs protested outside Parliament. DMK MPs met Speaker Om Birla on an impeachment motion against Justice G.R. Swaminathan. The Lok Sabha was scheduled to discuss tribal development under Rule 193; the Rajya Sabha was to take up the Railways (Amendment) Bill, 2026.",
+      "why_it_matters": "Reservation is a sensitive constitutional issue, and the protests show how remarks on it can stall parliamentary business.",
+      "key_fact": "DMK and SP MPs walked out over reservation remarks",
+      "source_url": "https://indianexpress.com/article/india/india-news-live-updates-28-december-2026-delhi-rain-aqi-mumbai-lucknow-weather-parliament-winter-session-breaking-news-11023568/",
+      "date": "2026-12-28",
+      "quiz": {
+        "q": "Which parties staged a walkout in the Lok Sabha over a BJP leader's remarks on reservation?",
+        "options": [
+          "Congress and BSP",
+          "DMK and Samajwadi Party",
+          "BJP and NDA allies",
+          "TMC and AAP"
+        ],
+        "answer": 1,
+        "explain": "The article states that DMK MPs, along with Samajwadi Party members, staged a walkout to protest the remarks."
+      },
+      "tags": [
+        "Parliament",
+        "Reservation",
+        "Opposition"
+      ]
+    },
+    {
+      "id": "news-2026-12-28-06",
+      "type": "news",
+      "category": "polity",
+      "headline": "Punjab and Haryana HC quashes parole for jailed MP Amritpal Singh",
+      "body": "The Punjab and Haryana High Court set aside an Amritsar court order granting custodial parole to Khadoor Sahib MP Amritpal Singh to attend Parliament's Winter Session from December 28 to 30. The Punjab government had challenged the order. Justice Anoop Chitkara noted the same judge had earlier rejected a similar plea in August, without giving reasons for the change.",
+      "why_it_matters": "It clarifies that being an elected MP does not automatically entitle a jailed legislator to attend Parliament, and courts must give reasoned orders when reversing earlier decisions.",
+      "key_fact": "Amritpal Singh is jailed in Assam's Dibrugarh jail under the NSA since April 2023.",
+      "source_url": "https://www.thehindu.com/news/national/punjab-and-haryana-hc-sets-aside-amritsar-court-order-allowing-amritpal-to-attend-winter-session-of-parliament/article71862989.ece",
+      "date": "2026-12-28",
+      "quiz": {
+        "q": "Where is MP Amritpal Singh currently held in custody?",
+        "options": [
+          "Amritsar jail, Punjab",
+          "Dibrugarh jail, Assam",
+          "Tihar jail, Delhi",
+          "Patiala jail, Punjab"
+        ],
+        "answer": 1,
+        "explain": "The article states he has been held in Assam's Dibrugarh jail since his arrest in April 2023."
+      },
+      "tags": [
+        "parole",
+        "Parliament",
+        "courts",
+        "Punjab"
+      ]
+    },
+    {
+      "id": "news-2026-12-28-07",
+      "type": "news",
+      "category": "international",
+      "headline": "Parliamentary panel seeks shorter sentences for Tamil Nadu fishermen in Sri Lanka",
+      "body": "The Parliamentary Standing Committee on External Affairs asked the Ministry of External Affairs to negotiate with Sri Lanka for shorter sentences for Tamil Nadu fishermen who cross the International Maritime Boundary Line. It noted sentences of six to 18 months do not fit the humanitarian and livelihood nature of the issue, and urged avoiding confiscation of fishing vessels.",
+      "why_it_matters": "Hundreds of Indian fishermen face detention in Sri Lanka, affecting families and livelihoods in coastal Tamil Nadu.",
+      "key_fact": "34 Tamil Nadu fishermen and 256 fishing boats were in Sri Lankan custody as of December 18, 2026.",
+      "source_url": "https://www.thehindu.com/news/national/tamil-nadu/parliamentary-panel-calls-for-shorter-sentences-for-tamil-nadu-fishermen-in-sri-lankan-courts/article71863795.ece",
+      "date": "2026-12-28",
+      "quiz": {
+        "q": "How many Tamil Nadu fishermen were in Sri Lankan custody as of December 18, 2026?",
+        "options": [
+          "24",
+          "34",
+          "54",
+          "64"
+        ],
+        "answer": 1,
+        "explain": "Union Minister Kirti Vardhan Singh told the Rajya Sabha on December 24, 2026, that 34 fishermen and 256 boats were in Sri Lankan custody."
+      },
+      "tags": [
+        "fishermen",
+        "Sri Lanka",
+        "External Affairs",
+        "Tamil Nadu"
+      ]
+    },
+    {
+      "id": "news-2026-12-28-08",
+      "type": "news",
+      "category": "economy",
+      "headline": "PM Modi asks states to turn FTAs into export growth",
+      "body": "Chairing the sixth national conference of chief secretaries, Prime Minister Narendra Modi asked states to build strategies to use India's free trade agreements for export gains, describing the goal of $1 trillion in exports this financial year. He called for diversifying export products and destinations and setting up facilitation desks for exporters.",
+      "why_it_matters": "Trade agreements signed by the Centre only help if state governments and local businesses actually use them to boost exports and jobs.",
+      "key_fact": "India aims for $1 trillion in exports in the current financial year.",
+      "source_url": "https://www.livemint.com/news/india/prime-minister-narendra-modi-calls-states-turn-ftas-to-export-gains-11798391044898.html",
+      "date": "2026-12-28",
+      "quiz": {
+        "q": "What export milestone did PM Modi highlight for the current financial year?",
+        "options": [
+          "$500 billion",
+          "$750 billion",
+          "$1 trillion",
+          "$2 trillion"
+        ],
+        "answer": 2,
+        "explain": "The article says the prime minister highlighted the opportunity to achieve the milestone of $1 trillion in exports in the current financial year."
+      },
+      "tags": [
+        "FTA",
+        "exports",
+        "economy",
+        "PM Modi"
+      ]
+    },
+    {
+      "id": "news-2026-12-28-09",
+      "type": "news",
+      "category": "economy",
+      "headline": "Government to launch FTA outreach for exporters from January 5",
+      "body": "The Commerce Department will run a month-long outreach programme from January 5 to February 5, 2027, with workshops in export centres such as Tirupur, Bhadohi and Ludhiana. About 1,000 trained personnel may guide exporters, especially MSMEs, on claiming preferential tariffs under India's trade agreements and meeting eligibility and origin requirements.",
+      "why_it_matters": "Many small exporters do not know how to claim lower duties under FTAs, so this outreach can help them compete with suppliers in Vietnam and Bangladesh.",
+      "key_fact": "Commerce Department FTA outreach runs January 5 to February 5, 2027.",
+      "source_url": "https://www.livemint.com/economy/indias-fta-outreach-begins-january-5-how-exporters-in-tamil-nadu-up-and-punjab-can-benefit-11798387078052.html",
+      "date": "2026-12-28",
+      "quiz": {
+        "q": "When does the Commerce Department's FTA outreach programme begin?",
+        "options": [
+          "December 30",
+          "January 5",
+          "January 15",
+          "February 5"
+        ],
+        "answer": 1,
+        "explain": "The article states the month-long outreach programme will run from January 5 to February 5, 2027."
+      },
+      "tags": [
+        "FTA",
+        "exports",
+        "MSME",
+        "Commerce Department"
+      ]
+    },
+    {
+      "id": "news-2026-12-28-10",
+      "type": "news",
+      "category": "economy",
+      "headline": "Centre may assume 11% nominal growth for FY28 budget",
+      "body": "The government is considering assuming about 11% nominal economic growth for fiscal planning in the FY28 budget, lower than the 12% or more expected this fiscal year, according to two officials. The FY27 budget had pencilled in 10% nominal growth, but strong activity and rising inflation mean actual growth is expected to exceed that estimate.",
+      "why_it_matters": "Nominal growth assumptions decide how much tax revenue the budget can reasonably expect, which shapes spending on schemes and infrastructure.",
+      "key_fact": "Government may assume about 11% nominal growth for FY28 budget.",
+      "source_url": "https://www.livemint.com/news/centre-weighs-11-nominal-growth-assumption-for-fy28-budget-11798366747682.html",
+      "date": "2026-12-28",
+      "quiz": {
+        "q": "What nominal growth rate is the government considering assuming for the FY28 budget?",
+        "options": [
+          "10%",
+          "11%",
+          "12%",
+          "13%"
+        ],
+        "answer": 1,
+        "explain": "The article says officials indicated the government may assume a nominal growth rate of about 11% for FY28, against 10% assumed for FY27."
+      },
+      "tags": [
+        "budget",
+        "GDP",
+        "economy",
+        "FY28"
+      ]
+    },
+    {
+      "id": "news-2026-12-28-11",
+      "type": "news",
+      "category": "economy",
+      "headline": "India's GDP growth holds near 8% despite global shocks in 2026",
+      "body": "India's economy showed a cyclical recovery in 2026, with GDP growth hovering around 8% in the first two quarters of the financial year. Support came from personal income tax cuts in the 2025-26 Union Budget, GST cuts in September, and a 125-basis-point repo rate reduction during 2025. Yet private investment remains weak, with the private sector's savings-investment surplus over 5% of GDP.",
+      "why_it_matters": "Strong headline growth with weak private investment affects jobs and incomes, so ordinary Indians may not feel the recovery equally.",
+      "key_fact": "Repo rate cut 125 basis points over 2025",
+      "source_url": "https://indianexpress.com/article/explained/explained-economics/india-economy-outlook-growth-prospects-and-key-challenges-11023280/",
+      "date": "2026-12-28",
+      "quiz": {
+        "q": "By how much was the repo rate reduced over the course of 2025, according to the article?",
+        "options": [
+          "25 basis points",
+          "50 basis points",
+          "125 basis points",
+          "200 basis points"
+        ],
+        "answer": 2,
+        "explain": "The article states there was a 125-basis-point reduction in the repo rate over the course of 2025."
+      },
+      "tags": [
+        "economy",
+        "GDP",
+        "repo rate",
+        "investment"
+      ]
+    },
+    {
+      "id": "news-2026-12-28-12",
+      "type": "news",
+      "category": "states",
+      "headline": "Chinakuri mine blast rescue enters 15th day; 20 feared trapped",
+      "body": "Rescue operations at Eastern Coalfields Limited's blast-hit Chinakuri No. 3 Colliery in West Bengal's Paschim Bardhaman district entered their 15th day on December 28, 2026. Teams from ECL, Coal India, the Army and NDRF are draining water and installing a third pump. Of 42 confirmed fatalities, 36 bodies have been recovered; around 20 workers remain feared trapped.",
+      "why_it_matters": "The prolonged operation highlights the risks coal miners face and the difficulty of underground rescue in India's mines.",
+      "key_fact": "Chinakuri No. 3 Colliery blast on December 13, 2026",
+      "source_url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-coal-mine-blast-15th-day-on-december-28-2026-rescue-operations/article71863860.ece",
+      "date": "2026-12-28",
+      "quiz": {
+        "q": "In which state is the blast-hit Chinakuri No. 3 Colliery located?",
+        "options": [
+          "Jharkhand",
+          "Odisha",
+          "West Bengal",
+          "Chhattisgarh"
+        ],
+        "answer": 2,
+        "explain": "The colliery is in Kulti, Paschim Bardhaman district, West Bengal."
+      },
+      "tags": [
+        "mining",
+        "rescue",
+        "West Bengal",
+        "Coal India"
+      ]
+    },
+    {
+      "id": "news-2026-12-28-13",
+      "type": "news",
+      "category": "states",
+      "headline": "Chhattisgarh government assures action on 15 tribal demands after Assembly storming",
+      "body": "Eleven days after thousands of tribals stormed the Chhattisgarh Legislative Assembly on December 15, a committee led by Tribal Welfare Minister Ram Vichar Netam met five Sarva Adivasi Samaj representatives and assured action on all 15 demands. These include restoration of 32% reservation for Scheduled Tribes, tribal land rights, and implementation of PESA and the Forest Rights Act.",
+      "why_it_matters": "PESA and the Forest Rights Act shape self-governance and land rights for tribal communities in Fifth Schedule areas.",
+      "key_fact": "PESA, 1996 extends Panchayati Raj to Fifth Schedule areas",
+      "source_url": "https://indianexpress.com/article/india/chhattisgarh-government-assembly-storming-tribal-discontent-11022624/",
+      "date": "2026-12-28",
+      "quiz": {
+        "q": "What does the PESA Act, 1996 primarily extend to Fifth Schedule areas?",
+        "options": [
+          "Urban local bodies",
+          "The Panchayati Raj system",
+          "Forest conservation laws",
+          "Reservation in government jobs"
+        ],
+        "answer": 1,
+        "explain": "PESA extends the Panchayati Raj system to Fifth Schedule areas, recognising the Gram Sabha as the foundation of self-governance."
+      },
+      "tags": [
+        "tribal rights",
+        "Chhattisgarh",
+        "PESA",
+        "reservation"
+      ]
+    },
+    {
+      "id": "news-2026-12-28-14",
+      "type": "news",
+      "category": "states",
+      "headline": "Tamil Nadu all-party meeting on Mekedatu dam held in Chennai",
+      "body": "An all-party meeting convened by the Tamil Nadu government on Karnataka's proposed Mekedatu dam got under way at Kalaivanar Arangam in Chennai on December 28, 2026, chaired by Chief Minister C. Joseph Vijay. Representatives of the DMK, AIADMK, Left parties, Congress, VCK, IUML and BJP participated. A resolution opposing the dam's construction is expected to be adopted.",
+      "why_it_matters": "The Mekedatu dispute is a long-running inter-state river water issue that directly affects farmers in both Tamil Nadu and Karnataka.",
+      "key_fact": "Mekedatu dam proposed by Karnataka on the Cauvery",
+      "source_url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-all-party-meeting-mekedatu-dam-cm-vijay-chennai/article71864177.ece",
+      "date": "2026-12-28",
+      "quiz": {
+        "q": "Who chaired the all-party meeting on the Mekedatu issue in Chennai?",
+        "options": [
+          "Udhayanidhi Stalin",
+          "Chief Minister C. Joseph Vijay",
+          "Thol. Thirumavalavan",
+          "P. Shanmugam"
+        ],
+        "answer": 1,
+        "explain": "The article states that Chief Minister C. Joseph Vijay chaired the meeting."
+      },
+      "tags": [
+        "Mekedatu",
+        "Tamil Nadu",
+        "Karnataka",
+        "river water"
+      ]
+    },
+    {
+      "id": "news-2026-12-28-15",
+      "type": "news",
+      "category": "states",
+      "headline": "Vizianagaram to spend ₹200 crore on irrigation under Jala Dhara-Jala Harathi",
+      "body": "Vizianagaram Collector S. Ramsundar Reddy said ₹200 crore would be spent on irrigation works in the district under the Jala Dhara-Jala Harathi programme, with work prioritised for the next three months till March 31, 2027. Works include tank improvement, silt removal, check dams and groundwater recharge, using the VB-G RAM G rural jobs scheme.",
+      "why_it_matters": "Tank-based irrigation supports many farmers, and desilting and clearing encroachments can restore water storage for villages.",
+      "key_fact": "₹200 crore for irrigation under Jala Dhara-Jala Harathi",
+      "source_url": "https://www.thehindu.com/news/national/andhra-pradesh/vizianagaram-to-spend-200-crore-on-irrigation-works-under-jala-dhara-jala-harathi/article71863803.ece",
+      "date": "2026-12-28",
+      "quiz": {
+        "q": "How much is being spent on irrigation works in Vizianagaram under the Jala Dhara-Jala Harathi programme?",
+        "options": [
+          "₹100 crore",
+          "₹150 crore",
+          "₹200 crore",
+          "₹250 crore"
+        ],
+        "answer": 2,
+        "explain": "The Collector said ₹200 crore would be spent on the scheme."
+      },
+      "tags": [
+        "irrigation",
+        "Andhra Pradesh",
+        "Jala Dhara-Jala Harathi",
+        "MGNREGA"
+      ]
+    },
+    {
+      "id": "news-2026-12-28-16",
+      "type": "news",
+      "category": "states",
+      "headline": "AAP wins Chandigarh Ward 19 repoll, tally rises to three",
+      "body": "The Aam Aadmi Party won Ward 19 of the Chandigarh Municipal Corporation polls after a repoll at one booth, taking its tally to three wards. Candidate Lalit Mohan defeated Congress's Sonia Chanderwal by 277 votes. The repoll was ordered after a technical snag in an EVM halted counting. The BJP emerged the single-largest party with 17 wards; Congress won 12.",
+      "why_it_matters": "Chandigarh's 35-ward municipal body decides civic services for the Union Territory, and the results came weeks before Punjab assembly elections.",
+      "key_fact": "Chandigarh Municipal Corporation has 35 wards",
+      "source_url": "https://www.thehindu.com/news/national/chandigarh-mc-poll-aap-wins-another-ward-after-repolling-at-booth-tally-rises-to-3/article71862926.ece",
+      "date": "2026-12-28",
+      "quiz": {
+        "q": "How many wards does the Chandigarh Municipal Corporation have?",
+        "options": [
+          "25",
+          "30",
+          "35",
+          "40"
+        ],
+        "answer": 2,
+        "explain": "The article states the Chandigarh Municipal Corporation has 35 wards, with a majority mark of 19."
+      },
+      "tags": [
+        "Chandigarh",
+        "Municipal polls",
+        "AAP",
+        "BJP"
+      ]
+    },
+    {
+      "id": "news-2026-12-28-17",
+      "type": "news",
+      "category": "international",
+      "headline": "PM Modi highlights revival of border villages in Mann Ki Baat",
+      "body": "In his final Mann Ki Baat address of the year, PM Modi said villages along the China border deserted after the 1962 war are coming alive again under the Vibrant Villages programme. He cited Milam in Pithoragarh, Jadung in Uttarkashi and Mana, where homestays are generating income. He also said the economy grew nearly 8 per cent and that Naxalism has ended.",
+      "why_it_matters": "The Vibrant Villages programme aims to repopulate and develop border areas, which matters for both livelihoods and national security.",
+      "key_fact": "Vibrant Villages programme for border villages",
+      "source_url": "https://indianexpress.com/article/india/mann-ki-baat-narendra-modi-border-villages-naxalism-trade-agreements-diaspora-11022774/",
+      "date": "2026-12-28",
+      "quiz": {
+        "q": "Which programme did PM Modi highlight for reviving villages along the China border?",
+        "options": [
+          "Smart Cities Mission",
+          "Vibrant Villages programme",
+          "PM Gram Sadak Yojana",
+          "Border Area Development Programme"
+        ],
+        "answer": 1,
+        "explain": "PM Modi cited the Vibrant Villages programme while speaking about new homes and homestays in border villages."
+      },
+      "tags": [
+        "Mann Ki Baat",
+        "Vibrant Villages",
+        "Border areas",
+        "Economy"
+      ]
+    },
+    {
+      "id": "news-2026-12-28-18",
+      "type": "news",
+      "category": "science",
+      "headline": "DRDO completes deep-dive trials of six-tonne underwater drone in Arabian Sea",
+      "body": "DRDO completed the first deep-dive sea trials of its six-tonne High Endurance Autonomous Underwater Vehicle in the Arabian Sea in December 2026. The three-day trials tested autonomous navigation, an indigenous autopilot and sonar systems for target detection and seabed mapping. The vehicle, about 10 metres long, is planned for anti-submarine warfare and surveillance roles.",
+      "why_it_matters": "Indigenous underwater drones could reduce India's dependence on imported naval technology and strengthen maritime surveillance.",
+      "key_fact": "HEAUV: six-tonne autonomous underwater vehicle",
+      "source_url": "https://www.livemint.com/news/india/india-completes-deep-dive-trials-of-six-tonne-indigenous-underwater-drone-in-arabian-sea-what-are-its-capabilities-11798376383762.html",
+      "date": "2026-12-28",
+      "quiz": {
+        "q": "What does HEAUV stand for in the DRDO trials?",
+        "options": [
+          "High Endurance Autonomous Underwater Vehicle",
+          "Heavy Exploration Armed Underwater Vessel",
+          "High Efficiency Anti-submarine Unmanned Vehicle",
+          "Hydro-Acoustic Experimental Underwater Vehicle"
+        ],
+        "answer": 0,
+        "explain": "The article identifies the platform as the High Endurance Autonomous Underwater Vehicle, or HEAUV."
+      },
+      "tags": [
+        "DRDO",
+        "Indian Navy",
+        "Underwater drone",
+        "Defence"
+      ]
+    },
+    {
+      "id": "news-2026-12-28-19",
+      "type": "news",
+      "category": "international",
+      "headline": "Israel kills Hezbollah military chief as Middle East tensions flare",
+      "body": "Israel killed Hezbollah's military chief in an airstrike on Saturday, the most significant escalation since a June truce. Hezbollah confirmed the killing. Separately, a Houthi attack on Riyadh killed two women and injured 24, and Kata'ib Hezbollah in Iraq threatened the US embassy in Baghdad. The hostilities come as the US-Iran war enters its eleventh month at a stalemate.",
+      "why_it_matters": "Escalation in West Asia can affect global oil prices, shipping through the Strait of Hormuz and the security of Indians working in the Gulf.",
+      "key_fact": "Hezbollah military chief killed in Israeli airstrike",
+      "source_url": "https://www.livemint.com/news/world/israel-kills-hezbollah-military-chief-as-mideast-tensions-flare-11798413328465.html",
+      "date": "2026-12-28",
+      "quiz": {
+        "q": "Which group's military chief did Israel say it killed in an airstrike?",
+        "options": [
+          "Hamas",
+          "Hezbollah",
+          "Kata'ib Hezbollah",
+          "Houthis"
+        ],
+        "answer": 1,
+        "explain": "The Israel Defense Forces said it killed Hezbollah's military chief in a strike on Saturday."
+      },
+      "tags": [
+        "Israel",
+        "Hezbollah",
+        "West Asia",
+        "Conflict"
+      ]
+    },
+    {
+      "id": "news-2026-12-28-20",
+      "type": "news",
+      "category": "international",
+      "headline": "Russian strikes kill 12 in Ukraine; drones crash in Moldova",
+      "body": "Russian attacks across Ukraine killed 12 people on Sunday, officials said, including strikes on Donetsk, Kharkiv, Zaporizhzhia, Kyiv and Mykolaiv. President Zelenskyy said Russia launched more than 1,750 attack drones and nearly 1,000 guided bombs in the past week. Moldova reported drone airspace violations and a crash resembling a Geran-type drone.",
+      "why_it_matters": "The war shows how long-range drones are reshaping modern conflict and how spillover can affect countries beyond the immediate front line.",
+      "key_fact": "Russia launched over 1,750 attack drones in a week",
+      "source_url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article71861804.ece",
+      "date": "2026-12-28",
+      "quiz": {
+        "q": "According to President Zelenskyy, how many attack drones did Russia launch over the past week?",
+        "options": [
+          "More than 750",
+          "More than 1,000",
+          "More than 1,750",
+          "More than 2,500"
+        ],
+        "answer": 2,
+        "explain": "Zelenskyy said Russia had launched more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week."
+      },
+      "tags": [
+        "Ukraine",
+        "Russia",
+        "Drones",
+        "Conflict"
+      ]
+    }
+  ]
+}
