@@ -1,0 +1,508 @@
+{
+  "date": "2026-12-30",
+  "cards": [
+    {
+      "id": "news-2026-12-30-01",
+      "type": "news",
+      "category": "science",
+      "headline": "DRDO successfully flight-tests advanced Pinaka long-range guided rocket",
+      "body": "DRDO conducted a successful flight test of an advanced version of the Pinaka Long Range Guided Rocket (LRGR) from the Integrated Test Range at Chandipur, Odisha, on 29 December 2026. The rocket met the Army's Provisional Staff Qualitative Requirements and was fired from existing launchers, proving that one launcher can fire Pinaka variants with different ranges. It features indigenous guidance and control technologies.",
+      "why_it_matters": "This strengthens India's indigenous defence capability and shows that existing Army launchers can fire longer-range guided rockets without replacement.",
+      "key_fact": "Pinaka Long Range Guided Rocket tested at maximum range",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356860",
+      "date": "2026-12-30",
+      "quiz": {
+        "q": "What was the key demonstration during the Pinaka LRGR flight test?",
+        "options": [
+          "The rocket was fired from a new launcher",
+          "The rocket was fired from an existing Army launcher",
+          "The rocket was tested from a naval ship",
+          "The rocket was tested without guidance systems"
+        ],
+        "answer": 1,
+        "explain": "The article states the LRGR was fired from a launcher already in use by the Army, demonstrating multi-purpose utility."
+      },
+      "tags": [
+        "DRDO",
+        "Pinaka",
+        "defence",
+        "rocket"
+      ]
+    },
+    {
+      "id": "news-2026-12-30-02",
+      "type": "news",
+      "category": "polity",
+      "headline": "Atal Pension Yojana crosses 10 crore enrolments",
+      "body": "The Atal Pension Yojana (APY), run by the Pension Fund Regulatory and Development Authority (PFRDA), crossed 10 crore total enrolments by 16 December 2026. In FY 2026-27, it recorded its fastest single-year addition of 1 crore subscribers, with women making up 55.35% of new enrolments. Launched on 9 May 2015, APY is a voluntary, contributory scheme offering guaranteed monthly pension of ₹1,000 to ₹5,000 from age 60.",
+      "why_it_matters": "APY provides a guaranteed old-age income for informal-sector workers, and its rapid growth signals widening financial inclusion and social security coverage.",
+      "key_fact": "Atal Pension Yojana crossed 10 crore enrolments",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356779",
+      "date": "2026-12-30",
+      "quiz": {
+        "q": "Which organisation administers the Atal Pension Yojana?",
+        "options": [
+          "SEBI",
+          "RBI",
+          "PFRDA",
+          "IRDAI"
+        ],
+        "answer": 2,
+        "explain": "The article states APY is operated by the Pension Fund Regulatory and Development Authority (PFRDA)."
+      },
+      "tags": [
+        "APY",
+        "pension",
+        "PFRDA",
+        "social security"
+      ]
+    },
+    {
+      "id": "news-2026-12-30-03",
+      "type": "news",
+      "category": "sports",
+      "headline": "Parliament passes National Anti-Doping (Amendment) Bill, 2026",
+      "body": "Parliament passed the National Anti-Doping (Amendment) Bill, 2026, on 29 December 2026 after the Rajya Sabha cleared it and the Lok Sabha approved it. For the first time, coaches, support staff, suppliers and others who help athletes dope will face criminal penalties in addition to sports sanctions. Athletes themselves remain subject to sports penalties, not criminal liability, and exceptions exist for licensed or therapeutic use.",
+      "why_it_matters": "It expands accountability beyond athletes to the entire doping supply chain, which matters as India prepares to host the 2030 Commonwealth Games and pursues 2036 Olympics ambitions.",
+      "key_fact": "National Anti-Doping (Amendment) Bill, 2026 passed",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356747",
+      "date": "2026-12-30",
+      "quiz": {
+        "q": "Under the amended law, who faces criminal penalties for doping?",
+        "options": [
+          "Only the athlete",
+          "Coaches, support staff and suppliers who assist doping",
+          "Only licensed pharmacists",
+          "Only team doctors"
+        ],
+        "answer": 1,
+        "explain": "The article states that for the first time, coaches, support staff, suppliers and others who help athletes dope will face criminal penalties."
+      },
+      "tags": [
+        "doping",
+        "Parliament",
+        "sports",
+        "law"
+      ]
+    },
+    {
+      "id": "news-2026-12-30-04",
+      "type": "news",
+      "category": "polity",
+      "headline": "PM Modi says Parliament debate exposed Opposition's lies on tribals",
+      "body": "After a Parliament debate on tribal welfare triggered by protests over land and reservation demands in Chhattisgarh, Prime Minister Narendra Modi said the discussion exposed the Opposition's lies and reiterated his government's commitment to tribal welfare. The debate saw sharp exchanges over 'Adivasi' versus 'Vanvasi' terminology. Parliamentary Affairs Minister Kiren Rijiju cited NDA's tribal representation, including five tribal Chief Ministers, while Rahul Gandhi raised land and identity issues.",
+      "why_it_matters": "The debate reflects the political sensitivity of tribal identity and welfare ahead of key elections, with implications for how Adivasi rights and terminology are framed nationally.",
+      "key_fact": "Parliament debate on tribal welfare and 'Adivasi' vs 'Vanvasi'",
+      "source_url": "https://indianexpress.com/article/india/tribal-debate-modi-parliament-discussion-exposed-lies-opposition-rahul-gandhi-11026506/",
+      "date": "2026-12-30",
+      "quiz": {
+        "q": "What terminology dispute was central to the Parliament debate?",
+        "options": [
+          "Adivasi versus Vanvasi",
+          "Janjati versus Dalit",
+          "Tribal versus Indigenous",
+          "Forest dweller versus farmer"
+        ],
+        "answer": 0,
+        "explain": "The article states the clash was over 'Adivasi' versus 'Vanvasi' identity and tribal rights."
+      },
+      "tags": [
+        "tribals",
+        "Parliament",
+        "Modi",
+        "policy"
+      ]
+    },
+    {
+      "id": "news-2026-12-30-05",
+      "type": "news",
+      "category": "economy",
+      "headline": "Rajya Sabha passes GI Amendment Bill, gives producers direct rights",
+      "body": "The Rajya Sabha passed the Geographical Indications of Goods (Registration and Protection) Amendment Bill, 2026, by voice vote. Moved by Commerce Minister Piyush Goyal, it gives GI rights directly to producers without separate registration as authorised users, widens protection against imitation, and makes registrations permanent instead of needing renewal every 10 years. Goyal said India has over 800 GI-registered products, with 125 registrations in 2025-26. The Opposition raised concerns over quality control.",
+      "why_it_matters": "GI tags protect heritage products like Banarasi sarees from imitation; direct rights for producers could help artisans earn better value from their craft.",
+      "key_fact": "Over 800 GI-registered products in India",
+      "source_url": "https://indianexpress.com/article/india/gi-amendment-bill-2026-rajya-sabha-piyush-goyal-11026295/",
+      "date": "2026-12-30",
+      "quiz": {
+        "q": "Under the amended GI law, how will registrations be treated?",
+        "options": [
+          "Renewed every 5 years",
+          "Renewed every 10 years",
+          "Permanent, without periodic renewal",
+          "Valid only for 20 years"
+        ],
+        "answer": 2,
+        "explain": "The Bill makes GI registrations permanent rather than subject to renewal every 10 years."
+      },
+      "tags": [
+        "GI tag",
+        "Parliament",
+        "Commerce",
+        "Intellectual property"
+      ]
+    },
+    {
+      "id": "news-2026-12-30-06",
+      "type": "news",
+      "category": "economy",
+      "headline": "Parliament passes GST amendment Bills; arrest powers scrapped",
+      "body": "Parliament passed three Bills amending the GST regime: decriminalising certain offences, removing central tax officers' power to arrest under Section 69 of the CGST Act, and simplifying GST registration cancellation. Finance Minister Nirmala Sitharaman said it benefits consumers and businesses, especially MSMEs. No notice will be issued where tax is under Rs 10,000. CGST and UT GST changes take effect from April 1, 2027, and IGST changes from January 1. Monthly collections rose from Rs 89,000 crore in 2017-18 to Rs 1.85 lakh crore in 2025-26.",
+      "why_it_matters": "Simpler compliance and fewer arrest powers reduce the fear of criminal action for small businesses, while faster refunds and dispute resolution ease everyday GST dealings.",
+      "key_fact": "Section 69 arrest powers omitted from CGST Act",
+      "source_url": "https://indianexpress.com/article/india/gst-amendments-passed-officials-arrest-powers-scrapped-offences-decriminalised-11024841/",
+      "date": "2026-12-30",
+      "quiz": {
+        "q": "Which section of the CGST Act is omitted by the amendment Bill, taking away officials' arrest power?",
+        "options": [
+          "Section 16",
+          "Section 69",
+          "Section 73",
+          "Section 74A"
+        ],
+        "answer": 1,
+        "explain": "The CGST amendment Bill omits Section 69 of the Act, which gave central tax officers power to arrest."
+      },
+      "tags": [
+        "GST",
+        "Parliament",
+        "MSME",
+        "Tax reform"
+      ]
+    },
+    {
+      "id": "news-2026-12-30-07",
+      "type": "news",
+      "category": "polity",
+      "headline": "Motor Vehicles Bill proposes points system for repeat traffic offenders",
+      "body": "The Motor Vehicles (Amendment) Bill, 2026, introduced in the Lok Sabha, proposes a points system under which repeat traffic offenders could lose their driving licence. It also allows private vehicle owners to use vehicles in another state for up to five years without re-registration, against one year now, and grades speeding fines by severity, vehicle type and repeat offences. The Bill was sent to the standing committee. India recorded an average of 1,381 road accidents and 506 deaths daily in 2025.",
+      "why_it_matters": "India has the world's highest number of road deaths, and graded penalties plus licence-linked points aim to change repeat offenders' behaviour rather than just impose fines.",
+      "key_fact": "India averages 506 road deaths a day in 2025",
+      "source_url": "https://indianexpress.com/article/explained/explained-law/motor-vehicles-amendment-bill-speeding-licence-fines-11026260/",
+      "date": "2026-12-30",
+      "quiz": {
+        "q": "Under the proposed Bill, how long can a private vehicle be used in another state without re-registration?",
+        "options": [
+          "One year",
+          "Two years",
+          "Three years",
+          "Five years"
+        ],
+        "answer": 3,
+        "explain": "The Bill raises the permitted period for using a private vehicle in another state from one year to five years."
+      },
+      "tags": [
+        "Road safety",
+        "Motor Vehicles Act",
+        "Traffic",
+        "Parliament"
+      ]
+    },
+    {
+      "id": "news-2026-12-30-08",
+      "type": "news",
+      "category": "economy",
+      "headline": "RBI data: payment frauds up nearly 30% to Rs 5,022 crore in 2026",
+      "body": "The Reserve Bank of India's 'Domestic Payment Frauds' dataset, covering January to November, shows that money involved in payment frauds rose 28% between 2025 and 2026, from Rs 3,923.7 crore to Rs 5,022.4 crore. The report was released amid nearly a dozen incidents of cyberattacks and threats reported by banks in December 2026. RBI's data indicated that the rise cannot be attributed to growth in overall transaction volume and value across NEFT, RTGS and UPI.",
+      "why_it_matters": "Most Indians now pay digitally through UPI and other systems, so rising fraud values matter for anyone who transacts online.",
+      "key_fact": "Payment frauds: Rs 5,022.4 crore in 2026",
+      "source_url": "https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece",
+      "date": "2026-12-30",
+      "quiz": {
+        "q": "How much money was involved in payment frauds in 2026, per RBI data?",
+        "options": [
+          "Rs 3,923.7 crore",
+          "Rs 4,022.4 crore",
+          "Rs 5,022.4 crore",
+          "Rs 6,022.4 crore"
+        ],
+        "answer": 2,
+        "explain": "RBI's dataset shows frauds worth Rs 5,022.4 crore in 2026, up from Rs 3,923.7 crore in 2025."
+      },
+      "tags": [
+        "RBI",
+        "Payment fraud",
+        "UPI",
+        "Cyber security"
+      ]
+    },
+    {
+      "id": "news-2026-12-30-09",
+      "type": "news",
+      "category": "economy",
+      "headline": "Households supply 58.3% of bank deposits, RBI report finds",
+      "body": "The RBI's Report on Trend and Progress of Banking in India 2025-26 says households remained the largest suppliers of funds to scheduled commercial banks, at 58.3% of total deposits at end-March 2026. Non-financial corporations accounted for 19% and financial corporations 7.9%. Credit growth outpaced deposit growth, pushing the credit-deposit ratio to 82.1% from 79.4%. Deposits were 76% of bank liabilities, down from 77.1%. The RBI cut the repo rate by 100 basis points in 2025-26.",
+      "why_it_matters": "Household deposits are the main funding base for bank lending, so their share and the rising credit-deposit ratio shape loan availability and interest rates for ordinary borrowers.",
+      "key_fact": "Households hold 58.3% of bank deposits",
+      "source_url": "https://www.thehindu.com/business/Economy/households-account-for-583-of-deposits-banks-remained-resilient-amid-global-uncertainties-rbi/article71868156.ece",
+      "date": "2026-12-30",
+      "quiz": {
+        "q": "What share of scheduled commercial bank deposits did households account for at end-March 2026?",
+        "options": [
+          "19%",
+          "37%",
+          "58.3%",
+          "82.1%"
+        ],
+        "answer": 2,
+        "explain": "The RBI report states households accounted for 58.3% of total deposits at end-March 2026."
+      },
+      "tags": [
+        "RBI",
+        "Banking",
+        "Deposits",
+        "Credit growth"
+      ]
+    },
+    {
+      "id": "news-2026-12-30-10",
+      "type": "news",
+      "category": "economy",
+      "headline": "Parliamentary panel says India not ready for comprehensive crypto regulation",
+      "body": "The Standing Committee on Finance told the Lok Sabha that India is not adequately prepared to introduce a comprehensive regulatory framework for virtual digital assets (VDAs). It recommended reviewing the current 30% tax on VDA gains and 1% TDS, protecting investors through existing laws, and adopting a consistent definition of VDAs across legislation. India currently has no consolidated VDA regulation.",
+      "why_it_matters": "Cryptocurrency investors face uncertain rules, and any change in taxation or regulation will directly affect how Indians buy, sell and report digital assets.",
+      "key_fact": "30% tax on VDA gains; 1% TDS on VDA transactions",
+      "source_url": "https://www.thehindu.com/business/Economy/india-is-not-prepared-for-comprehensive-regulation-of-cryptos-finds-parliamentary-standing-committee/article71868849.ece",
+      "date": "2026-12-30",
+      "quiz": {
+        "q": "What is the current tax rate on gains from VDA transactions in India?",
+        "options": [
+          "10%",
+          "20%",
+          "30%",
+          "1%"
+        ],
+        "answer": 2,
+        "explain": "India taxes gains from VDA transactions at 30% without the option to set off losses, while a 1% TDS applies on all VDA transactions."
+      },
+      "tags": [
+        "cryptocurrency",
+        "VDA",
+        "taxation",
+        "Parliament"
+      ]
+    },
+    {
+      "id": "news-2026-12-30-11",
+      "type": "news",
+      "category": "environment",
+      "headline": "Parliament panel says states primarily responsible for checking illegal mining",
+      "body": "The parliamentary standing committee on coal, mines and steel said state governments hold primary responsibility for reporting illegal mining and enforcement. Indian Bureau of Mines data showed 12 states detected 62,960 illegal mining cases in FY 2025-26, with 99.6% involving minor minerals. The committee urged timely verification of mining surveillance system alerts and stronger Centre-state coordination.",
+      "why_it_matters": "Illegal mining causes revenue loss and environmental damage, and most cases involve sand, stone and gravel used in everyday construction.",
+      "key_fact": "62,960 illegal mining cases detected by 12 states in FY 2025-26",
+      "source_url": "https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece",
+      "date": "2026-12-30",
+      "quiz": {
+        "q": "According to Indian Bureau of Mines data, what share of illegal mining cases in FY 2025-26 involved minor minerals?",
+        "options": [
+          "50.4%",
+          "75.2%",
+          "90.0%",
+          "99.6%"
+        ],
+        "answer": 3,
+        "explain": "Of the 62,960 cases detected, 62,371 or 99.6% related to minor minerals such as sand, stone and gravel."
+      },
+      "tags": [
+        "illegal mining",
+        "minor minerals",
+        "state governments",
+        "MSS"
+      ]
+    },
+    {
+      "id": "news-2026-12-30-12",
+      "type": "news",
+      "category": "environment",
+      "headline": "CAQM chair asks SUWAS to turn scientific findings into ground action",
+      "body": "CAQM chairperson Rajesh Verma chaired a meeting of the operating committee of 'Shudh Vayu Sampark' (SUWAS) in New Delhi. The committee discussed recommendations from its knowledge forums on air quality modelling, emissions inventory, transport, greenery and plantation. Verma directed that scientific findings be shared with implementing agencies for effective on-ground action to reduce air pollution in Delhi-NCR.",
+      "why_it_matters": "SUWAS is a CAQM initiative under the CAQM Act, 2021, meant to link technical research with practical measures to improve air quality in the National Capital Region.",
+      "key_fact": "SUWAS was launched under the CAQM Act, 2021",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356801",
+      "date": "2026-12-30",
+      "quiz": {
+        "q": "Under which law was the 'Shudh Vayu Sampark' (SUWAS) initiative launched?",
+        "options": [
+          "Air (Prevention and Control of Pollution) Act, 1981",
+          "CAQM Act, 2021",
+          "Environment Protection Act, 1986",
+          "National Green Tribunal Act, 2010"
+        ],
+        "answer": 1,
+        "explain": "The article states that SUWAS is an initiative launched by the Commission under the provisions of the CAQM Act, 2021."
+      },
+      "tags": [
+        "CAQM",
+        "SUWAS",
+        "air quality",
+        "Delhi-NCR"
+      ]
+    },
+    {
+      "id": "news-2026-12-30-13",
+      "type": "news",
+      "category": "environment",
+      "headline": "Delhi met WHO air quality guidelines on only 3 days in 2026: CREA",
+      "body": "An analysis by CREA found that Delhi's air quality met WHO daily guidelines on only three days between January 1 and December 25, 2026. No day in January, February, November or December met national daily standards for PM2.5 or PM10. Between 2016 and 2026, Delhi exceeded WHO guidelines on 99.6% of days.",
+      "why_it_matters": "PM2.5 can enter the bloodstream and cause respiratory and other health problems, so the near-absence of clean-air days affects the health of millions in Delhi.",
+      "key_fact": "WHO 24-hour PM2.5 guideline is 15 micrograms per cubic metre",
+      "source_url": "https://www.thehindu.com/news/cities/Delhi/delhis-air-quality-met-who-standards-on-only-3-days-in-2026-crea/article71870111.ece",
+      "date": "2026-12-30",
+      "quiz": {
+        "q": "What is the WHO's recommended 24-hour average limit for PM2.5?",
+        "options": [
+          "5 micrograms per cubic metre",
+          "15 micrograms per cubic metre",
+          "30 micrograms per cubic metre",
+          "60 micrograms per cubic metre"
+        ],
+        "answer": 1,
+        "explain": "The article cites the WHO's recommended 24-hour average limit for PM2.5 as 15 micrograms per cubic metre."
+      },
+      "tags": [
+        "air pollution",
+        "PM2.5",
+        "WHO",
+        "Delhi"
+      ]
+    },
+    {
+      "id": "news-2026-12-30-14",
+      "type": "news",
+      "category": "environment",
+      "headline": "Five drought-hit states seek Rs 78,566 crore from NDRF",
+      "body": "In a written reply in the Lok Sabha, Minister of State for Agriculture Ramnath Thakur said six states declared drought in 2026, and five — Maharashtra, Karnataka, Telangana, Rajasthan and Andhra Pradesh — have sought NDRF aid totalling Rs 78,566.48 crore. Maharashtra's request is the largest at Rs 30,221.09 crore. States first use their SDRF funds; NDRF help follows an Inter-Ministerial Central Team assessment.",
+      "why_it_matters": "Relief for drought-hit farmers depends on how these NDRF claims are assessed and approved, so the size and speed of central assistance directly affects rural livelihoods.",
+      "key_fact": "NDRF assistance is considered only after states use their SDRF.",
+      "source_url": "https://indianexpress.com/article/india/drought-relief-five-states-ndrf-assistance-11026060/",
+      "date": "2026-12-30",
+      "quiz": {
+        "q": "Before seeking assistance from the National Disaster Response Fund, which fund are states expected to use for relief?",
+        "options": [
+          "Consolidated Fund of India",
+          "State Disaster Response Fund (SDRF)",
+          "Finance Commission grants",
+          "National Rural Employment Guarantee Fund"
+        ],
+        "answer": 1,
+        "explain": "The minister said states are primarily responsible for relief from funds already available with them in the SDRF, with NDRF assistance considered over and above it."
+      },
+      "tags": [
+        "drought",
+        "NDRF",
+        "agriculture",
+        "Lok Sabha"
+      ]
+    },
+    {
+      "id": "news-2026-12-30-15",
+      "type": "news",
+      "category": "states",
+      "headline": "Telangana Assembly moves resolution opposing Lok Sabha delimitation",
+      "body": "Telangana Chief Minister A. Revanth Reddy moved a resolution in the Assembly opposing the Centre's move to raise Lok Sabha seats by 50%, urging it to keep the number at 543. He said delimitation would benefit larger states such as Uttar Pradesh, West Bengal and Maharashtra at the cost of smaller states like Telangana, and recalled past decisions by Indira Gandhi and Atal Bihari Vajpayee.",
+      "why_it_matters": "Delimitation will decide how many parliamentary seats each state gets and therefore how much weight its voters carry in national politics.",
+      "key_fact": "Lok Sabha seats have been frozen at 543.",
+      "source_url": "https://www.thehindu.com/news/national/telangana/telangana-assembly-adopts-resolution-against-centres-delimitation-legislation/article71871452.ece",
+      "date": "2026-12-30",
+      "quiz": {
+        "q": "What number of Lok Sabha seats did the Telangana Chief Minister want the Centre to freeze?",
+        "options": [
+          "500",
+          "543",
+          "545",
+          "552"
+        ],
+        "answer": 1,
+        "explain": "Revanth Reddy asked the Centre to reconsider its decision and keep the number of Lok Sabha seats at 543."
+      },
+      "tags": [
+        "delimitation",
+        "Telangana",
+        "Lok Sabha",
+        "federalism"
+      ]
+    },
+    {
+      "id": "news-2026-12-30-16",
+      "type": "news",
+      "category": "polity",
+      "headline": "J&K High Court quashes Pulwama youth's detention under PSA",
+      "body": "The J&K High Court quashed the Preventive detention of Showkat Ahmad Dar, a Pulwama resident, under the Public Safety Act. Justice Mohammad Yousuf Wani held there was no proximity between the 2018 allegations and the May 2025 detention order, and that the other allegations were vague. The case was pleaded by Chief Minister Omar Abdullah's sons, advocates Zamir and Zahir Abdullah.",
+      "why_it_matters": "The Public Safety Act allows detention without trial, and court scrutiny of such orders is a key check on how widely preventive detention powers are used.",
+      "key_fact": "Public Safety Act (PSA) allows preventive detention without trial.",
+      "source_url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-high-court-quashes-pulwama-youth-detention-under-psa-as-cm-omar-abdullahs-lawyer-sons-plea-violation-of-liberty/article71869676.ece",
+      "date": "2026-12-30",
+      "quiz": {
+        "q": "Under which law was the Pulwama youth detained before the High Court quashed the order?",
+        "options": [
+          "National Security Act",
+          "Unlawful Activities (Prevention) Act",
+          "Public Safety Act",
+          "Maintenance of Internal Security Act"
+        ],
+        "answer": 2,
+        "explain": "The High Court quashed his detention under the Public Safety Act, holding that the order lacked legal sanctity."
+      },
+      "tags": [
+        "PSA",
+        "J&K High Court",
+        "civil liberties"
+      ]
+    },
+    {
+      "id": "news-2026-12-30-17",
+      "type": "news",
+      "category": "polity",
+      "headline": "India's fertility rate at 2.0, below replacement, Nadda tells Rajya Sabha",
+      "body": "Union Health Minister J.P. Nadda told the Rajya Sabha that India's Total Fertility Rate is 2.0, below the replacement level of 2.1, according to NFHS-6 (2023-24). Bihar has the highest TFR at 2.7, while Andaman and Nicobar Islands recorded the lowest at 0.9. Nadda said no expert committee has been set up yet on declining fertility.",
+      "why_it_matters": "A fertility rate below replacement shapes future population structure, and is relevant to planning for schools, jobs, health care and pensions.",
+      "key_fact": "India's TFR is 2.0; replacement level is 2.1.",
+      "source_url": "https://www.thehindu.com/news/national/indias-tfr-20-as-per-nfhs-6-no-panel-set-up-on-declining-fertility-nadda/article71868311.ece",
+      "date": "2026-12-30",
+      "quiz": {
+        "q": "According to NFHS-6 data cited in Parliament, what is India's Total Fertility Rate?",
+        "options": [
+          "1.8",
+          "2.0",
+          "2.1",
+          "2.3"
+        ],
+        "answer": 1,
+        "explain": "Nadda told the Rajya Sabha that India's TFR stands at 2.0, below the replacement rate of 2.1."
+      },
+      "tags": [
+        "fertility",
+        "NFHS-6",
+        "health",
+        "population"
+      ]
+    },
+    {
+      "id": "news-2026-12-30-18",
+      "type": "news",
+      "category": "polity",
+      "headline": "MBBS seats rise from 51,000 to 1.41 lakh in 12 years",
+      "body": "Union Health Minister J.P. Nadda told the Rajya Sabha that MBBS seats have increased from 51,000 to 1.41 lakh over 12 years, medical colleges from around 357–367 to more than 820, and AIIMS from 13 to 23. He said only about 200 of the 1.41 lakh seats were vacant, while DMK member P. Wilson raised concern about unfilled seats.",
+      "why_it_matters": "More MBBS seats expand the pool of doctors serving India's health system, though quality and filling every seat remain key concerns.",
+      "key_fact": "India has around 1.41 lakh MBBS seats.",
+      "source_url": "https://www.thehindu.com/news/national/medical-education-expanding-mbbs-seats-rise-from-51000-to-141-lakh-in-12-years-nadda/article71868301.ece",
+      "date": "2026-12-30",
+      "quiz": {
+        "q": "How many MBBS seats does India have now, according to the Health Minister?",
+        "options": [
+          "51,000",
+          "82,000",
+          "1.41 lakh",
+          "2.5 lakh"
+        ],
+        "answer": 2,
+        "explain": "Nadda said in the Rajya Sabha that MBBS seats have increased from 51,000 to 1.41 lakh in 12 years."
+      },
+      "tags": [
+        "medical education",
+        "MBBS",
+        "Rajya Sabha",
+        "health"
+      ]
+    }
+  ]
+}
