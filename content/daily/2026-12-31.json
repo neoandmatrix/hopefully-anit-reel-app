@@ -1,0 +1,560 @@
+{
+  "date": "2026-12-31",
+  "cards": [
+    {
+      "id": "news-2026-12-31-01",
+      "type": "news",
+      "category": "polity",
+      "headline": "Centre sets up Delimitation Commission chaired by Justice Satish Chandra Sharma",
+      "body": "The Central Government constituted the Delimitation Commission under the Delimitation Act, 2026, via a Law Ministry notification on December 30. Retired Supreme Court judge Justice Satish Chandra Sharma will chair the panel, with Chief Election Commissioner Gyanesh Kumar and State Election Commissioners as ex officio members. The Commission will redraw Lok Sabha and Assembly constituency boundaries and has a two-year term.",
+      "why_it_matters": "Delimitation redraws constituency boundaries, affecting how each vote translates into seats and the political balance between states.",
+      "key_fact": "Justice Satish Chandra Sharma chairs the Delimitation Commission",
+      "source_url": "https://www.livemint.com/news/india/who-is-former-sc-judge-satish-chandra-sharma-meet-the-delimitation-commission-chairperson-and-its-members-11798683510624.html",
+      "date": "2026-12-31",
+      "quiz": {
+        "q": "Who has been appointed chairperson of the Delimitation Commission constituted under the Delimitation Act, 2026?",
+        "options": [
+          "Chief Election Commissioner Gyanesh Kumar",
+          "Retired Supreme Court judge Justice Satish Chandra Sharma",
+          "A sitting Supreme Court judge",
+          "The Law Secretary"
+        ],
+        "answer": 1,
+        "explain": "The notification names retired Supreme Court judge Justice Satish Chandra Sharma as Chairperson, with CEC Gyanesh Kumar as an ex officio member."
+      },
+      "tags": [
+        "delimitation",
+        "election commission",
+        "parliament"
+      ]
+    },
+    {
+      "id": "news-2026-12-31-02",
+      "type": "news",
+      "category": "polity",
+      "headline": "Congress calls fifth Delimitation Commission a 'pre-cooked exercise'",
+      "body": "Congress leader Jairam Ramesh criticised the fifth Delimitation Commission, calling it a 'pre-cooked exercise' meant to seal a delimitation already decided by the Prime Minister and Home Minister. He said its composition, with CEC Gyanesh Kumar as a pivotal figure, inspires no confidence in its independence. The panel has two years to redraw boundaries for an expanded Lok Sabha and Assemblies.",
+      "why_it_matters": "The Opposition's objections signal a political dispute over the neutrality of the body that will redraw India's electoral map.",
+      "key_fact": "Fifth Delimitation Commission has a two-year term",
+      "source_url": "https://www.thehindu.com/news/national/fifth-delimitation-commission-set-up-by-goverment-pre-cooked-exercise-says-congress/article71875319.ece",
+      "date": "2026-12-31",
+      "quiz": {
+        "q": "How long has the fifth Delimitation Commission been given to complete its work?",
+        "options": [
+          "Six months",
+          "One year",
+          "Two years",
+          "Five years"
+        ],
+        "answer": 2,
+        "explain": "The notification states the Commission's term is two years from the date of publication."
+      },
+      "tags": [
+        "delimitation",
+        "congress",
+        "politics"
+      ]
+    },
+    {
+      "id": "news-2026-12-31-03",
+      "type": "news",
+      "category": "polity",
+      "headline": "CEC on delimitation panel is long-standing norm, say government sources",
+      "body": "Government sources defended Chief Election Commissioner Gyanesh Kumar's appointment as an ex officio member of the Delimitation Commission, saying incumbent CECs served on all three previous nationwide delimitation exercises. K.V.K. Sundaram served in 1963, T. Swaminathan in 1973, and J.M. Lyngdoh, B.B. Tandon and N. Gopalaswami during 2002-08. The new Commission was set up within a month of Parliament approving a 33% women's quota law.",
+      "why_it_matters": "Knowing that the CEC's participation has been standard practice helps voters judge the Opposition's objections to the panel's composition.",
+      "key_fact": "CECs have served on all three previous delimitation commissions",
+      "source_url": "https://www.thehindu.com/news/national/serving-cec-on-delimitation-panel-has-been-norm-since-independence-say-government-sources/article71875653.ece",
+      "date": "2026-12-31",
+      "quiz": {
+        "q": "Which of these Chief Election Commissioners served on the 1973 Delimitation Commission?",
+        "options": [
+          "K.V.K. Sundaram",
+          "T. Swaminathan",
+          "J.M. Lyngdoh",
+          "N. Gopalaswami"
+        ],
+        "answer": 1,
+        "explain": "According to government sources, then CEC T. Swaminathan was an ex-officio member of the commission constituted under the Delimitation Act, 1972."
+      },
+      "tags": [
+        "delimitation",
+        "election commission",
+        "women's quota"
+      ]
+    },
+    {
+      "id": "news-2026-12-31-04",
+      "type": "news",
+      "category": "polity",
+      "headline": "Explained: What gerrymandering means for India's delimitation exercise",
+      "body": "An explainer examines gerrymandering, the manipulation of electoral boundaries for political advantage, a concept that evolved in the United States. It notes India's multiparty system, electoral volatility and statutory provisions on reserving seats for Scheduled Castes, Scheduled Tribes and women can create opportunities. Key choices include using population or voter equality, which census to rely on, and permissible deviations from average constituency size.",
+      "why_it_matters": "Understanding gerrymandering helps citizens assess whether redrawn constituencies fairly reflect population and voter strength.",
+      "key_fact": "Gerrymandering means manipulating electoral boundaries for political advantage",
+      "source_url": "https://www.thehindu.com/news/national/guarding-against-gerrymandering-explained/article71872675.ece",
+      "date": "2026-12-31",
+      "quiz": {
+        "q": "Where did the concept of gerrymandering originally evolve?",
+        "options": [
+          "United Kingdom",
+          "Canada",
+          "United States",
+          "India"
+        ],
+        "answer": 2,
+        "explain": "The explainer states that gerrymandering evolved in the United States, where much of the literature developed in its two-party system."
+      },
+      "tags": [
+        "delimitation",
+        "gerrymandering",
+        "explainer"
+      ]
+    },
+    {
+      "id": "news-2026-12-31-05",
+      "type": "news",
+      "category": "economy",
+      "headline": "Payment frauds jump nearly 30% to ₹5,022 crore in 2026: RBI data",
+      "body": "Reserve Bank of India data on domestic payment frauds, covering January to November 2026, shows the amount involved rose 28% from ₹3,923.7 crore in 2025 to ₹5,022.4 crore. The RBI said the increase cannot be attributed to higher overall transaction volumes and values handled by systems such as NEFT, RTGS and UPI. The report follows about a dozen cyberattack incidents reported by banks in December 2026.",
+      "why_it_matters": "Rising payment fraud means ordinary users of UPI, NEFT and RTGS should stay alert to scams even as digital transactions grow.",
+      "key_fact": "Payment frauds rose to ₹5,022.4 crore in 2026",
+      "source_url": "https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece",
+      "date": "2026-12-31",
+      "quiz": {
+        "q": "According to RBI data, what was the total amount involved in payment frauds from January to November 2026?",
+        "options": [
+          "₹3,923.7 crore",
+          "₹5,022.4 crore",
+          "₹2,800 crore",
+          "₹6,500 crore"
+        ],
+        "answer": 1,
+        "explain": "The RBI dataset shows fraudulent transactions rose from ₹3,923.7 crore in 2025 to ₹5,022.4 crore in 2026."
+      },
+      "tags": [
+        "RBI",
+        "payment fraud",
+        "UPI"
+      ]
+    },
+    {
+      "id": "news-2026-12-31-06",
+      "type": "news",
+      "category": "economy",
+      "headline": "RBI warns prolonged geopolitical conflict could push bank bad loans to 3.8%",
+      "body": "The Reserve Bank of India's December Financial Stability Report says banks' gross non-performing asset ratio improved to 1.6% in September 2026 from 1.8% in March. Under the baseline scenario, it stays at 1.6% by March 2028. But adverse scenarios project rises to 2.9% and 3.8%, with the second assuming prolonged geopolitical conflict into 2027-28.",
+      "why_it_matters": "A jump in bad loans would strain bank capital and could make credit costlier for ordinary borrowers.",
+      "key_fact": "RBI projects GNPA ratio of 3.8% by March 2028 in worst scenario",
+      "source_url": "https://www.livemint.com/news/rbi-warns-prolonged-geopolitical-conflicts-could-push-banks-bad-loan-ratio-to-3-8-by-march-2028-11798629680667.html",
+      "date": "2026-12-31",
+      "quiz": {
+        "q": "Under the RBI's most adverse scenario, what could the aggregate gross NPA ratio of banks reach by March 2028?",
+        "options": [
+          "1.6%",
+          "2.9%",
+          "3.8%",
+          "8.2%"
+        ],
+        "answer": 2,
+        "explain": "The RBI's Financial Stability Report projects a 3.8% GNPA ratio under adverse scenario 2, which assumes prolonged geopolitical conflict."
+      },
+      "tags": [
+        "RBI",
+        "banking",
+        "NPAs",
+        "Financial Stability Report"
+      ]
+    },
+    {
+      "id": "news-2026-12-31-07",
+      "type": "news",
+      "category": "international",
+      "headline": "No penalty clause in U.S. trade deal for missed $500 billion purchase target",
+      "body": "A Commerce Ministry official said the interim trade deal with the U.S. has no penalty provision if India does not buy $500 billion worth of goods in five years. Indian documents say India 'intends to purchase' the goods, subject to conditions, unlike Canada, EFTA and New Zealand deals that allow tariff concessions to be suspended if commitments are unmet.",
+      "why_it_matters": "The distinction between a binding commitment and an intention affects how much trade leverage India retains.",
+      "key_fact": "India intends to purchase $500 billion of U.S. goods over five years",
+      "source_url": "https://www.thehindu.com/business/Economy/no-penalty-in-trade-deal-with-us-if-india-doesnt-purchase-500-billion-worth-of-goods-commerce-ministry/article71872715.ece",
+      "date": "2026-12-31",
+      "quiz": {
+        "q": "Under the interim India-U.S. trade deal, how is India's purchase commitment described in Indian documents?",
+        "options": [
+          "A legally binding guarantee",
+          "An intention to purchase, subject to conditions",
+          "A tariff-linked quota",
+          "A WTO obligation"
+        ],
+        "answer": 1,
+        "explain": "India's note says it 'intends to purchase' the goods subject to availability, technical feasibility and commercial terms, with no clawback provision."
+      },
+      "tags": [
+        "trade",
+        "India-US",
+        "Commerce Ministry",
+        "BTA"
+      ]
+    },
+    {
+      "id": "news-2026-12-31-08",
+      "type": "news",
+      "category": "states",
+      "headline": "Centre approves ₹10,339 crore drought relief for Maharashtra, Karnataka",
+      "body": "The Centre approved ₹10,339 crore from the National Disaster Response Fund for drought-hit Maharashtra and Karnataka after deficient 2026 monsoon rainfall. Agriculture Minister Shivraj Singh Chouhan said ₹7,112 crore goes to Maharashtra and ₹3,227 crore to Karnataka, over and above State Disaster Response Fund allocations. The relief targets kharif crop losses and rural livelihoods.",
+      "why_it_matters": "NDRF assistance helps states fund immediate relief for farmers whose standing crops were destroyed.",
+      "key_fact": "₹10,339 crore NDRF drought relief for Maharashtra and Karnataka",
+      "source_url": "https://www.livemint.com/news/india/centre-approves-10-339-crore-in-drought-relief-for-maharashtra-karnataka-11798631950765.html",
+      "date": "2026-12-31",
+      "quiz": {
+        "q": "Which fund did the Centre use for the ₹10,339 crore drought relief to Maharashtra and Karnataka?",
+        "options": [
+          "State Disaster Response Fund",
+          "National Disaster Response Fund",
+          "MGNREGA",
+          "Pradhan Mantri Fasal Bima Yojana"
+        ],
+        "answer": 1,
+        "explain": "The assistance was drawn from the NDRF, over and above SDRF allocations, as announced by Agriculture Minister Shivraj Singh Chouhan."
+      },
+      "tags": [
+        "drought",
+        "NDRF",
+        "agriculture",
+        "Maharashtra"
+      ]
+    },
+    {
+      "id": "news-2026-12-31-09",
+      "type": "news",
+      "category": "states",
+      "headline": "Tamil Nadu gives farmers 12-month moratorium on agricultural loan repayment",
+      "body": "After declaring the entire State drought-affected, Tamil Nadu approved a banking relief package at a Special State Level Bankers' Committee meeting on December 30, 2026. It includes a 12-month moratorium on eligible short-term and term agricultural loans, and extended repayment of five years for severely affected districts and three years for moderately affected districts, inclusive of the moratorium.",
+      "why_it_matters": "Loan relief eases the cash-flow burden on farmers facing crop losses from drought.",
+      "key_fact": "Tamil Nadu farmers get 12-month moratorium on agricultural loans",
+      "source_url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-drought-relief-package-farmers-to-get-12-month-moratorium-on-agricultural-loan-repayment/article71875420.ece",
+      "date": "2026-12-31",
+      "quiz": {
+        "q": "How long is the moratorium on repayment of eligible agricultural loans announced by Tamil Nadu?",
+        "options": [
+          "6 months",
+          "12 months",
+          "18 months",
+          "24 months"
+        ],
+        "answer": 1,
+        "explain": "The package provides a 12-month moratorium on eligible short-term agricultural loans and agricultural term loans."
+      },
+      "tags": [
+        "Tamil Nadu",
+        "farm loans",
+        "drought",
+        "SLBC"
+      ]
+    },
+    {
+      "id": "news-2026-12-31-10",
+      "type": "news",
+      "category": "states",
+      "headline": "Avalanche death toll in J&K and Ladakh rises to 23",
+      "body": "The death toll from multiple avalanches in Jammu & Kashmir and Ladakh since December 24, 2026, rose to 23 after five more bodies were recovered, including at Minamarg in Drass. Police, the Army, the Border Roads Organisation and disaster response teams are conducting rescue and road-restoration work. Three people remain missing in Ganderbal and Anantnag.",
+      "why_it_matters": "Snow avalanches on Himalayan highways remain a recurring winter hazard for travellers and local communities.",
+      "key_fact": "23 deaths in J&K and Ladakh avalanches since December 24",
+      "source_url": "https://www.thehindu.com/news/national/jammu-and-kashmir/death-toll-in-avalanches-in-jk-ladakh-touches-23-three-others-missing/article71873393.ece",
+      "date": "2026-12-31",
+      "quiz": {
+        "q": "By December 30, 2026, what was the cumulative death toll from the avalanches in J&K and Ladakh?",
+        "options": [
+          "13",
+          "18",
+          "23",
+          "28"
+        ],
+        "answer": 2,
+        "explain": "The toll touched 23 after five more bodies were recovered in the preceding 24 hours."
+      },
+      "tags": [
+        "avalanche",
+        "J&K",
+        "Ladakh",
+        "disaster rescue"
+      ]
+    },
+    {
+      "id": "news-2026-12-31-11",
+      "type": "news",
+      "category": "states",
+      "headline": "IAF rescues 195 civilians after avalanches in J&K and Ladakh",
+      "body": "The Indian Air Force has evacuated 195 civilians and airlifted 580 kg of essential rations to areas hit by multiple avalanches across Jammu & Kashmir and Ladakh. Using Chinook, Mi-17 V5, ALH and Cheetal helicopters, the IAF is conducting humanitarian assistance and disaster relief operations, including dropping supplies at Matayan and airlifting casualties. Over two dozen avalanches have struck Sonamarg and Gurez, and 23 people have died in rain- and snowfall-related incidents in J&K in four days.",
+      "why_it_matters": "It highlights the role of the armed forces in disaster relief and the growing risk of avalanches in Himalayan regions during extreme weather.",
+      "key_fact": "IAF evacuated 195 civilians and airlifted 580 kg rations",
+      "source_url": "https://www.thehindu.com/news/national/jammu-and-kashmir/iaf-choppers-rescue-civilians-in-avalanche-hit-kashmir-ladakh/article71875435.ece",
+      "date": "2026-12-31",
+      "quiz": {
+        "q": "How many civilians have IAF helicopters evacuated in avalanche-hit areas?",
+        "options": [
+          "150",
+          "175",
+          "195",
+          "220"
+        ],
+        "answer": 2,
+        "explain": "The Defence Ministry said IAF helicopters successfully evacuated 195 civilians."
+      },
+      "tags": [
+        "IAF",
+        "avalanche",
+        "rescue",
+        "Ladakh"
+      ]
+    },
+    {
+      "id": "news-2026-12-31-12",
+      "type": "news",
+      "category": "science",
+      "headline": "ISRO plans 14 launches in 2027, says MoS Jitendra Singh",
+      "body": "The Indian Space Research Organisation (ISRO) plans 14 launches in 2027, Union Minister Jitendra Singh told the Lok Sabha. He said India's space economy is around $9 billion and is expected to reach $45 billion in 10 years, with no disruption from private participation. New Space India Ltd will have two launches and non-governmental entities five. Of 434 foreign satellites launched since ISRO's inception, 399 were launched after 2014.",
+      "why_it_matters": "A robust launch calendar and private-sector participation are key to India's ambition of expanding its space economy.",
+      "key_fact": "ISRO plans 14 launches in 2027",
+      "source_url": "https://www.thehindu.com/news/national/isro-plans-14-launches-in-2027-minister-jitendra-singh/article71872358.ece",
+      "date": "2026-12-31",
+      "quiz": {
+        "q": "How many launches does ISRO plan for 2027?",
+        "options": [
+          "10",
+          "12",
+          "14",
+          "16"
+        ],
+        "answer": 2,
+        "explain": "Minister Jitendra Singh told the Lok Sabha that ISRO will have 14 launches in 2027."
+      },
+      "tags": [
+        "ISRO",
+        "space",
+        "launches",
+        "economy"
+      ]
+    },
+    {
+      "id": "news-2026-12-31-13",
+      "type": "news",
+      "category": "science",
+      "headline": "NSA identifies vulnerable cryptographic algorithms, urges switch to stronger encryption",
+      "body": "The U.S. National Security Agency has publicly named cryptographic algorithms it considers vulnerable to new AI-assisted discoveries, urging organisations to move quickly to stronger encryption. Among those flagged are algorithms based on elliptic curve cryptography, notably P-256, widely used to secure website traffic, as well as older DSA and some pairing-based elliptic curve algorithms. The NSA said the threat had not escalated since its December 2 warning. Google and Mozilla have said they are moving away from P-256-derived algorithms.",
+      "why_it_matters": "Encryption protects everyday digital activity, from messages to payments, so a weakening of widely used algorithms affects everyone's data security.",
+      "key_fact": "P-256 among algorithms flagged by NSA",
+      "source_url": "https://www.thehindu.com/news/international/after-weeks-of-speculation-nsa-identifies-vulnerablecryptographic-algorithms/article71875218.ece",
+      "date": "2026-12-31",
+      "quiz": {
+        "q": "Which widely used cryptographic algorithm did the NSA flag as vulnerable?",
+        "options": [
+          "AES-256",
+          "P-256",
+          "RSA-4096",
+          "SHA-3"
+        ],
+        "answer": 1,
+        "explain": "The NSA singled out algorithms based on P-256, a specific elliptic curve."
+      },
+      "tags": [
+        "encryption",
+        "NSA",
+        "cybersecurity",
+        "P-256"
+      ]
+    },
+    {
+      "id": "news-2026-12-31-14",
+      "type": "news",
+      "category": "environment",
+      "headline": "India's fertility rate at 2.0, below replacement level: NFHS-6",
+      "body": "India's Total Fertility Rate (TFR) is 2.0, below the replacement rate of 2.1, according to the National Family Health Survey-6 (2023-24), Union Health Minister J.P. Nadda told the Rajya Sabha. No expert committee has yet been set up to examine declining fertility. Bihar had the highest TFR at 2.7, while Andaman and Nicobar Islands recorded the lowest at 0.9. The government promotes birth spacing and the Mission Parivar Vikas scheme.",
+      "why_it_matters": "A fertility rate below replacement level shapes future population, workforce and health policy for the whole country.",
+      "key_fact": "India's TFR is 2.0, below replacement rate of 2.1",
+      "source_url": "https://www.thehindu.com/news/national/indias-tfr-20-as-per-nfhs-6-no-panel-set-up-on-declining-fertility-nadda/article71868311.ece",
+      "date": "2026-12-31",
+      "quiz": {
+        "q": "What is India's Total Fertility Rate according to NFHS-6?",
+        "options": [
+          "1.8",
+          "2.0",
+          "2.1",
+          "2.3"
+        ],
+        "answer": 1,
+        "explain": "The Health Minister said TFR stands at 2.0, below the replacement rate of 2.1."
+      },
+      "tags": [
+        "fertility",
+        "NFHS-6",
+        "health",
+        "population"
+      ]
+    },
+    {
+      "id": "news-2026-12-31-15",
+      "type": "news",
+      "category": "environment",
+      "headline": "Delhi claims 226 clean air days; CPCB data shows one good day",
+      "body": "The Delhi government said the city had 226 'clean air' days in 2026, but Central Pollution Control Board (CPCB) data show only one day—July 9—had 'good' AQI (48). An analyst said 163 of those days were 'moderate'. The government combined good, satisfactory and moderate days to reach 226. Environment Minister Manjinder Singh Sirsa said this was the second-best spell in 10 years after 2020.",
+      "why_it_matters": "Air quality categories matter because even 'moderate' and 'satisfactory' AQI levels carry health impacts for vulnerable people.",
+      "key_fact": "Delhi recorded one good AQI day in 2026",
+      "source_url": "https://www.thehindu.com/news/cities/Delhi/delhi-govt-claims-226-clean-air-days-only-one-good-air-day-in-2026-data/article71873648.ece",
+      "date": "2026-12-31",
+      "quiz": {
+        "q": "How many days in 2026 did Delhi have 'good' air quality as per CPCB standards?",
+        "options": [
+          "1",
+          "14",
+          "48",
+          "226"
+        ],
+        "answer": 0,
+        "explain": "CPCB data showed only July 9, with an AQI of 48, fell in the 'good' category."
+      },
+      "tags": [
+        "Delhi",
+        "air quality",
+        "CPCB",
+        "AQI"
+      ]
+    },
+    {
+      "id": "news-2026-12-31-16",
+      "type": "news",
+      "category": "environment",
+      "headline": "Delhi met WHO air quality standards on only 3 days in 2026",
+      "body": "According to a Centre for Research on Energy and Clean Air (CREA) analysis, Delhi's air quality met WHO daily guidelines on only three days between January 1 and December 25, 2026. PM2.5 compliance days rose from one in 2025 to three, but PM10 compliance fell from six to three. No day in January, February, November or December met national standards for either pollutant.",
+      "why_it_matters": "Air pollution directly affects the health of millions of Delhi residents, and this data shows that emergency measures like GRAP are not enough without year-round emission cuts.",
+      "key_fact": "Delhi met WHO air quality guidelines on 3 days in 2026",
+      "source_url": "https://www.thehindu.com/news/cities/Delhi/delhis-air-quality-met-who-standards-on-only-3-days-in-2026-crea/article71870111.ece",
+      "date": "2026-12-31",
+      "quiz": {
+        "q": "On how many days between January 1 and December 25, 2026, did Delhi's air quality meet WHO daily guidelines?",
+        "options": [
+          "One",
+          "Three",
+          "Six",
+          "Sixteen"
+        ],
+        "answer": 1,
+        "explain": "The CREA analysis found that Delhi met WHO daily air quality guidelines on only three days in that period."
+      },
+      "tags": [
+        "Delhi air pollution",
+        "WHO",
+        "CREA",
+        "PM2.5"
+      ]
+    },
+    {
+      "id": "news-2026-12-31-17",
+      "type": "news",
+      "category": "environment",
+      "headline": "Karnataka proposal to shrink wildlife sanctuary by nearly 300 sq.km",
+      "body": "A wildlife sanctuary in Karnataka, notified in 1974, faces a proposal to redraw its boundaries and reduce its area by nearly 300 sq.km. The notification put the area at about 395.6 sq.km., while the boundary enclosed around 695.6 sq.km. The Karnataka Forest Department cites this mismatch and the inclusion of unwanted areas such as a bus stand, residential layouts and commercial areas.",
+      "why_it_matters": "Protected areas safeguard tigers, elephants and other wildlife, and boundary changes can fragment habitats and weaken conservation.",
+      "key_fact": "Proposal to reduce sanctuary area by nearly 300 sq.km.",
+      "source_url": "https://www.thehindu.com/sci-tech/energy-and-environment/india-wildlife-sanctuaries-under-threat-shettihalli-kaziranga-sahyadri-melghat-pench-bor-lohit-river-basin-wild-again-2027/article71867560.ece",
+      "date": "2026-12-31",
+      "quiz": {
+        "q": "By how much area is the Karnataka wildlife sanctuary proposed to be reduced?",
+        "options": [
+          "Nearly 100 sq.km.",
+          "Nearly 200 sq.km.",
+          "Nearly 300 sq.km.",
+          "Nearly 500 sq.km."
+        ],
+        "answer": 2,
+        "explain": "The State government's proposal to redraw boundaries would shrink the sanctuary by nearly 300 sq.km."
+      },
+      "tags": [
+        "wildlife sanctuary",
+        "Karnataka",
+        "conservation",
+        "forests"
+      ]
+    },
+    {
+      "id": "news-2026-12-31-18",
+      "type": "news",
+      "category": "international",
+      "headline": "China to proceed with Brahmaputra mega dam despite concerns",
+      "body": "China is planning a mega dam on the lower reaches of the Yarlung Zangbo, or Brahmaputra River, in Tibet, capable of producing triple the electricity of the Three Gorges dam. China's 15th Five-Year Plan for renewable energy, released on July 23, 2026, called for advancing the Yarlung Zangbo Lower Reaches Hydropower Project. Fresh concerns arose after a glacial collapse along the Nepal-China border.",
+      "why_it_matters": "The Brahmaputra flows into India, so a mega dam upstream in Tibet could affect water availability and raise environmental and strategic concerns for India.",
+      "key_fact": "Yarlung Zangbo Lower Reaches Hydropower Project",
+      "source_url": "https://www.thehindu.com/news/international/china-to-proceed-with-brahmaputra-mega-dam-despite-new-concerns/article71432282.ece",
+      "date": "2026-12-31",
+      "quiz": {
+        "q": "What is the name China uses for the mega dam project on the Brahmaputra?",
+        "options": [
+          "Three Gorges Hydropower Project",
+          "Yarlung Zangbo Lower Reaches Hydropower Project",
+          "Brahmaputra Upper Reaches Dam",
+          "Tibet Renewable Energy Project"
+        ],
+        "answer": 1,
+        "explain": "China's 15th Five-Year Plan refers to the mega dam as the Yarlung Zangbo Lower Reaches Hydropower Project."
+      },
+      "tags": [
+        "Brahmaputra",
+        "China",
+        "hydropower",
+        "Tibet"
+      ]
+    },
+    {
+      "id": "news-2026-12-31-19",
+      "type": "news",
+      "category": "international",
+      "headline": "US report: China's Pakistan support and dam undercut India ties",
+      "body": "A U.S. Department of Defense annual report on China's military power, released on December 30, 2026, said Beijing's construction of a dam on the Yarlung Zangbo (Brahmaputra) river upstream from India and its support to Pakistan during the May 2025 Pahalgam crisis undercut efforts to improve ties with New Delhi. China had reduced troops along the LAC and resumed direct flights.",
+      "why_it_matters": "The report highlights that despite recent stabilisation efforts, strategic mistrust between India and China persists over territorial and water-related issues.",
+      "key_fact": "U.S. Department of Defense annual report on China's military power",
+      "source_url": "https://www.thehindu.com/news/international/chinas-support-to-pakistan-yarlung-tsangpo-dam-undercut-efforts-to-improve-ties-with-india-us-report/article71872406.ece",
+      "date": "2026-12-31",
+      "quiz": {
+        "q": "Which organisation released the annual report on China's military power mentioned in the story?",
+        "options": [
+          "U.S. Department of State",
+          "U.S. Department of Defense",
+          "United Nations",
+          "Centre for Research on Energy and Clean Air"
+        ],
+        "answer": 1,
+        "explain": "The report was released by the U.S. Department of Defense on December 30, 2026."
+      },
+      "tags": [
+        "India-China",
+        "US report",
+        "Brahmaputra",
+        "LAC"
+      ]
+    },
+    {
+      "id": "news-2026-12-31-20",
+      "type": "news",
+      "category": "international",
+      "headline": "Pavan Kapoor takes charge as India's 36th foreign secretary",
+      "body": "Career diplomat Pavan Kapoor took charge as India's 36th foreign secretary on Wednesday, succeeding Vikram Misri. A 1990-batch IFS officer, Kapoor has served as ambassador to Russia, the UAE and Israel, and as deputy national security adviser. His appointment comes as India navigates geopolitical tensions, energy and maritime trade disruptions, and major-power competition.",
+      "why_it_matters": "The foreign secretary leads India's diplomatic service, and this appointment shapes how India handles energy security, trade and strategic ties with major powers.",
+      "key_fact": "Pavan Kapoor is India's 36th foreign secretary",
+      "source_url": "https://www.livemint.com/news/pavan-kapoor-takes-over-as-foreign-secretary-as-india-navigates-geopolitical-and-trade-challenges-11798635540600.html",
+      "date": "2026-12-31",
+      "quiz": {
+        "q": "Who took charge as India's 36th foreign secretary?",
+        "options": [
+          "Vikram Misri",
+          "Pavan Kapoor",
+          "S. Jaishankar",
+          "Ajit Doval"
+        ],
+        "answer": 1,
+        "explain": "Pavan Kapoor succeeded Vikram Misri as India's 36th foreign secretary."
+      },
+      "tags": [
+        "foreign secretary",
+        "Pavan Kapoor",
+        "IFS",
+        "diplomacy"
+      ]
+    }
+  ]
+}
