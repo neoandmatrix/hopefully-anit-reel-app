@@ -1,0 +1,557 @@
+{
+  "date": "2027-01-01",
+  "cards": [
+    {
+      "id": "news-2027-01-01-01",
+      "type": "news",
+      "category": "polity",
+      "headline": "GST amendment laws get Presidential assent, scrap arrest powers",
+      "body": "Three GST amendment bills passed in the Winter Session received Presidential assent on December 31, 2026. The laws scrap tax officers' arrest powers, raise the prosecution threshold to ₹5 crore and set a ₹10,000 minimum for show cause notices. They also cut the general penalty from ₹25,000 to ₹10,000. CGST and UT GST changes take effect from April 1, 2027, and IGST changes from January 1.",
+      "why_it_matters": "These changes decriminalise many GST offences, reducing the fear of arrest and heavy penalties for ordinary taxpayers and small businesses.",
+      "key_fact": "GST prosecution threshold raised to ₹5 crore",
+      "source_url": "https://www.thehindu.com/news/national/gst-legislation-gets-presidential-assent-scraps-arrest-powers-of-tax-officers/article71879209.ece",
+      "date": "2027-01-01",
+      "quiz": {
+        "q": "What is the new prosecution threshold for GST offences under the amended laws?",
+        "options": [
+          "₹1 crore",
+          "₹2 crore",
+          "₹5 crore",
+          "₹10 crore"
+        ],
+        "answer": 2,
+        "explain": "The amendment bills raise the prosecution threshold under GST to ₹5 crore."
+      },
+      "tags": [
+        "GST",
+        "tax reform",
+        "Parliament",
+        "decriminalisation"
+      ]
+    },
+    {
+      "id": "news-2027-01-01-02",
+      "type": "news",
+      "category": "polity",
+      "headline": "Railways (Amendment) Act, 2026 receives Presidential assent",
+      "body": "President Droupadi Murmu gave assent to the Railways (Amendment) Act, 2026 on December 31, 2026. It amends the Railways Act, 1989 and the National Investigation Agency Act, 2008. The law sets a framework for high-speed rail and empowers the RPF to impose civil penalties for offences like stone-pelting and stealing linen. It also lets the NIA investigate train sabotage cases.",
+      "why_it_matters": "The law brings train sabotage under NIA purview and allows quicker penalties for vandalism, affecting daily rail passengers' safety and amenities.",
+      "key_fact": "Railways (Amendment) Act, 2026 amends Railways Act, 1989",
+      "source_url": "https://www.thehindu.com/news/national/railways-amendment-act-gets-presidential-assent/article71877824.ece",
+      "date": "2027-01-01",
+      "quiz": {
+        "q": "Which existing law does the Railways (Amendment) Act, 2026 amend?",
+        "options": [
+          "Railways Act, 1989",
+          "Railways Act, 1950",
+          "Metro Railways Act, 2002",
+          "Indian Railways Act, 1890"
+        ],
+        "answer": 0,
+        "explain": "The Act further amends the Railways Act, 1989 and the NIA Act, 2008."
+      },
+      "tags": [
+        "Railways",
+        "NIA",
+        "RPF",
+        "Parliament"
+      ]
+    },
+    {
+      "id": "news-2027-01-01-03",
+      "type": "news",
+      "category": "polity",
+      "headline": "Anti-Doping amendment becomes law, PED supply criminalised",
+      "body": "President Droupadi Murmu gave assent on December 31, 2026 to the National Anti-Doping (Amendment) Act, 2026. It criminalises the supply and trafficking of banned performance-enhancing drugs, with jail terms of five to 10 years and fines of ₹2 lakh to ₹5 lakh. Athletes remain governed by sports laws, not criminal provisions. The Bill was passed by Rajya Sabha on December 23 and Lok Sabha on December 29.",
+      "why_it_matters": "India has topped WADA's list of dope offenders among major countries, and this law aims to curb doping networks as the country bids to host the 2036 Olympics.",
+      "key_fact": "Up to 10 years' jail for supplying banned PEDs",
+      "source_url": "https://www.thehindu.com/news/national/president-gives-assent-to-national-anti-doping-amendment-bill-supply-of-peds-criminalised/article71878956.ece",
+      "date": "2027-01-01",
+      "quiz": {
+        "q": "What is the maximum jail term for supplying banned performance-enhancing drugs under the new Act?",
+        "options": [
+          "3 years",
+          "5 years",
+          "7 years",
+          "10 years"
+        ],
+        "answer": 3,
+        "explain": "The Act provides jail terms from five to 10 years for suppliers and traffickers, with the maximum for smuggling to minors."
+      },
+      "tags": [
+        "anti-doping",
+        "sports",
+        "NADA",
+        "Parliament"
+      ]
+    },
+    {
+      "id": "news-2027-01-01-04",
+      "type": "news",
+      "category": "polity",
+      "headline": "Delimitation Commission constituted under Delimitation Act, 2026",
+      "body": "Former Supreme Court judge Satish Chandra Sharma took charge as Chairperson of the Delimitation Commission, with CEC Gyanesh Kumar and State Election Commissioners as ex officio members. The Commission was constituted under the Delimitation Act, 2026, with a two-year tenure. It will readjust Lok Sabha and assembly seats, with the number of Lok Sabha seats increased to 815 for states and 35 for Union Territories.",
+      "why_it_matters": "Delimitation redraws constituency boundaries and seat allocations, which directly shapes how many MPs each state sends to Parliament.",
+      "key_fact": "Lok Sabha seats increased to 815 for states",
+      "source_url": "https://www.livemint.com/news/india/what-will-delimitation-commission-do-who-are-the-members-and-whats-the-controversy-explained-11798785896856.html",
+      "date": "2027-01-01",
+      "quiz": {
+        "q": "What is the new total number of Lok Sabha seats for states under the 2026 laws?",
+        "options": [
+          "543",
+          "750",
+          "815",
+          "850"
+        ],
+        "answer": 2,
+        "explain": "The laws increase Lok Sabha seats from states to 815 and from Union Territories to 35."
+      },
+      "tags": [
+        "Delimitation",
+        "Lok Sabha",
+        "Election Commission",
+        "women's reservation"
+      ]
+    },
+    {
+      "id": "news-2027-01-01-05",
+      "type": "news",
+      "category": "economy",
+      "headline": "Revised GDP series shows 11.9% growth in FY22, 10.6% in FY23",
+      "body": "MoSPI released revised back-series national accounts data with 2022-23 as the new base year. GDP growth is now estimated at 11.9% in FY22 and 10.6% in FY23, up from 9.7% and 7.6% earlier. The FY21 contraction was revised to 4.1% from 5.8%. The new series provides historical estimates aligned with the methodology adopted in February 2026.",
+      "why_it_matters": "GDP figures shape how the economy's performance is judged, so revisions to past growth affect assessments of the pandemic recovery and government policy.",
+      "key_fact": "New GDP base year is 2022-23",
+      "source_url": "https://www.livemint.com/economy/india-gdp-growth-new-back-series-indian-economy-11798720875405.html",
+      "date": "2027-01-01",
+      "quiz": {
+        "q": "What is the new base year for India's national accounts GDP series?",
+        "options": [
+          "2011-12",
+          "2017-18",
+          "2022-23",
+          "2023-24"
+        ],
+        "answer": 2,
+        "explain": "MoSPI aligned the back-series with the new 2022-23 base year series released in February 2026."
+      },
+      "tags": [
+        "GDP",
+        "MoSPI",
+        "economy",
+        "statistics"
+      ]
+    },
+    {
+      "id": "news-2027-01-01-06",
+      "type": "news",
+      "category": "economy",
+      "headline": "Fiscal deficit hits 63.2% of FY27 target by November",
+      "body": "India's fiscal deficit reached ₹10.71 trillion, or 63.2% of the full-year budget estimate, at the end of November, Controller General of Accounts data show. This is higher than 62.3% in the same period last year. The Centre has budgeted a deficit of ₹16.96 trillion, or 4.3% of GDP, for FY27, with higher subsidy spending and moderate revenue growth adding pressure.",
+      "why_it_matters": "The fiscal deficit measures how much the government borrows beyond its income, so higher-than-planned borrowing can affect interest costs and the wider economy.",
+      "key_fact": "FY27 fiscal deficit target: 4.3% of GDP",
+      "source_url": "https://www.livemint.com/economy/india-fiscal-deficit-november-revenue-receipts-subsidy-spending-government-finances-11798698634916.html",
+      "date": "2027-01-01",
+      "quiz": {
+        "q": "What fiscal deficit has the Centre budgeted for FY27?",
+        "options": [
+          "4.3% of GDP",
+          "5.9% of GDP",
+          "3.5% of GDP",
+          "6.4% of GDP"
+        ],
+        "answer": 0,
+        "explain": "The Centre has budgeted a fiscal deficit of ₹16.96 trillion, or 4.3% of GDP, for FY27."
+      },
+      "tags": [
+        "fiscal deficit",
+        "economy",
+        "budget",
+        "CGA"
+      ]
+    },
+    {
+      "id": "news-2027-01-01-07",
+      "type": "news",
+      "category": "economy",
+      "headline": "PM Modi to hand out 71,000 appointment letters on January 2",
+      "body": "Prime Minister Narendra Modi will distribute appointment letters to over 71,000 newly recruited youth at the 21st Rozgar Mela on Saturday, January 2, across about 250 locations. Recruits will join Central Government ministries and departments such as Railways, Posts, banking, taxation and security forces. Incentives of about ₹3,900 crore will be given under the PM-VBRY employment scheme.",
+      "why_it_matters": "Rozgar Mela appointment letters mark formal government jobs for selected candidates, while the PM-VBRY scheme offers incentives for first-time formal employment.",
+      "key_fact": "21st Rozgar Mela: over 71,000 appointment letters",
+      "source_url": "https://www.livemint.com/news/india/99446-crore-scheme-3-5-crore-jobs-pm-modi-to-distribute-71-000-appointment-letters-on-jan-2-check-venues-timings-11798786867584.html",
+      "date": "2027-01-01",
+      "quiz": {
+        "q": "Which edition of the Rozgar Mela will be held on January 2?",
+        "options": [
+          "21st",
+          "15th",
+          "10th",
+          "25th"
+        ],
+        "answer": 0,
+        "explain": "The article states that the 21st Rozgar Mela will take place on Saturday, January 2."
+      },
+      "tags": [
+        "Rozgar Mela",
+        "employment",
+        "government jobs"
+      ]
+    },
+    {
+      "id": "news-2027-01-01-08",
+      "type": "news",
+      "category": "economy",
+      "headline": "Duty cuts under India's FTAs with UK, Australia, New Zealand from Jan 1",
+      "body": "Customs duty cuts under India's free trade agreements with the UK, Australia and New Zealand take effect on 1 January 2027, a government notification said. The changes are part of phased tariff liberalisation, not fresh unilateral cuts, and apply only to goods meeting rules of origin. Under the India-UK CETA, duty on specified Scotch and blended whisky lines falls to 71.1% from 75%.",
+      "why_it_matters": "Lower duties on imported goods such as whisky, wine, cars and food products can reduce retail prices while increasing competition for domestic producers.",
+      "key_fact": "India-UK CETA second-year tariff cuts from 1 January 2027",
+      "source_url": "https://www.livemint.com/economy/scheduled-tariff-concessions-under-uk-australia-and-nz-trade-pacts-take-effect-from-january-1-alcohol-cars-in-focus-11798728180475.html",
+      "date": "2027-01-01",
+      "quiz": {
+        "q": "Under which agreement do the specified Scotch and blended whisky duty cuts fall?",
+        "options": [
+          "India-UK CETA",
+          "India-Australia ECTA",
+          "India-New Zealand FTA",
+          "RCEP agreement"
+        ],
+        "answer": 0,
+        "explain": "The duty reduction on specified spirit lines is part of the India-UK Comprehensive Economic and Trade Agreement (CETA)."
+      },
+      "tags": [
+        "FTA",
+        "customs duty",
+        "trade",
+        "India-UK CETA"
+      ]
+    },
+    {
+      "id": "news-2027-01-01-09",
+      "type": "news",
+      "category": "environment",
+      "headline": "Government notifies GHG emission intensity targets for iron and steel sector",
+      "body": "The government has notified greenhouse gas emission intensity targets for the iron and steel sector under the Carbon Credit Trading Scheme. A 29 December 2026 notification brings 255 obligated entities in the sector under the compliance mechanism of the Indian Carbon Market. With this, the compliance mechanism now covers 745 obligated entities across the country's most emission-intensive industries.",
+      "why_it_matters": "The Carbon Credit Trading Scheme puts a price on excess emissions, encouraging heavy industries to cut emissions per unit of production as India moves towards its net-zero goals.",
+      "key_fact": "Carbon Credit Trading Scheme compliance now covers 745 entities",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358063",
+      "date": "2027-01-01",
+      "quiz": {
+        "q": "How many obligated entities in total does the Indian Carbon Market compliance mechanism cover after the iron and steel addition?",
+        "options": [
+          "745",
+          "282",
+          "208",
+          "255"
+        ],
+        "answer": 0,
+        "explain": "With 255 iron and steel entities added, the compliance mechanism covers a total of 745 obligated entities."
+      },
+      "tags": [
+        "carbon market",
+        "steel",
+        "climate",
+        "CCTS"
+      ]
+    },
+    {
+      "id": "news-2027-01-01-10",
+      "type": "news",
+      "category": "environment",
+      "headline": "Delhi's average AQI in 2026 at 187, lowest since 2018 barring 2020",
+      "body": "Delhi recorded an average AQI of 187 in 2026, the lowest since 2018 excluding the Covid year 2020, when it was 185, according to the Commission for Air Quality Management. Only two days fell in the severe to severe-plus category, the lowest since 2018. Monthly averages for October, November and December were 166, 299 and 270 respectively.",
+      "why_it_matters": "Air quality directly affects the health of millions in Delhi-NCR, and the AQI is the standard index used to communicate daily pollution levels to the public.",
+      "key_fact": "Delhi average AQI 2026: 187",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357893",
+      "date": "2027-01-01",
+      "quiz": {
+        "q": "What was Delhi's average AQI in 2026?",
+        "options": [
+          "187",
+          "185",
+          "166",
+          "299"
+        ],
+        "answer": 0,
+        "explain": "The article states that Delhi's average AQI in 2026 was recorded at 187."
+      },
+      "tags": [
+        "air quality",
+        "Delhi",
+        "AQI",
+        "pollution"
+      ]
+    },
+    {
+      "id": "news-2027-01-01-11",
+      "type": "news",
+      "category": "environment",
+      "headline": "Report urges India to centre clean air policy on public health",
+      "body": "A new report by the Sustainable Futures Collaborative argues that India must rethink its air pollution strategy by putting public health at the centre of national policy. With no successor to the National Clean Air Programme announced yet, the authors see an opportunity to design an NCAP 2.0. They say the next phase should focus on exposure to fine particulate matter (PM2.5), linked to over two million deaths a year in India, rather than only PM10 reductions.",
+      "why_it_matters": "Air pollution affects every Indian's health, and focusing on PM2.5 exposure could bring sharper health benefits than tracking coarse particles alone.",
+      "key_fact": "PM2.5 linked to over two million deaths annually in India",
+      "source_url": "https://www.thehindu.com/sci-tech/health/india-needs-a-clean-air-programme-that-puts-public-health-first-says-new-report/article71875782.ece",
+      "date": "2027-01-01",
+      "quiz": {
+        "q": "According to the report, which pollutant should the next phase of India's clean air policy prioritise?",
+        "options": [
+          "PM10",
+          "PM2.5",
+          "Nitrogen dioxide",
+          "Sulphur dioxide"
+        ],
+        "answer": 1,
+        "explain": "The report says the next NCAP phase should move beyond PM10 and prioritise exposure to fine particulate matter, PM2.5."
+      },
+      "tags": [
+        "air pollution",
+        "NCAP",
+        "public health",
+        "PM2.5"
+      ]
+    },
+    {
+      "id": "news-2027-01-01-12",
+      "type": "news",
+      "category": "states",
+      "headline": "Army teams reach avalanche-hit Gurez village after 10-hour trek",
+      "body": "Eight Army teams reached Gund Gul Sheikh village in Jammu and Kashmir's Gurez sector after trekking about 10 hours, setting up a medical camp and joining locals in search and rescue. At least 31 people were killed and 25 are missing after a massive avalanche along the Line of Control. The IAF airlifted NDRF personnel and relief supplies; one child was rescued alive.",
+      "why_it_matters": "It shows how remote, snowbound border villages depend on Army and NDRF rescue efforts and local alerts when telecom links fail.",
+      "key_fact": "31 dead, 25 missing in Gurez avalanche",
+      "source_url": "https://www.thehindu.com/news/national/jammu-and-kashmir/avalanche-in-gurez-rescue-operations-gund-gul-sheikh-village-january-1-2027/article71879022.ece",
+      "date": "2027-01-01",
+      "quiz": {
+        "q": "How many people were killed in the avalanche at Gund Gul Sheikh village, according to officials?",
+        "options": [
+          "21",
+          "25",
+          "31",
+          "40"
+        ],
+        "answer": 2,
+        "explain": "Officials said at least 31 people were killed and 25 were still missing."
+      },
+      "tags": [
+        "avalanche",
+        "Gurez",
+        "Army",
+        "rescue"
+      ]
+    },
+    {
+      "id": "news-2027-01-01-13",
+      "type": "news",
+      "category": "states",
+      "headline": "Tamil Nadu CM seeks ₹8,000 crore Central aid for drought relief",
+      "body": "Tamil Nadu Chief Minister C. Joseph Vijay wrote to Prime Minister Narendra Modi seeking advance release of ₹8,000 crore in Central assistance for drought relief across all 38 districts. He sought about ₹4,000 crore each for drinking water and crop losses, release of ₹1,228.5 crore due under the SDRF, and an Inter-Ministerial Central Team visit. He also sought raising rural employment under VB-G RAM G from 125 to 175 days.",
+      "why_it_matters": "Drought relief in one of India's largest states depends on Central funds and SDRF releases, which directly affect drinking water, farmers and rural jobs.",
+      "key_fact": "₹8,000 crore sought in first phase",
+      "source_url": "https://www.thehindu.com/news/national/tamil-nadu/tn-drought-relief-cm-vijay-writes-to-pm-modi-seeking-8000-crore-central-aid-in-first-phase/article71879048.ece",
+      "date": "2027-01-01",
+      "quiz": {
+        "q": "How much Central assistance did Tamil Nadu seek in the first phase of drought relief?",
+        "options": [
+          "₹1,228.5 crore",
+          "₹4,000 crore",
+          "₹8,000 crore",
+          "₹10,000 crore"
+        ],
+        "answer": 2,
+        "explain": "The Chief Minister sought advance release of ₹8,000 crore in Central assistance in the first phase."
+      },
+      "tags": [
+        "Tamil Nadu",
+        "drought",
+        "SDRF",
+        "relief"
+      ]
+    },
+    {
+      "id": "news-2027-01-01-14",
+      "type": "news",
+      "category": "states",
+      "headline": "Maharashtra Census 2027 self-registration opens from January 10",
+      "body": "Maharashtra will begin Census 2027 self-registration through its website on January 10, 2027, allowing families to submit details until January 24. Enumerators will visit homes from January 25 to February 28 to verify data, with March 1, 2027, set as the reference date. The 40-question schedule covers age, religion, caste, disability, literacy, education, occupation and unemployment details.",
+      "why_it_matters": "Census data underpins everything from welfare schemes and constituency delimitation to policy planning, so household participation matters to every citizen.",
+      "key_fact": "Census 2027 reference date: March 1, 2027",
+      "source_url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-census-2027-self-registration-from-january-10-enumerator-visits-from-january-25/article71875943.ece",
+      "date": "2027-01-01",
+      "quiz": {
+        "q": "What is the reference date for enumeration in Census 2027 in Maharashtra?",
+        "options": [
+          "January 1, 2027",
+          "January 10, 2027",
+          "February 28, 2027",
+          "March 1, 2027"
+        ],
+        "answer": 3,
+        "explain": "The Census Directorate set March 1, 2027, at 12:00 AM as the date of reference for enumeration."
+      },
+      "tags": [
+        "Census 2027",
+        "Maharashtra",
+        "self-enumeration"
+      ]
+    },
+    {
+      "id": "news-2027-01-01-15",
+      "type": "news",
+      "category": "states",
+      "headline": "Tamil Nadu to upgrade 10 model schools as Kamarajar Schools of Excellence",
+      "body": "Tamil Nadu has sanctioned ₹555 crore to establish Perunthalaivar Kamarajar Schools of Excellence in 10 districts in the first phase, with ₹125 crore allocated for 2026-27. Ten of the State's 38 government model schools will be upgraded with permanent buildings, hostels for 360 boys and 360 girls, a playground and facilities for Classes IX to XII. The districts include Chengalpattu, Vellore, Erode and Theni.",
+      "why_it_matters": "Upgrading government model schools with hostels and modern facilities aims to give rural students in Classes IX to XII access to better secondary education.",
+      "key_fact": "₹555 crore sanctioned for 10 schools in first phase",
+      "source_url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-model-schools-in-10-districts-to-be-upgraded-as-perunthalaivar-kamarajar-school-of-excellence/article71879285.ece",
+      "date": "2027-01-01",
+      "quiz": {
+        "q": "How many government model schools will be upgraded in the first phase of the Kamarajar Schools of Excellence initiative?",
+        "options": [
+          "5",
+          "10",
+          "20",
+          "38"
+        ],
+        "answer": 1,
+        "explain": "The first phase will upgrade 10 of the State's 38 government model schools."
+      },
+      "tags": [
+        "Tamil Nadu",
+        "education",
+        "government schools"
+      ]
+    },
+    {
+      "id": "news-2027-01-01-16",
+      "type": "news",
+      "category": "states",
+      "headline": "Ashim Kumar Ghosh removed as Haryana Governor, Kataria takes charge",
+      "body": "Rashtrapati Bhavan announced on December 31, 2026 that President Droupadi Murmu directed Ashim Kumar Ghosh to cease holding office as Haryana Governor with immediate effect, less than 18 months after he took charge in July 2025. Punjab Governor Gulab Chand Kataria will discharge the additional functions of Haryana Governor. No reason for the removal was officially disclosed.",
+      "why_it_matters": "It is a reminder that governors hold office during the pleasure of the President and have no assured five-year tenure, which shapes how constitutional appointments work.",
+      "key_fact": "Ashim Kumar Ghosh removed as Haryana Governor; Gulab Chand Kataria given charge",
+      "source_url": "https://www.livemint.com/news/india/who-is-ashim-kumar-ghosh-why-he-was-removed-as-haryana-governor-less-than-18-months-into-his-tenure-11798716465049.html",
+      "date": "2027-01-01",
+      "quiz": {
+        "q": "Who was appointed to discharge the functions of Haryana Governor after Ashim Kumar Ghosh's removal?",
+        "options": [
+          "Gulab Chand Kataria",
+          "Droupadi Murmu",
+          "Aparesh Kumar Singh",
+          "Hukmi Chand"
+        ],
+        "answer": 0,
+        "explain": "Rashtrapati Bhavan named Punjab Governor Gulab Chand Kataria to take over the additional responsibility."
+      },
+      "tags": [
+        "Haryana",
+        "Governor",
+        "Rashtrapati Bhavan"
+      ]
+    },
+    {
+      "id": "news-2027-01-01-17",
+      "type": "news",
+      "category": "polity",
+      "headline": "Justice P Sam Koshy appointed Chief Justice of Delhi High Court",
+      "body": "The central government notified the appointment of Telangana High Court judge Justice P Sam Koshy as Chief Justice of the Delhi High Court, announced by Union Law Minister Arjun Ram Meghwal. The Supreme Court Collegium recommended him on October 26. Born on April 30, 1967, Koshy practised in Madhya Pradesh and Chhattisgarh before being appointed an additional judge there in 2013, and was transferred to Telangana in 2023.",
+      "why_it_matters": "The Delhi High Court Chief Justice's post had fallen vacant after Justice Devendra Kumar Upadhyaya's elevation to the Supreme Court, so this fills a key judicial leadership role.",
+      "key_fact": "Justice P Sam Koshy is the new Chief Justice of the Delhi High Court",
+      "source_url": "https://www.livemint.com/news/india/who-is-justice-p-sam-koshy-meet-the-new-chief-justice-of-delhi-high-court-know-about-his-career-education-11798772099660.html",
+      "date": "2027-01-01",
+      "quiz": {
+        "q": "Which high court was Justice P Sam Koshy serving as a judge before his Delhi High Court appointment?",
+        "options": [
+          "Chhattisgarh High Court",
+          "Telangana High Court",
+          "Madhya Pradesh High Court",
+          "Punjab and Haryana High Court"
+        ],
+        "answer": 1,
+        "explain": "He was serving as a judge of the Telangana High Court before being notified to the Delhi High Court."
+      },
+      "tags": [
+        "Judiciary",
+        "Delhi High Court",
+        "Appointments"
+      ]
+    },
+    {
+      "id": "news-2027-01-01-18",
+      "type": "news",
+      "category": "polity",
+      "headline": "2027 to see Presidential poll, seven Assembly elections and first digital census",
+      "body": "India in 2027 will hold the Presidential election to choose Droupadi Murmu's successor, Assembly polls in seven States including Uttar Pradesh, Punjab and Gujarat, and its first fully digital census. The census's Population Enumeration phase begins January 10, with door-to-door enumeration from January 25 to February 28. It includes 40 questions, among them 13 new ones, and independent India's first caste enumeration.",
+      "why_it_matters": "Assembly and Presidential elections decide who governs States and the country's highest office, while the census data will shape welfare policy and representation for years.",
+      "key_fact": "Census 2027: India's first fully digital census and first caste enumeration",
+      "source_url": "https://www.thehindu.com/news/national/major-upcoming-events-in-2027-indian-presidential-election-state-assembly-census/article71803819.ece",
+      "date": "2027-01-01",
+      "quiz": {
+        "q": "What is notable about the second phase of Census 2027?",
+        "options": [
+          "It is India's first census conducted only in urban areas",
+          "It is Independent India's first caste enumeration",
+          "It replaces the decennial census with a survey",
+          "It excludes questions on religion"
+        ],
+        "answer": 1,
+        "explain": "The article states that Census 2027 includes Independent India's first caste enumeration, with an open caste column for non-SC/ST respondents."
+      },
+      "tags": [
+        "Elections 2027",
+        "Census",
+        "Caste"
+      ]
+    },
+    {
+      "id": "news-2027-01-01-19",
+      "type": "news",
+      "category": "international",
+      "headline": "Families of Indians trapped in Russian military protest at Ramlila Maidan",
+      "body": "Family members of Indians who travelled to Russia for jobs but are now missing or caught up in the Russia-Ukraine war gathered at Ramlila Maidan in Delhi for a three-day protest from January 1 to 3, 2027. They demanded the Centre secure their release, withdraw those in combat zones, and act against misleading overseas employment offers that allegedly lured them into the Russian military.",
+      "why_it_matters": "It highlights how fraudulent overseas recruitment can put ordinary Indian job-seekers in danger abroad, making government protection and awareness critical.",
+      "key_fact": "Three-day Ramlila Maidan protest for Indians trapped in Russian military",
+      "source_url": "https://www.thehindu.com/news/cities/Delhi/families-of-indians-trapped-in-russian-military-service-protest-at-ramlila-maidan-seek-safe-return-of-loved-ones/article71879187.ece",
+      "date": "2027-01-01",
+      "quiz": {
+        "q": "What do the protesters say lured some Indians into the Russian military?",
+        "options": [
+          "Government labour schemes",
+          "Misleading overseas employment offers",
+          "Student exchange programmes",
+          "Tourist visa agencies"
+        ],
+        "answer": 1,
+        "explain": "The protesters called for action against misleading overseas employment offers that allegedly led to recruitment into the Russian military."
+      },
+      "tags": [
+        "Russia",
+        "Overseas jobs",
+        "Protest"
+      ]
+    },
+    {
+      "id": "news-2027-01-01-20",
+      "type": "news",
+      "category": "economy",
+      "headline": "USTR Greer counts India interim trade talks among 2026 wins",
+      "body": "U.S. Trade Representative Jamieson Greer listed the substantial conclusion of interim bilateral trade agreement negotiations with India among the concrete wins of 2026 for President Donald Trump's America First Trade Policy. PM Narendra Modi and Trump announced the conclusion on the sidelines of the G20 summit in Miami on December 14. The deal aims to double bilateral trade to $500 billion by 2030.",
+      "why_it_matters": "A trade deal between India and the United States affects tariffs, exports and jobs in sectors like textiles, agriculture and manufacturing.",
+      "key_fact": "India-U.S. interim trade deal targets $500 billion bilateral trade by 2030",
+      "source_url": "https://www.thehindu.com/news/national/ustr-greer-lists-trade-deal-with-india-among-concrete-wins-in-2026/article71878862.ece",
+      "date": "2027-01-01",
+      "quiz": {
+        "q": "What bilateral trade target does the India-U.S. trade deal aim for by 2030?",
+        "options": [
+          "$100 billion",
+          "$250 billion",
+          "$500 billion",
+          "$1 trillion"
+        ],
+        "answer": 2,
+        "explain": "The article says the deal aims to double bilateral trade to $500 billion by 2030."
+      },
+      "tags": [
+        "India-US trade",
+        "USTR",
+        "Economy"
+      ]
+    }
+  ]
+}
