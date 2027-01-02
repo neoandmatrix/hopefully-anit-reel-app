@@ -1,0 +1,555 @@
+{
+  "date": "2027-01-02",
+  "cards": [
+    {
+      "id": "news-2027-01-02-01",
+      "type": "news",
+      "category": "international",
+      "headline": "U.S.-Israel strikes Iran kill 13; PM Modi chairs security meeting",
+      "body": "U.S. and Israeli airstrikes on Iran killed at least 13 people, including former nuclear negotiator Saeed Jalili, according to state television. Iran's Revolutionary Guards said they attacked U.S. bases in four Gulf countries and Israel's Defence Ministry in response. The U.S. dropped a GBU-43 'mother of all bombs' on an IRGC-used island. PM Modi will chair a Cabinet Committee on Security meeting to review the conflict's impact on India.",
+      "why_it_matters": "The conflict in West Asia can affect global energy security, trade and the safety of Indians in the region, which is why India's top security panel is reviewing it.",
+      "key_fact": "Cabinet Committee on Security reviews national security",
+      "source_url": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
+      "date": "2027-01-02",
+      "quiz": {
+        "q": "Which body will meet under PM Modi to review the West Asia conflict?",
+        "options": [
+          "Cabinet Committee on Security",
+          "GST Council",
+          "National Security Advisory Board",
+          "Defence Acquisition Council"
+        ],
+        "answer": 0,
+        "explain": "The article states that PM Modi will chair a meeting of the Cabinet Committee on Security to review the situation."
+      },
+      "tags": [
+        "Iran",
+        "West Asia",
+        "National Security"
+      ]
+    },
+    {
+      "id": "news-2027-01-02-02",
+      "type": "news",
+      "category": "economy",
+      "headline": "Gross GST collections rise 24% to ₹2.16 lakh crore in December",
+      "body": "The Centre's gross Goods and Services Tax (GST) collections grew 24% in December 2026 to ₹2.16 lakh crore, data released on January 1, 2027 showed. Net GST revenue stood at a four-month low of ₹1.75 lakh crore due to a 44% increase in refunds. Revenue from imports grew 38.3%, while domestic transactions grew 17.9%. Tax experts said the revenue buoyancy gives fiscal comfort ahead of the Union Budget.",
+      "why_it_matters": "GST is a major source of government revenue, and its growth reflects economic activity and the government's ability to fund public spending.",
+      "key_fact": "Gross GST collections: ₹2.16 lakh crore in December 2026",
+      "source_url": "https://www.thehindu.com/business/Economy/gst-collections-december-data/article71879452.ece",
+      "date": "2027-01-02",
+      "quiz": {
+        "q": "What were the gross GST collections in December 2026?",
+        "options": [
+          "₹1.75 lakh crore",
+          "₹2.16 lakh crore",
+          "₹2.50 lakh crore",
+          "₹1.50 lakh crore"
+        ],
+        "answer": 1,
+        "explain": "The article states that gross GST collections grew 24% to ₹2.16 lakh crore in December 2026."
+      },
+      "tags": [
+        "GST",
+        "Economy",
+        "Taxation"
+      ]
+    },
+    {
+      "id": "news-2027-01-02-03",
+      "type": "news",
+      "category": "economy",
+      "headline": "India's forex reserves rise $1.56 billion to $702.43 billion",
+      "body": "India's foreign exchange reserves increased by $1.56 billion to $702.429 billion in the week ended December 25, 2026, the RBI said on January 1, 2027. Foreign currency assets rose $3.621 billion to $588.25 billion, while gold reserves fell $2.026 billion to $91.264 billion. The reserves had touched an all-time high of $785.706 billion in September 2026 but have declined since.",
+      "why_it_matters": "Forex reserves help India cover imports and stabilise the rupee, so their level is a key indicator of external economic strength.",
+      "key_fact": "Forex reserves: $702.43 billion",
+      "source_url": "https://www.thehindu.com/business/Economy/indias-forex-kitty-jumps-156-bn-to-70243-bn/article71880456.ece",
+      "date": "2027-01-02",
+      "quiz": {
+        "q": "What was the level of India's forex reserves in the week ended December 25, 2026?",
+        "options": [
+          "$785.706 billion",
+          "$700.869 billion",
+          "$702.429 billion",
+          "$588.25 billion"
+        ],
+        "answer": 2,
+        "explain": "The RBI reported that reserves jumped $1.56 billion to $702.429 billion during the week ended December 25, 2026."
+      },
+      "tags": [
+        "Forex",
+        "RBI",
+        "Economy"
+      ]
+    },
+    {
+      "id": "news-2027-01-02-04",
+      "type": "news",
+      "category": "economy",
+      "headline": "RBI to issue ₹10 and ₹20 notes with enhanced security features",
+      "body": "The Reserve Bank of India announced on January 1, 2027 that it will issue ₹10 and ₹20 banknotes with enhanced security features. These include a clearer Mahatma Gandhi watermark and three-coloured UV-fluorescent security fibres instead of two. The notes will also be slightly thicker for durability. All earlier ₹10 and ₹20 notes remain legal tender.",
+      "why_it_matters": "Currency notes are used daily, and stronger security features help reduce counterfeiting and keep public trust in cash.",
+      "key_fact": "RBI issues ₹10 and ₹20 notes with three-coloured UV fibres",
+      "source_url": "https://www.thehindu.com/business/Economy/rbi-to-issue-10-and-20-denomination-notes-with-enhanced-security-features/article71879918.ece",
+      "date": "2027-01-02",
+      "quiz": {
+        "q": "What is one new security feature on the upcoming ₹10 and ₹20 notes?",
+        "options": [
+          "A holographic strip",
+          "Three-coloured UV-fluorescent security fibres",
+          "A polymer window",
+          "A microchip"
+        ],
+        "answer": 1,
+        "explain": "The RBI said the new notes will have three-coloured UV-fluorescent security fibres instead of the existing two-coloured ones."
+      },
+      "tags": [
+        "RBI",
+        "Currency",
+        "Banknotes"
+      ]
+    },
+    {
+      "id": "news-2027-01-02-05",
+      "type": "news",
+      "category": "geography",
+      "headline": "Kashmir avalanches kill 72; 10 missing as rescue continues",
+      "body": "The death toll from avalanches across Jammu and Kashmir and Ladakh has risen to 72, with 10 people still missing. Rescue teams are working through heavy snow and difficult terrain to reach isolated villages in Bandipora's Gurez Valley. Chief Minister Omar Abdullah said communication failures delayed news of an avalanche in Gund Gul Sheikh village for nearly three days. The Army and IAF have evacuated 120 civilians.",
+      "why_it_matters": "Avalanches are a recurring winter hazard in Himalayan regions, and timely communication and mitigation are vital for saving lives in remote villages.",
+      "key_fact": "72 deaths from avalanches in Jammu and Kashmir and Ladakh",
+      "source_url": "https://www.thehindu.com/videos/kashmir-avalanche-death-toll-72-10-missing-as-rescue-operations-continue/article71882744.ece",
+      "date": "2027-01-02",
+      "quiz": {
+        "q": "What is the death toll from the avalanches in Jammu and Kashmir and Ladakh?",
+        "options": [
+          "60",
+          "72",
+          "80",
+          "120"
+        ],
+        "answer": 1,
+        "explain": "The article states that the death toll from a series of avalanches has risen to 72, with 10 people still missing."
+      },
+      "tags": [
+        "Kashmir",
+        "Avalanche",
+        "Disaster"
+      ]
+    },
+    {
+      "id": "news-2027-01-02-06",
+      "type": "news",
+      "category": "environment",
+      "headline": "Five cheetah cubs born at Kuno on New Year's Day",
+      "body": "Union Environment Minister Bhupendra Yadav announced that seven-year-old female cheetah Veera gave birth to five cubs at Madhya Pradesh's Kuno National Park on the first day of 2027. It is her second litter. With these births, India's total cheetah population has reached 68, including 49 cheetahs born in India, marking another milestone for Project Cheetah.",
+      "why_it_matters": "Project Cheetah aims to reintroduce cheetahs to India, and a growing population of Indian-born cubs indicates the animals are breeding successfully in the wild.",
+      "key_fact": "India's cheetah population reaches 68, including 49 Indian-born",
+      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358309",
+      "date": "2027-01-02",
+      "quiz": {
+        "q": "As per the article, what is India's total cheetah population after Veera's five cubs were born?",
+        "options": [
+          "49",
+          "58",
+          "68",
+          "73"
+        ],
+        "answer": 2,
+        "explain": "The article states the total cheetah population in India has now reached 68, including 49 Indian-born cheetahs."
+      },
+      "tags": [
+        "Project Cheetah",
+        "Kuno National Park",
+        "Wildlife",
+        "Conservation"
+      ]
+    },
+    {
+      "id": "news-2027-01-02-07",
+      "type": "news",
+      "category": "states",
+      "headline": "Justice M.S. Ramachandra Rao transferred as Karnataka High Court Chief Justice",
+      "body": "Justice M.S. Ramachandra Rao, who was serving as Chief Justice of the High Court of Tripura, has been transferred to become Chief Justice of the High Court of Karnataka. The incumbent Karnataka Chief Justice, Justice Vibhu Bakhru, has in turn been transferred to the position of Chief Justice of Jharkhand. The transfers were reported by The Hindu.",
+      "why_it_matters": "High Court Chief Justices head the judiciary in a State, so such transfers affect the functioning and administration of justice across States.",
+      "key_fact": "Justice M.S. Ramachandra Rao is Karnataka High Court Chief Justice",
+      "source_url": "https://www.thehindu.com/news/national/karnataka/karnataka-gets-new-chief-justice/article71881192.ece",
+      "date": "2027-01-02",
+      "quiz": {
+        "q": "Who has been transferred as Chief Justice of the High Court of Karnataka?",
+        "options": [
+          "Justice Vibhu Bakhru",
+          "Justice M.S. Ramachandra Rao",
+          "Justice N.V. Shravan Kumar",
+          "Justice Sandeep Kumar Jha"
+        ],
+        "answer": 1,
+        "explain": "The article says Justice M.S. Ramachandra Rao, earlier Chief Justice of the Tripura High Court, has been transferred to the Karnataka High Court."
+      },
+      "tags": [
+        "Courts",
+        "Judiciary",
+        "Karnataka",
+        "Appointments"
+      ]
+    },
+    {
+      "id": "news-2027-01-02-08",
+      "type": "news",
+      "category": "polity",
+      "headline": "Telangana High Court issues AI usage norms for administration",
+      "body": "The Telangana High Court framed guidelines restricting AI use in government administration, allowing it only for language improvement, correcting grammar, summarising record material and preliminary research. Justice N.V. Shravan Kumar ruled that AI cannot independently decide rights, eligibility or penalties, sign or issue orders, and that confidential or sensitive data must not be uploaded to AI platforms.",
+      "why_it_matters": "Officers who use AI to prepare orders remain personally responsible for their legality, so the guidelines protect citizens from decisions taken without independent application of mind.",
+      "key_fact": "Telangana High Court sets rules for AI use in administration",
+      "source_url": "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece",
+      "date": "2027-01-02",
+      "quiz": {
+        "q": "Under the Telangana High Court guidelines, who remains responsible for an order prepared with AI assistance?",
+        "options": [
+          "The AI platform provider",
+          "The official who approves and authenticates it",
+          "The district Collector",
+          "ISRO"
+        ],
+        "answer": 1,
+        "explain": "Justice Shravan Kumar said responsibility for legality, correctness and consequences rests entirely with the officer who approves and authenticates the order."
+      },
+      "tags": [
+        "Telangana High Court",
+        "AI",
+        "Governance",
+        "Judiciary"
+      ]
+    },
+    {
+      "id": "news-2027-01-02-09",
+      "type": "news",
+      "category": "polity",
+      "headline": "Parliamentary panel seeks law for women's online safety",
+      "body": "The Committee on Empowerment of Women, in a report on cyber crimes and cyber safety of women, asked the government to assess whether existing laws are adequate and examine the feasibility of a new comprehensive law on intermediary accountability and victim support. It noted that offences are spread across the IT Act, 2000, Bharatiya Nyaya Sanhita, 2023, POCSO Act and other rules.",
+      "why_it_matters": "Cyber harassment, deepfakes and online abuse are dealt with under several separate laws, and a single gender-sensitive law is meant to reduce gaps and delays in enforcement.",
+      "key_fact": "Committee on Empowerment of Women report on cyber safety",
+      "source_url": "https://www.thehindu.com/news/national/parliamentary-committee-asks-govt-to-consider-new-law-for-womens-online-safety/article71880369.ece",
+      "date": "2027-01-02",
+      "quiz": {
+        "q": "Which parliamentary committee recommended examining a comprehensive cybercrime law for women?",
+        "options": [
+          "Committee on Empowerment of Women",
+          "Public Accounts Committee",
+          "Department-related Committee on Home Affairs",
+          "Finance Standing Committee"
+        ],
+        "answer": 0,
+        "explain": "The report 'Cyber Crimes and Cyber Safety of Women' was submitted by the Committee on Empowerment of Women."
+      },
+      "tags": [
+        "Parliament",
+        "Women's Safety",
+        "Cybercrime",
+        "Laws"
+      ]
+    },
+    {
+      "id": "news-2027-01-02-10",
+      "type": "news",
+      "category": "science",
+      "headline": "ISRO invites proposals for third XPoSat observation cycle",
+      "body": "Three years after launching XPoSat on January 1, 2024, ISRO issued an Announcement of Opportunity inviting proposals for the mission's third observation cycle, to run from April to September 2027. Of the observing time, 60% is open to Indian scientists, 30% to non-Indian and NRI researchers, and 10% for Target of Opportunity and calibration work. Proposals are due January 31, 2027.",
+      "why_it_matters": "XPoSat is India's first dedicated X-ray polarimetry mission, and opening its data to Indian and global scientists increases the scientific value of a public space mission.",
+      "key_fact": "XPoSat launched on January 1, 2024",
+      "source_url": "https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece",
+      "date": "2027-01-02",
+      "quiz": {
+        "q": "What is XPoSat?",
+        "options": [
+          "A lunar rover",
+          "India's first dedicated X-ray polarimetry mission",
+          "A weather satellite",
+          "A navigation satellite"
+        ],
+        "answer": 1,
+        "explain": "The article describes XPoSat as India's first dedicated X-ray polarimetry mission to study intense astronomical X-ray sources."
+      },
+      "tags": [
+        "ISRO",
+        "XPoSat",
+        "Space Science",
+        "Research"
+      ]
+    },
+    {
+      "id": "news-2027-01-02-11",
+      "type": "news",
+      "category": "sports",
+      "headline": "Sports Ministry suspends Boxing Federation and Indian Golf Union",
+      "body": "The Union Sports Ministry suspended the Boxing Federation of India and the Indian Golf Union over a governance impasse. It cited an internal dispute between BFI president Ajay Singh and secretary Pramod Kumar, pending court cases, complaints of financial irregularities and concerns raised by World Boxing. The ministry asked the Indian Olympic Association to form an independent ad-hoc committee to run the BFI, draft a constitution under the National Sports Governance Act, 2025 and hold elections within six months.",
+      "why_it_matters": "It shows how the Sports Ministry can withdraw recognition from a national federation when governance fails, which directly affects athletes and selection events like the National boxing championships.",
+      "key_fact": "Ad-hoc committee to conduct BFI elections within six months",
+      "source_url": "https://www.thehindu.com/sport/boxing-federation-of-india-indian-golf-union-suspended-by-sports-ministry-over-governance-failures-infighting/article71878991.ece",
+      "date": "2027-01-02",
+      "quiz": {
+        "q": "Within how many months must the ad-hoc committee hold Boxing Federation of India elections?",
+        "options": [
+          "Three months",
+          "Six months",
+          "Nine months",
+          "Twelve months"
+        ],
+        "answer": 1,
+        "explain": "The ministry ordered elections within six months under a revised constitution prepared in line with the National Sports Governance Act, 2025."
+      },
+      "tags": [
+        "sports governance",
+        "Boxing Federation of India",
+        "Sports Ministry"
+      ]
+    },
+    {
+      "id": "news-2027-01-02-12",
+      "type": "news",
+      "category": "economy",
+      "headline": "PM Modi to hand over 71,000 appointment letters at 21st Rozgar Mela",
+      "body": "Prime Minister Narendra Modi will distribute appointment letters to over 71,000 newly recruited youth on January 2 at the 21st Rozgar Mela, held across about 250 locations nationwide. Recruits will join Central Government ministries, departments and organisations, including Railways, Posts, banking, taxation and security forces. Incentives worth about ₹3,900 crore will also be given under the Pradhan Mantri Viksit Bharat Rozgar Yojana, implemented by the Labour Ministry through the EPFO.",
+      "why_it_matters": "Rozgar Mela is a large-scale Central Government hiring event, and PM-VBRY, with ₹99,446 crore allocated, aims to create over 3.5 crore jobs in two years.",
+      "key_fact": "21st Rozgar Mela; 71,000 appointment letters distributed",
+      "source_url": "https://www.livemint.com/news/india/99446-crore-scheme-3-5-crore-jobs-pm-modi-to-distribute-71-000-appointment-letters-on-jan-2-check-venues-timings-11798786867584.html",
+      "date": "2027-01-02",
+      "quiz": {
+        "q": "How many appointment letters will PM Modi distribute at the 21st Rozgar Mela?",
+        "options": [
+          "Over 47,000",
+          "Over 71,000",
+          "Over 1 lakh",
+          "Over 16.6 lakh"
+        ],
+        "answer": 1,
+        "explain": "The government said appointment letters would be given to over 71,000 newly recruited youth on January 2."
+      },
+      "tags": [
+        "Rozgar Mela",
+        "employment",
+        "PM-VBRY"
+      ]
+    },
+    {
+      "id": "news-2027-01-02-13",
+      "type": "news",
+      "category": "international",
+      "headline": "MEA says Maldives holds important place in Neighbourhood First policy",
+      "body": "After Maldives President Mohamed Muizzu obliquely referred to India as a neighbour that wants to cause harm, the Ministry of External Affairs said the Maldives has an important place in India's Neighbourhood First policy and Vision MAHASAGAR. MEA spokesperson Randhir Jaiswal also responded to Maldivian official Mohamed Ikram Abdul Latheef's claim of being denied entry at Chennai airport, saying immigration procedures were followed. Former President Mohamed Nasheed criticised Muizzu's remarks, citing India's support in 1988.",
+      "why_it_matters": "The Maldives is a key maritime neighbour under India's Neighbourhood First policy; public statements by leaders can shape diplomatic ties and cooperation.",
+      "key_fact": "Neighbourhood First policy and Vision MAHASAGAR",
+      "source_url": "https://www.thehindu.com/news/national/maldives-has-important-place-in-indias-neighbourhood-first-policy-mea/article71881170.ece",
+      "date": "2027-01-02",
+      "quiz": {
+        "q": "Under which Indian policy does the MEA say the Maldives holds an important place?",
+        "options": [
+          "Act East policy",
+          "Neighbourhood First policy",
+          "Look West policy",
+          "String of Pearls policy"
+        ],
+        "answer": 1,
+        "explain": "MEA spokesperson Randhir Jaiswal said the Maldives occupies an important place in India's Neighbourhood First policy and Vision MAHASAGAR."
+      },
+      "tags": [
+        "Maldives",
+        "MEA",
+        "Neighbourhood First"
+      ]
+    },
+    {
+      "id": "news-2027-01-02-14",
+      "type": "news",
+      "category": "international",
+      "headline": "Bangladesh PM Tarique Rahman says ties with India will be reset",
+      "body": "Bangladesh Prime Minister Tarique Rahman and Prime Minister Narendra Modi exchanged New Year greetings on X. Rahman said 2027 would be a year to reset Bangladesh-India relations and strengthen bilateral ties. Modi replied that the two countries are close neighbours bound by deep-rooted historical and cultural ties. The MEA called the exchange diplomatic courtesies. Ties had cooled after Sheikh Hasina was stopped from entering Bangladesh at the Petrapole border crossing on December 28, 2026.",
+      "why_it_matters": "Bangladesh is a close neighbour and major trading partner; the tone of exchanges between leaders affects bilateral cooperation and regional stability.",
+      "key_fact": "Bangladesh-India relations to be reset in 2027",
+      "source_url": "https://www.thehindu.com/news/international/bangladesh-pm-tarique-rahman-calls-for-reset-in-ties-with-india-amid-tensions-over-sheikh-hasinas-return/article71880062.ece",
+      "date": "2027-01-02",
+      "quiz": {
+        "q": "On which social media platform did the Bangladesh and Indian Prime Ministers exchange New Year greetings?",
+        "options": [
+          "Facebook",
+          "X",
+          "Instagram",
+          "LinkedIn"
+        ],
+        "answer": 1,
+        "explain": "Tarique Rahman tweeted his New Year greetings on X, and Narendra Modi responded on the same platform."
+      },
+      "tags": [
+        "Bangladesh",
+        "diplomacy",
+        "India-Bangladesh relations"
+      ]
+    },
+    {
+      "id": "news-2027-01-02-15",
+      "type": "news",
+      "category": "international",
+      "headline": "USTR Greer lists India trade deal among 2026 wins",
+      "body": "U.S. Trade Representative Jamieson Greer listed the substantial conclusion of negotiations on an interim bilateral trade agreement with India as a significant achievement of 2026 under President Donald Trump's America First Trade Policy. Prime Minister Narendra Modi and Trump announced the conclusion at the G20 summit in Miami on December 14. The deal aims to double bilateral trade to $500 billion by 2030, with legal scrubbing to follow before the final text is signed.",
+      "why_it_matters": "A trade agreement with the United States is a major economic determinant for India, affecting tariffs, exports and jobs in sectors like agriculture and manufacturing.",
+      "key_fact": "India-US trade target: $500 billion by 2030",
+      "source_url": "https://www.thehindu.com/news/national/ustr-greer-lists-trade-deal-with-india-among-concrete-wins-in-2026/article71878862.ece",
+      "date": "2027-01-02",
+      "quiz": {
+        "q": "Which body does Jamieson Greer head?",
+        "options": [
+          "U.S. Department of Commerce",
+          "U.S. Trade Representative",
+          "World Trade Organization",
+          "U.S. Department of State"
+        ],
+        "answer": 1,
+        "explain": "Jamieson Greer is the U.S. Trade Representative, the office that negotiates trade agreements for the United States."
+      },
+      "tags": [
+        "India-US trade",
+        "USTR",
+        "trade agreement"
+      ]
+    },
+    {
+      "id": "news-2027-01-02-16",
+      "type": "news",
+      "category": "economy",
+      "headline": "India cuts duties on UK liquor under CETA phase two",
+      "body": "From 1 January 2027, India is rolling out the second phase of tariff concessions under the India-UK Comprehensive Economic Trade Agreement. The Finance Ministry revised duties across more than 11,000 tariff lines. The combined basic customs duty and AIDC on eligible products, including bulk Scotch whisky, drops from 75% to 71.1%. India also more than doubled annual preferential quotas for British passenger vehicles.",
+      "why_it_matters": "Lower duties can make imported British spirits and cars cheaper for Indian consumers, while showing how free trade agreements are implemented in stages.",
+      "key_fact": "India-UK CETA second tranche from 1 January 2027",
+      "source_url": "https://www.livemint.com/economy/imported-scotch-whisky-vodka-gin-to-cost-less-india-slashes-duties-on-uk-liquor-as-phase-2-of-trade-deal-kicks-in-11798823831043.html",
+      "date": "2027-01-02",
+      "quiz": {
+        "q": "Which trade agreement's second phase of tariff concessions begins on 1 January 2027?",
+        "options": [
+          "India-Australia ECTA",
+          "India-EFTA TEPA",
+          "India-UK CETA",
+          "India-New Zealand FTA"
+        ],
+        "answer": 2,
+        "explain": "The December 30 notification implements the second tranche of concessions under the India-UK CETA."
+      },
+      "tags": [
+        "India-UK CETA",
+        "customs duty",
+        "liquor",
+        "trade"
+      ]
+    },
+    {
+      "id": "news-2027-01-02-17",
+      "type": "news",
+      "category": "economy",
+      "headline": "Centre cuts windfall tax on diesel exports to zero",
+      "body": "The Union Finance Ministry reduced the special additional excise duty, or windfall tax, on diesel exports to zero with immediate effect. The levy had been 50 paise per litre for two weeks and is reviewed every fortnight. The tax was first introduced in 2022 amid high crude prices to discourage exports and ensure domestic supply. Petrol and ATF levies are already zero.",
+      "why_it_matters": "The windfall tax affects refinery earnings and domestic fuel supply; its removal is meant to improve the competitiveness of Indian refiners as global oil prices ease.",
+      "key_fact": "Windfall tax first introduced in 2022",
+      "source_url": "https://www.livemint.com/news/govt-cuts-windfall-tax-on-diesel-exports-to-zero-11798811071979.html",
+      "date": "2027-01-02",
+      "quiz": {
+        "q": "When was the windfall tax on fuel exports first introduced?",
+        "options": [
+          "2019",
+          "2020",
+          "2022",
+          "2024"
+        ],
+        "answer": 2,
+        "explain": "The article states the windfall tax was first introduced in 2022 amid high crude oil prices."
+      },
+      "tags": [
+        "windfall tax",
+        "diesel",
+        "exports",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "news-2027-01-02-18",
+      "type": "news",
+      "category": "states",
+      "headline": "Karnataka caps cab surge pricing at 20% above base fare",
+      "body": "Karnataka has notified a revised taxi fare structure capping surge pricing at 20% above the prescribed base fare. The Transport Department notification covers taxis in Bengaluru and areas within 40 km of Greater Bengaluru Authority limits. Minimum fares, waiting charges, night-time rates and outstation tariffs are also specified. Operators must install meters and cannot collect unauthorised charges.",
+      "why_it_matters": "The cap limits how much app-based cab aggregators can charge during peak demand, giving passengers more predictable and transparent fares.",
+      "key_fact": "Surge pricing capped at 20% above base fare",
+      "source_url": "https://www.thehindu.com/news/national/karnataka/karnataka-caps-cab-surge-pricing-at-20-revises-minimum-fares-across-vehicle-categories/article71880640.ece",
+      "date": "2027-01-02",
+      "quiz": {
+        "q": "What is the maximum surge pricing allowed for taxis in Karnataka under the revised structure?",
+        "options": [
+          "10% above base fare",
+          "20% above base fare",
+          "30% above base fare",
+          "50% above base fare"
+        ],
+        "answer": 1,
+        "explain": "The Transport Department notification restricts the surge component to 20% above the prescribed base fare."
+      },
+      "tags": [
+        "Karnataka",
+        "cab fares",
+        "surge pricing",
+        "transport"
+      ]
+    },
+    {
+      "id": "news-2027-01-02-19",
+      "type": "news",
+      "category": "states",
+      "headline": "Kodagu raises rural job guarantee from 125 to 175 days",
+      "body": "Rural families in Kodagu district, Karnataka, will get up to 175 days of annual employment under the VB-G RAM G scheme, up from 125 days, due to severe drought conditions. The district-level 'Nammuralle Dudiyona Baa' campaign was launched on January 1 across all 102 gram panchayats. An eligible beneficiary can earn up to ₹66,850, credited directly to a bank account.",
+      "why_it_matters": "The scheme guarantees rural households wage employment and, when work is not provided within 15 days, entitles applicants to an unemployment allowance.",
+      "key_fact": "VB-G RAM G guarantees 175 days of employment in Kodagu",
+      "source_url": "https://www.thehindu.com/news/national/karnataka/rural-employment-guarantee-raised-from-125-to-175-days-amid-drought-in-kodagu-district-of-karnataka/article71881142.ece",
+      "date": "2027-01-02",
+      "quiz": {
+        "q": "Under the VB-G RAM G scheme, how many days of employment can Kodagu beneficiaries now get annually?",
+        "options": [
+          "100 days",
+          "125 days",
+          "150 days",
+          "175 days"
+        ],
+        "answer": 3,
+        "explain": "The employment guarantee period was increased from 125 to 175 days in view of the severe drought across Karnataka."
+      },
+      "tags": [
+        "Kodagu",
+        "VB-G RAM G",
+        "rural employment",
+        "Karnataka"
+      ]
+    },
+    {
+      "id": "news-2027-01-02-20",
+      "type": "news",
+      "category": "states",
+      "headline": "Maharashtra to set up cold-chain medicine warehouses in 20 districts",
+      "body": "Maharashtra Chief Minister Devendra Fadnavis directed the creation of modern medicine warehouses with cold-chain facilities in 20 districts that currently lack such infrastructure, including Mumbai City and Mumbai Suburban. The warehouses will be built on government land through private investment, while existing ones will be upgraded. Cold-chain storage keeps temperature-sensitive medicines and vaccines effective.",
+      "why_it_matters": "Better cold-chain storage helps ensure that vaccines and temperature-sensitive medicines remain effective and available at government health facilities.",
+      "key_fact": "Medicine warehouses with cold-chain facilities in 20 districts",
+      "source_url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-to-set-up-medicine-warehouses-with-cold-chain-facilities-in-20-districts-including-mumbai/article71880870.ece",
+      "date": "2027-01-02",
+      "quiz": {
+        "q": "How many districts in Maharashtra will get new medicine warehouses with cold-chain facilities?",
+        "options": [
+          "10",
+          "15",
+          "20",
+          "25"
+        ],
+        "answer": 2,
+        "explain": "The CM directed warehouses to be set up in 20 identified districts, including Mumbai City and Mumbai Suburban."
+      },
+      "tags": [
+        "Maharashtra",
+        "healthcare",
+        "cold chain",
+        "medicines"
+      ]
+    }
+  ]
+}
